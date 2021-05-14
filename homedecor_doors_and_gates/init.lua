@@ -145,7 +145,8 @@ for _, door in ipairs(door_list) do
 		for _, v in pairs(door_types) do
 			if door_conversion[v] then v=door_conversion[v] end
 			core.override_item("doors:homedecor_" .. name .. v, {
-				mesh = mesh .. v .. ".obj"
+				mesh = mesh .. v .. ".obj",
+				use_texture_alpha = "blend"
 			})
 		end
 	end
