@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: it\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Item frame"
+msgstr "Cornice dell'articolo"
+
+msgid "Item frame (owned by @1)"
+msgstr "Cornice dell'articolo (di proprietà di @1)"
+
+msgid "Pedestal"
+msgstr "Piedistallo"
+
+msgid "Pedestal (owned by @1)"
+msgstr "Piedistallo (di proprietà di @1)"
+

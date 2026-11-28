@@ -1,0 +1,41 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: it\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Large Stereo Speaker"
+msgstr "Altoparlante stereo grande"
+
+msgid "Large Stereo Speaker, open front"
+msgstr "Altoparlante stereo grande"
+
+msgid "Small Surround Speaker"
+msgstr "Altoparlante audio surround piccolo"
+
+msgid "Stereo Receiver"
+msgstr "Ricevitore stereo"
+
+msgid "Projection Screen Material"
+msgstr "Materiale per lo schermo di proiezione"
+
+msgid "Small CRT Television"
+msgstr "Piccola televisione a tubo catodico"
+
+msgid "DVD and VCR"
+msgstr ""
+
+msgid "Telephone"
+msgstr ""
+
+msgid "VCR"
+msgstr ""
+
+msgid "DVD Player"
+msgstr ""
+
+msgid "Speaker driver"
+msgstr ""
+

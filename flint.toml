@@ -1,0 +1,3 @@
+[linter]
+# globals defined by mods in this modpack, or by dependencies whose global name differs from the mod name
+globals = ["homedecor", "lrfurn", "mesecon", "stairsplus", "skins", "armor"]

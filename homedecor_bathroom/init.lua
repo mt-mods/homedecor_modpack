@@ -139,7 +139,7 @@ homedecor.register("medicine_cabinet", {
 	_sound_def = {
 		key = "node_sound_wood_defaults",
 	},
-	on_punch = function(pos, node, puncher, pointed_thing)
+	on_punch = function(pos, node)
 		node.name = "homedecor:medicine_cabinet_open"
 		core.swap_node(pos, node)
 	end,
@@ -176,7 +176,7 @@ homedecor.register("medicine_cabinet_open", {
 	walkable = false,
 	groups = { snappy = 3, not_in_creative_inventory=1, dig_stone = 2 },
 	drop = "homedecor:medicine_cabinet",
-	on_punch = function(pos, node, puncher, pointed_thing)
+	on_punch = function(pos, node)
 		node.name = "homedecor:medicine_cabinet"
 		core.swap_node(pos, node)
 	end,
@@ -216,7 +216,7 @@ homedecor.register("toilet", {
 	_sound_def = {
 		key = "node_sound_stone_defaults",
 	},
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos, node)
 		node.name = "homedecor:toilet_open"
 		core.set_node(pos, node)
 	end,
@@ -247,7 +247,7 @@ homedecor.register("toilet_open", {
 	_sound_def = {
 		key = "node_sound_stone_defaults",
 	},
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos, node)
 		node.name = "homedecor:toilet"
 		core.set_node(pos, node)
 		core.sound_play("homedecor_toilet_flush", {
@@ -339,7 +339,7 @@ homedecor.register("sink", {
 
 --Taps
 
-local function taps_on_rightclick(pos, node, clicker, itemstack, pointed_thing)
+local function taps_on_rightclick(pos, node, _clicker, itemstack)
 	local below = core.get_node_or_nil({x=pos.x, y=pos.y-1, z=pos.z})
 	if below and
 	  below.name == "homedecor:shower_tray" or
@@ -478,7 +478,7 @@ homedecor.register("shower_head", {
 	selection_box = sh_cbox,
 	walkable = false,
 	on_rotate = sc_disallow or nil,
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos, node, _clicker, itemstack)
 		local below = core.get_node_or_nil({x=pos.x, y=pos.y-2.0, z=pos.z})
 		if below and (
 			below.name == "homedecor:shower_tray" or

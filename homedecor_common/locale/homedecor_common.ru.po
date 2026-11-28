@@ -1,0 +1,51 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Terracotta Roof Tile"
+msgstr "Терракотовая крыша"
+
+msgid "Small Wooden Drawer"
+msgstr "Маленький деревянный выдвижной ящик"
+
+msgid "Not enough room - the space for the headboard is occupied!"
+msgstr "Не хватает места - пространство для изголовья занято!"
+
+msgid "Someone already owns the spot where the headboard goes."
+msgstr "Точка, куда ставится изголовье, уже принадлежит кому-то."
+
+msgid "Not enough room - the upper space is occupied!"
+msgstr "Не хватает места - верхнее пространство занято!"
+
+msgid "Someone already owns that spot."
+msgstr "Та точка уже принадлежит кому-то."
+
+msgid "Furnace"
+msgstr "Печь"
+
+msgid "@1 (empty)"
+msgstr "@1 (пусто)"
+
+msgid "@1 (out of fuel)"
+msgstr "@1 (не хватает топлива)"
+
+msgid "@1 (output bins are full)"
+msgstr "@1 (выходные ячейки заполнены)"
+
+msgid "@1 (active: @2%)"
+msgstr "@1 (активно: @2%)"
+
+msgid "@1 (active)"
+msgstr "@1 (активно)"
+
+msgid "@1 (owned by @2)"
+msgstr "@1 (принадлежит @2)"
+
+msgid "@1 (Locked)"
+msgstr "@1 (Закрыто)"
+

@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt_BR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Bathroom/kitchen tiles (dark)"
+msgstr "Azulejo de Banheiro/Cozinha (escuro)"
+
+msgid "Bathroom/kitchen tiles (medium)"
+msgstr "Azulejo de Banheiro/Cozinha (médio)"
+
+msgid "Bathroom/kitchen tiles (light)"
+msgstr "Azulejo de Banheiro/Cozinha (claro)"
+
+msgid "Towel rod with towel"
+msgstr "Haste de Toalha com Toalha"
+
+msgid "Medicine cabinet"
+msgstr "Armário de remédios"
+
+msgid "Toilet"
+msgstr "Vaso Sanitário"
+
+msgid "Toilet paper"
+msgstr "Papel higiênico "
+
+msgid "Bathroom Sink"
+msgstr "Pia de Banheiro"
+
+msgid "Bathroom taps/faucet"
+msgstr "Torneira de Banheiro"
+
+msgid "Bathroom taps/faucet (brass)"
+msgstr "Torneira de Banheiro (latão)"
+
+msgid "Shower Tray"
+msgstr "Ralo do Chuveiro"
+
+msgid "Shower Head"
+msgstr "Chuveiro"
+
+msgid "Bathtub, clawfoot, with brass taps"
+msgstr ""
+
+msgid "Bathtub, clawfoot, with chrome taps"
+msgstr ""
+
+msgid "Bathroom sundries set"
+msgstr "Espelho de Banheiro com bancada"
+

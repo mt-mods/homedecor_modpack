@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Bathroom/kitchen tiles (dark)"
+msgstr "Carreaux de salle de bain ou cuisine (foncées)"
+
+msgid "Bathroom/kitchen tiles (medium)"
+msgstr "Carreaux de salle de bain ou cuisine (moyennes)"
+
+msgid "Bathroom/kitchen tiles (light)"
+msgstr "Carreaux de salle de bain ou cuisine (claires)"
+
+msgid "Towel rod with towel"
+msgstr "Porte serviette et serviette"
+
+msgid "Medicine cabinet"
+msgstr "Armoire à pharmacie"
+
+msgid "Toilet"
+msgstr "Toilettes"
+
+msgid "Toilet paper"
+msgstr "Papier toilette"
+
+msgid "Bathroom Sink"
+msgstr "Évier"
+
+msgid "Bathroom taps/faucet"
+msgstr "Robinetterie"
+
+msgid "Bathroom taps/faucet (brass)"
+msgstr "Robinetterie (laiton)"
+
+msgid "Shower Tray"
+msgstr "Bac de douche"
+
+msgid "Shower Head"
+msgstr "Pomme de douche"
+
+msgid "Bathtub, clawfoot, with brass taps"
+msgstr "Baignoire sur pieds, avec robinetterie en laiton"
+
+msgid "Bathtub, clawfoot, with chrome taps"
+msgstr "Baignoire sur pieds, avec robinetterie en chrome"
+
+msgid "Bathroom sundries set"
+msgstr "Miroir et tablette de salle de bain"
+

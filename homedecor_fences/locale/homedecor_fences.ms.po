@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ms\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "brass"
+msgstr "Loyang"
+
+msgid "wrought iron"
+msgstr "Besi Tempaan"
+
+msgid "Fence/railing (@1)"
+msgstr "Pagar/Kisi-Kisi (@1)"
+
+msgid "Unpainted Picket Fence"
+msgstr "Pagar Pancang Tidak Bercat"
+
+msgid "Unpainted Picket Fence Corner"
+msgstr "Bucu Pagar Pancang Tidak Bercat"
+
+msgid "White Picket Fence"
+msgstr "Pagar Pancang Putih"
+
+msgid "White Picket Fence Corner"
+msgstr "Bucu Pagar Pancang Putih"
+
+msgid "Wooden Privacy Fence"
+msgstr "Pagar Privasi Kayu"
+
+msgid "Wooden Privacy Fence Corner"
+msgstr "Bucu Pagar Privasi Kayu"
+
+msgid "Barbed Wire Fence"
+msgstr "Pagar Dawai Berduri"
+
+msgid "Barbed Wire Fence Corner"
+msgstr "Bucu Pagar Dawai Berduri"
+
+msgid "Chainlink Fence"
+msgstr "Pagar Dawai Berangkai"
+
+msgid "Chainlink Fence Corner"
+msgstr "Bucu Pagar Dawai Berangkai"
+
+msgid "Wrought Iron fence (type 2)"
+msgstr "Pagar Besi Tempaan (jenis ke-2)"
+
+msgid "Wrought Iron fence (type 2) Corner"
+msgstr "Bucu Pagar Besi Tempaan (jenis ke-2)"
+

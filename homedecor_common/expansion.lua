@@ -83,7 +83,7 @@ local function is_buildable_to(placer_name, ...)
 end
 
 -- place one or two nodes if and only if both can be placed
-local function stack(itemstack, placer, fdir, pos, def, pos2, node1, node2, pointed_thing)
+local function stack(itemstack, placer, fdir, pos, _def, pos2, node1, node2, pointed_thing)
 	local placer_name = placer:get_player_name() or ""
 	if is_buildable_to(placer_name, pos, pos2) then
 		local lfdir = fdir or core.dir_to_facedir(placer:get_look_dir())
@@ -174,7 +174,7 @@ function homedecor.stack_sideways(itemstack, placer, pointed_thing, node1, node2
 	return stack(itemstack, placer, fdir, pos, def, pos2, node1, node2, pointed_thing)
 end
 
-function homedecor.bed_expansion(pos, placer, itemstack, pointed_thing, trybunks)
+function homedecor.bed_expansion(pos, placer, itemstack, _pointed_thing, trybunks)
 
 	local thisnode = core.get_node(pos)
 	local param2 = thisnode.param2

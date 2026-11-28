@@ -1,0 +1,35 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Cutlery set"
+msgstr "餐具套装"
+
+msgid "Brown bottle"
+msgstr "棕色瓶子"
+
+msgid "Four brown bottles"
+msgstr "四个棕色瓶子"
+
+msgid "Green bottle"
+msgstr "绿瓶"
+
+msgid "Four green bottles"
+msgstr "四个绿色瓶子"
+
+msgid "Four misc brown/green bottles"
+msgstr "四个其他棕色/绿色瓶子"
+
+msgid "Wine rack"
+msgstr "酒架"
+
+msgid "Coffee Maker"
+msgstr "咖啡机"
+
+msgid "Toaster"
+msgstr "烤面包机"
+

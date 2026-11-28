@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Wall-mounted coat rack"
+msgstr "Porte-manteau mural"
+
+msgid "Coat tree"
+msgstr "Porte-manteau "
+
+msgid "Green welcome mat"
+msgstr "Paillasson vert"
+
+msgid "Brown welcome mat"
+msgstr "Paillasson marron"
+
+msgid "Grey welcome mat"
+msgstr "Paillasson gris"
+

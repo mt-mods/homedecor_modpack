@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "brass"
+msgstr "latón"
+
+msgid "wrought iron"
+msgstr "hierro forjado"
+
+msgid "Fence/railing (@1)"
+msgstr "Cerca/barandilla (@1)"
+
+msgid "Unpainted Picket Fence"
+msgstr "Cerca de piquete sin pintar"
+
+msgid "Unpainted Picket Fence Corner"
+msgstr "Esquina de cerca de piquete sin pintar"
+
+msgid "White Picket Fence"
+msgstr "Cerca de piquete blanca"
+
+msgid "White Picket Fence Corner"
+msgstr "Esquina de cerca de piquete blanca"
+
+msgid "Wooden Privacy Fence"
+msgstr "Cerca de privacidad de madera"
+
+msgid "Wooden Privacy Fence Corner"
+msgstr "Esquina de cerca de privacidad de madera"
+
+msgid "Barbed Wire Fence"
+msgstr "Cerca de alambre de espino"
+
+msgid "Barbed Wire Fence Corner"
+msgstr "Esquina de cerca de alambre de espino"
+
+msgid "Chainlink Fence"
+msgstr "Cerca de eslabón de cadena"
+
+msgid "Chainlink Fence Corner"
+msgstr "Esquina de cerca de eslabón de cadena"
+
+msgid "Wrought Iron fence (type 2)"
+msgstr "Cerca de hierro forjado (tipo 2)"
+
+msgid "Wrought Iron fence (type 2) Corner"
+msgstr "Esquina de cerca de hierro forjado (tipo 2)"
+

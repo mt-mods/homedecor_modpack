@@ -45,7 +45,7 @@ core.register_node("lavalamp:lavalamp", {
 	},
 	on_construct = unifieddyes.on_construct,
 	preserve_metadata = unifieddyes.preserve_metadata,
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos, node, _clicker, itemstack)
 		node.name = "lavalamp:lavalamp_off"
 		core.swap_node(pos, node)
 		return itemstack
@@ -76,7 +76,7 @@ core.register_node("lavalamp:lavalamp_off", {
 		key = "node_sound_glass_defaults",
 	},
 	on_construct = unifieddyes.on_construct,
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos, node, _clicker, itemstack)
 		node.name = "lavalamp:lavalamp"
 		core.swap_node(pos, node)
 		return itemstack

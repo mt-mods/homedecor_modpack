@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ms\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Filing cabinet"
+msgstr "Kabinet Pemfailan"
+
+msgid "Desk"
+msgstr "Meja Kerja"
+
+msgid "Desk globe"
+msgstr "Glob Dunia"
+
+msgid "Calendar"
+msgstr "Kalendar"
+
+msgid "Date (right-click to update):\n@1"
+msgstr "Tarikh (klik-kanan untuk kemaskini):\n@1"
+

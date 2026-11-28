@@ -16,7 +16,7 @@ homedecor.register("trash_can_green", {
 	groups = {snappy=3, dig_stone=3},
 	selection_box = tg_cbox,
 	collision_box = tg_cbox,
-	on_punch = function(pos, node, puncher, pointed_thing)
+	on_punch = function(pos, node)
 		core.set_node(pos, {name = "homedecor:trash_can_green_open", param2 = node.param2})
 	end,
 	crafts = {
@@ -38,7 +38,7 @@ homedecor.register("trash_can_green_open", {
 	selection_box = tg_cbox,
 	collision_box = tg_cbox,
 	drop = "homedecor:trash_can_green",
-	on_punch = function(pos, node, puncher, pointed_thing)
+	on_punch = function(pos, node)
 		core.set_node(pos, {name = "homedecor:trash_can_green", param2 = node.param2})
 	end,
 	infotext=S("Trash Can"),
@@ -50,7 +50,7 @@ homedecor.register("trash_can_green_open", {
 		"list[current_player;main;0,5;8,4;]" ..
 		"listring[]",
 	},
-	on_receive_fields = function(pos, formname, fields, sender)
+	on_receive_fields = function(pos, _formname, fields, sender)
 		if fields.empty then
 			local meta = core.get_meta(pos)
 			meta:get_inventory():set_list("main", {})

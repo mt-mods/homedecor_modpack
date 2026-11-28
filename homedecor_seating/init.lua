@@ -36,7 +36,9 @@ lrfurn.colors = {
 }
 
 function lrfurn.check_right(pos, fdir, long, placer)
-	if not fdir or fdir > 3 then fdir = 0 end
+	if not fdir or fdir > 3 then
+		fdir = 0
+	end
 
 	local pos2 = {
 		x = pos.x + lrfurn.fdir_to_right[fdir+1][1],
@@ -73,7 +75,7 @@ function lrfurn.check_right(pos, fdir, long, placer)
 	return true
 end
 
-function lrfurn.fix_sofa_rotation_nsew(pos, placer, itemstack, pointed_thing)
+function lrfurn.fix_sofa_rotation_nsew(pos, placer)
 	local node = core.get_node(pos)
 	local colorbits = node.param2 - (node.param2 % 8)
 	local yaw = placer:get_look_horizontal()
@@ -91,7 +93,7 @@ core.register_entity("homedecor_seating:seat", {
 		--comment out the following when testing so you can see it
 		textures = {"blank.png", "blank.png", "blank.png", "blank.png", "blank.png", "blank.png"},
 		collisionbox = { -0.01, -0.01, -0.01, 0.01, 0.01, 0.01 },
-		selectionbox = { -0.01, -0.01, -0.01, 0.01, 0.01, 0.01, rotate = false },
+		selectionbox = { -0.01, -0.01, -0.01, 0.01, 0.01, 0.01, rotate = false }, -- flint: allow(mixed_table)
 		static_save = false,
 	},
 	on_punch = function(self)
@@ -132,7 +134,7 @@ local p2r_facedir = {
 	[3] = 270*math.pi/180,
 }
 
-function lrfurn.sit(pos, node, clicker, itemstack, pointed_thing, seats)
+function lrfurn.sit(pos, node, clicker, itemstack, _pointed_thing, seats)
 	if not clicker:is_player() then
 		return itemstack
 	end

@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Thick Glowlight"
+msgstr "Luz brillante gruesa"
+
+msgid "Thin Glowlight"
+msgstr "Luz brillante fina"
+
+msgid "Small Glowlight Cube"
+msgstr "Cubo pequeño de luz brillante"
+
+msgid "Plasma Lamp/Light"
+msgstr ""
+
+msgid "Ground Lantern/Light"
+msgstr ""
+
+msgid "Hanging Lantern/Light"
+msgstr ""
+
+msgid "Ceiling Lantern/Light"
+msgstr ""
+
+msgid "Lattice lantern/Light (large)"
+msgstr ""
+
+msgid "Lattice lantern/light (small)"
+msgstr ""
+
+msgid "Desk Lamp/Light"
+msgstr ""
+
+msgid "Ceiling Lamp/Light"
+msgstr ""
+
+msgid "Table Lamp/Light"
+msgstr ""
+
+msgid "Standing Lamp/Light"
+msgstr ""
+
+msgid "Plasma Ball/light"
+msgstr ""
+
+msgid "Rope lighting (on floor)"
+msgstr ""
+
+msgid "Rope lighting (on ceiling)"
+msgstr ""
+
+msgid "Wall Lamp/light"
+msgstr ""
+
+msgid "Thick Candle"
+msgstr "Vela gruesa"
+
+msgid "Thin Candle"
+msgstr "Vela fina"
+
+msgid "Candlestick (wrought iron)"
+msgstr "Candelero (hierro forjado)"
+
+msgid "Candlestick (brass)"
+msgstr "Candelero (latón)"
+
+msgid "Wall sconce"
+msgstr "Candelabro de pared"
+
+msgid "Oil lamp/Light (hurricane)"
+msgstr ""
+
+msgid "Oil Lamp/Light (tabletop)"
+msgstr ""
+
+msgid "Hanging chain (ceiling mount, steel)"
+msgstr ""
+
+msgid "Hanging chain (ceiling mount, brass)"
+msgstr "Cadena colgante (montada en techo, latón)"
+
+msgid "Chandelier (steel)"
+msgstr ""
+
+msgid "Chandelier (brass)"
+msgstr "Candelabro (latón)"
+
+msgid "Wall Torch"
+msgstr "Antorcha de pared"
+

@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: it\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Bathroom/kitchen tiles (dark)"
+msgstr ""
+
+msgid "Bathroom/kitchen tiles (medium)"
+msgstr ""
+
+msgid "Bathroom/kitchen tiles (light)"
+msgstr ""
+
+msgid "Towel rod with towel"
+msgstr ""
+
+msgid "Medicine cabinet"
+msgstr "Armadietto sotto il lavandino"
+
+msgid "Toilet"
+msgstr "Water"
+
+msgid "Toilet paper"
+msgstr "Water"
+
+msgid "Bathroom Sink"
+msgstr ""
+
+msgid "Bathroom taps/faucet"
+msgstr ""
+
+msgid "Bathroom taps/faucet (brass)"
+msgstr ""
+
+msgid "Shower Tray"
+msgstr "Piatto della doccia"
+
+msgid "Shower Head"
+msgstr "Pigna della doccia"
+
+msgid "Bathtub, clawfoot, with brass taps"
+msgstr ""
+
+msgid "Bathtub, clawfoot, with chrome taps"
+msgstr ""
+
+msgid "Bathroom sundries set"
+msgstr ""
+

@@ -1,0 +1,24 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Wall-mounted coat rack"
+msgstr "Настенная вешалка для одежды"
+
+msgid "Coat tree"
+msgstr "Стоечная вешалка для одежды"
+
+msgid "Green welcome mat"
+msgstr "Зелёный коврик под входную дверь"
+
+msgid "Brown welcome mat"
+msgstr "Коричневый коврик под входную дверь"
+
+msgid "Grey welcome mat"
+msgstr "Серый коврик под входную дверь"
+

@@ -1,0 +1,64 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ms\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Someone else owns the spot where the other end goes!"
+msgstr "Tempat untuk letak hujung objek itu kawasan kepunyaan orang lain!"
+
+msgid "Someone else owns the spot where the middle or far end goes!"
+msgstr ""
+"Tempat untuk letak pertengahan atau hujung objek itu kawasan kepunyaan orang "
+"lain!"
+
+msgid "Coffee Table"
+msgstr "Meja Kopi"
+
+msgid "No room to place the coffee table!"
+msgstr "Tiada ruang untuk letak meja kopi!"
+
+msgid "End Table"
+msgstr "Meja Hujung"
+
+msgid "Small square glass tabletop"
+msgstr ""
+
+msgid "Small round glass tabletop"
+msgstr ""
+
+msgid "Large glass tabletop piece"
+msgstr ""
+
+msgid "Small square wooden tabletop"
+msgstr ""
+
+msgid "Small round wooden tabletop"
+msgstr ""
+
+msgid "Large wooden tabletop piece"
+msgstr ""
+
+msgid "brass"
+msgstr "Loyang"
+
+msgid "wrought iron"
+msgstr "Besi Tempaan"
+
+msgid "wood"
+msgstr ""
+
+msgid "Table Legs (@1)"
+msgstr "Kaki Meja (@1)"
+
+msgid "Table"
+msgstr ""
+
+msgid "Mahogany Table"
+msgstr ""
+
+msgid "White Table"
+msgstr ""
+

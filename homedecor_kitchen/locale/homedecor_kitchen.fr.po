@@ -1,0 +1,71 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Refrigerator (stainless steel)"
+msgstr "Réfrigérateur (acier inox)"
+
+msgid "Refrigerator"
+msgstr "Réfrigérateur"
+
+msgid "Oven"
+msgstr "Four"
+
+msgid "Oven (stainless steel)"
+msgstr "Four (acier inox)"
+
+msgid "Microwave Oven"
+msgstr "Four Micro-ondes"
+
+msgid "Dishwasher"
+msgstr "Lave-vaisselle"
+
+msgid "granite"
+msgstr "granit"
+
+msgid "marble"
+msgstr "marbre"
+
+msgid "steel"
+msgstr "acier"
+
+msgid "wood"
+msgstr "bois"
+
+msgid "Dishwasher (@1)"
+msgstr "Lave-vaisselle (@1)"
+
+msgid "Kitchen Cabinet"
+msgstr "Meuble de cuisine"
+
+msgid "Kitchen Cabinet with drawers"
+msgstr ""
+
+msgid "Kitchen Cabinet (@1 top)"
+msgstr "Meuble de cuisine (haut @1)"
+
+msgid "Kitchen Cabinet with drawers (@1 top)"
+msgstr ""
+
+msgid "Half-height Kitchen Cabinet (on ceiling)"
+msgstr "Meuble de cuisine réduit en hauteur (sur le plafond)"
+
+msgid "Kitchen Cabinet with sink"
+msgstr "Meuble de cuisine avec lavabo"
+
+msgid "Under-sink cabinet"
+msgstr "Meuble sous évier"
+
+msgid "Copper pans"
+msgstr "Poêles en cuivre"
+
+msgid "Kitchen Faucet"
+msgstr "Robinet de cuisine"
+
+msgid "Paper towels"
+msgstr "Essuie-tout"
+

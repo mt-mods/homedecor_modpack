@@ -237,7 +237,7 @@ homedecor.register("swing", {
 		end
 		return itemstack
 	end,
-	after_dig_node = function(pos, oldnode, oldmetadata, digger)
+	after_dig_node = function(pos)
 		for i = 0, 4 do
 			local testpos = { x=pos.x, y=pos.y+i+1, z=pos.z }
 			if core.get_node(testpos).name == "homedecor:swing_rope" then
@@ -344,11 +344,10 @@ if core.get_modpath("bucket") and core.registered_items["bucket:bucket_empty"] t
 					core.chat_send_player(user:get_player_name(), S("No room in your inventory to add a filled bucket!"))
 				end
 				return itemstack
-			else if original_bucket_on_use then
+			elseif original_bucket_on_use then
 				return original_bucket_on_use(itemstack, user, pointed_thing)
-			else return end
+			end
 		end
-	end
 	})
 end
 

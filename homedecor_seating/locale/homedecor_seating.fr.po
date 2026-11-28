@@ -1,0 +1,52 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Armchair"
+msgstr "Fauteuil"
+
+msgid "Someone else owns the spot where the other end goes!"
+msgstr "Quelqu'un d'autre est propriétaire de l'endroit où va l'autre bout !"
+
+msgid "Someone else owns the spot where the middle or far end goes!"
+msgstr ""
+"Quelqu'un d'autre est propriétaire de l'endroit où va le milieu ou l'autre "
+"bout !"
+
+msgid "Long Sofa"
+msgstr "Canapé long"
+
+msgid "No room to place the sofa!"
+msgstr "Pas assez de place pour poser le canapé !"
+
+msgid "Deck Chair"
+msgstr ""
+
+msgid "Deck Chair (blue striped)"
+msgstr ""
+
+msgid "Simple Bench"
+msgstr ""
+
+msgid "Garden Bench (style 1)"
+msgstr ""
+
+msgid "Garden Bench (style 2)"
+msgstr ""
+
+msgid "Kitchen chair"
+msgstr ""
+
+msgid "Basic office chair"
+msgstr ""
+
+msgid "Upscale office chair"
+msgstr ""
+
+msgid "Sofa"
+msgstr "Canapé"
+

@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "brass"
+msgstr "Messing"
+
+msgid "wrought iron"
+msgstr "Schmiedeeisen"
+
+msgid "Fence/railing (@1)"
+msgstr "Zaun/Geländer (@1)"
+
+msgid "Unpainted Picket Fence"
+msgstr "Unlackierter Lattenzaun"
+
+msgid "Unpainted Picket Fence Corner"
+msgstr "Unlackierte Lattenenzaunecke"
+
+msgid "White Picket Fence"
+msgstr "Weißer Lattenzaun"
+
+msgid "White Picket Fence Corner"
+msgstr "Weiße Lattenzaunecke"
+
+msgid "Wooden Privacy Fence"
+msgstr "Holzsichtschutzzaun"
+
+msgid "Wooden Privacy Fence Corner"
+msgstr "Holzsichtschutzzaunecke"
+
+msgid "Barbed Wire Fence"
+msgstr "Stacheldrahtzaun"
+
+msgid "Barbed Wire Fence Corner"
+msgstr "Stacheldrahtzaunecke"
+
+msgid "Chainlink Fence"
+msgstr "Maschendrahtzaun"
+
+msgid "Chainlink Fence Corner"
+msgstr "Maschendrahtzaunecke"
+
+msgid "Wrought Iron fence (type 2)"
+msgstr "Schmiedeeisenzaun/-geländer (Typ 2)"
+
+msgid "Wrought Iron fence (type 2) Corner"
+msgstr "Schmiedeeisenzaun/-geländerecke (Typ 2)"
+

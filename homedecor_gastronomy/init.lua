@@ -200,7 +200,7 @@ homedecor.register("toaster", {
 			{-0.0625, -0.5, -0.125, 0.125, -0.3125, 0.125}, -- NodeBox1
 		},
 	},
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos, node, _clicker, itemstack)
 		local fdir = node.param2
 		core.set_node(pos, { name = "homedecor:toaster_loaf", param2 = fdir })
 		core.sound_play("toaster", {
@@ -240,7 +240,7 @@ homedecor.register("toaster_loaf", {
 			{0.0625, -0.3125, -0.0935, 0.0935, -0.25, 0.0935}, -- NodeBox3
 		},
 	},
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos, node, _clicker, itemstack)
 		local fdir = node.param2
 		core.set_node(pos, { name = "homedecor:toaster", param2 = fdir })
 		return itemstack

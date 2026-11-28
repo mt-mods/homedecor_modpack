@@ -2,7 +2,7 @@ local S = core.get_translator("homedecor_electrical")
 
 homedecor_electrical = {}
 
-function homedecor_electrical.toggle_switch(pos, node, clicker, itemstack, pointed_thing)
+function homedecor_electrical.toggle_switch(pos, node, clicker)
 	if not clicker then return false end
 	local playername = clicker:get_player_name()
 	if core.is_protected(pos, playername) then
@@ -138,7 +138,7 @@ homedecor.register("doorbell", {
 			{-0.03125, 0.0625, 0.45, 0.03125, 0.125, 0.4675}, -- NodeBox2
 		}
 	},
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos)
 		core.sound_play("homedecor_doorbell", {
 			pos = pos,
 			gain = 1.0,

@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Picture Frame @1"
+msgstr "Quadro de Foto @1"
+
+msgid "Decorative painting #@1"
+msgstr ""
+
+msgid "Blank Canvas"
+msgstr "Tela Branca"
+

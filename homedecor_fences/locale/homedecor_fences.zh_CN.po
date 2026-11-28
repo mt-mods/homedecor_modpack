@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "brass"
+msgstr "黄铜"
+
+msgid "wrought iron"
+msgstr "锻铁"
+
+msgid "Fence/railing (@1)"
+msgstr "围栏/栏杆（@1）"
+
+msgid "Unpainted Picket Fence"
+msgstr "未上漆的尖桩篱笆"
+
+msgid "Unpainted Picket Fence Corner"
+msgstr "未上漆的尖桩围栏角"
+
+msgid "White Picket Fence"
+msgstr "白色尖桩篱笆"
+
+msgid "White Picket Fence Corner"
+msgstr "白色尖桩篱笆角"
+
+msgid "Wooden Privacy Fence"
+msgstr "木质隐私围栏"
+
+msgid "Wooden Privacy Fence Corner"
+msgstr "木质隐私围栏角"
+
+msgid "Barbed Wire Fence"
+msgstr "带刺铁丝网"
+
+msgid "Barbed Wire Fence Corner"
+msgstr "铁丝网围栏角"
+
+msgid "Chainlink Fence"
+msgstr "铁丝网围栏"
+
+msgid "Chainlink Fence Corner"
+msgstr "铁丝网围栏角"
+
+msgid "Wrought Iron fence (type 2)"
+msgstr "锻铁栅栏（2型）"
+
+msgid "Wrought Iron fence (type 2) Corner"
+msgstr "锻铁围栏（2类）转角"
+

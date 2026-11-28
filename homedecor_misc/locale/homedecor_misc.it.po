@@ -1,0 +1,146 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: it\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Textured Ceiling Paint"
+msgstr "Vernice con trama per il soffitto"
+
+msgid "Drop-Ceiling Tile"
+msgstr "Piastrella del controsoffitto"
+
+msgid "small"
+msgstr ""
+
+msgid "large"
+msgstr ""
+
+msgid "persian"
+msgstr ""
+
+msgid "Rug (@1)"
+msgstr ""
+
+msgid "black"
+msgstr ""
+
+msgid "green"
+msgstr ""
+
+msgid "terracotta"
+msgstr ""
+
+msgid "Flower Pot (@1)"
+msgstr ""
+
+msgid "Rose"
+msgstr ""
+
+msgid "Tulip"
+msgstr ""
+
+msgid "Yellow Dandelion"
+msgstr ""
+
+msgid "White Dandelion"
+msgstr ""
+
+msgid "Blue Geranium"
+msgstr ""
+
+msgid "Viola"
+msgstr "viola"
+
+msgid "Cactus"
+msgstr ""
+
+msgid "Bonsai"
+msgstr ""
+
+msgid "Potted flower (@1)"
+msgstr ""
+
+msgid "Brass Pole"
+msgstr "Palo di ottone"
+
+msgid "Wrought Iron Pole"
+msgstr "Palo di ferro battuto"
+
+msgid "Fishtank"
+msgstr ""
+
+msgid "Fishtank (lighted)"
+msgstr ""
+
+msgid "Cardboard box (big)"
+msgstr ""
+
+msgid "Cardboard box"
+msgstr ""
+
+msgid "DVD/CD cabinet"
+msgstr ""
+
+msgid "Pool Table"
+msgstr "Tavolo"
+
+msgid "Piano"
+msgstr ""
+
+msgid "Trophy"
+msgstr ""
+
+msgid "Sport bench"
+msgstr ""
+
+msgid "Skateboard"
+msgstr ""
+
+msgid "wood"
+msgstr ""
+
+msgid "dark topped"
+msgstr ""
+
+msgid "brass"
+msgstr ""
+
+msgid "wrought iron"
+msgstr "Palo di ferro battuto"
+
+msgid "diagonal"
+msgstr ""
+
+msgid "horizontal"
+msgstr ""
+
+msgid "Banister for Stairs (@1, @2)"
+msgstr ""
+
+msgid "Spiral Staircase"
+msgstr ""
+
+msgid "not enough space"
+msgstr ""
+
+msgid "Japanese tatami"
+msgstr ""
+
+msgid "Dartboard"
+msgstr ""
+
+msgid "Small Flower Pot"
+msgstr "Vaso per fiori di plastica nera"
+
+msgid "Japanese wall (top)"
+msgstr ""
+
+msgid "Japanese wall"
+msgstr ""
+
+msgid "Japanese wall (bottom)"
+msgstr ""
+

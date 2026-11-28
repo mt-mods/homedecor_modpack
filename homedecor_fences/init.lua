@@ -407,15 +407,15 @@ homedecor.register("fence_wrought_iron_2", {
 				{ "homedecor:pole_wrought_iron", "iron_lump" },
 				{ "homedecor:pole_wrought_iron", "iron_lump" },
 			},
-		}
-	},
-	{
-		type = "shapeless",
-		output = "homedecor:fence_wrought_iron_2 2",
-		recipe = {
-			"homedecor:fence_wrought_iron_2_corner",
 		},
-	}
+		{
+			type = "shapeless",
+			output = "homedecor:fence_wrought_iron_2 2",
+			recipe = {
+				"homedecor:fence_wrought_iron_2_corner",
+			},
+		},
+	},
 })
 
 homedecor.register("fence_wrought_iron_2_corner", {

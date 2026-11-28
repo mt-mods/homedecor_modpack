@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Filing cabinet"
+msgstr "Armário sob a Pia"
+
+msgid "Desk"
+msgstr "Escrivaninha"
+
+msgid "Desk globe"
+msgstr "Globo da terra"
+
+msgid "Calendar"
+msgstr "Calendário"
+
+msgid "Date (right-click to update):\n@1"
+msgstr "Data (clique com o botão direito para atualizar):\n@1"
+

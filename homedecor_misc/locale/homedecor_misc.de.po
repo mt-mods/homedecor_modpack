@@ -1,0 +1,146 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Textured Ceiling Paint"
+msgstr "Deckenfarbe"
+
+msgid "Drop-Ceiling Tile"
+msgstr "Abgehängte Deckenkachel"
+
+msgid "small"
+msgstr ""
+
+msgid "large"
+msgstr ""
+
+msgid "persian"
+msgstr ""
+
+msgid "Rug (@1)"
+msgstr "Teppich (@1)"
+
+msgid "black"
+msgstr "schwarz"
+
+msgid "green"
+msgstr "grün"
+
+msgid "terracotta"
+msgstr "Terrakotta"
+
+msgid "Flower Pot (@1)"
+msgstr "Blumentopf (@1)"
+
+msgid "Rose"
+msgstr "Rose"
+
+msgid "Tulip"
+msgstr "Tulpe"
+
+msgid "Yellow Dandelion"
+msgstr "Gelber Löwenzahn"
+
+msgid "White Dandelion"
+msgstr "Weißer Löwenzahn"
+
+msgid "Blue Geranium"
+msgstr "Blaue Geranie"
+
+msgid "Viola"
+msgstr "Veilchen"
+
+msgid "Cactus"
+msgstr "Kaktus"
+
+msgid "Bonsai"
+msgstr "Bonsai"
+
+msgid "Potted flower (@1)"
+msgstr "Eingetopfte Blume (@1)"
+
+msgid "Brass Pole"
+msgstr "Messingstange"
+
+msgid "Wrought Iron Pole"
+msgstr "Schmiedeeiserne Stange"
+
+msgid "Fishtank"
+msgstr "Aquarium"
+
+msgid "Fishtank (lighted)"
+msgstr "Beleuchtetes Aquarium"
+
+msgid "Cardboard box (big)"
+msgstr "Karton (groß)"
+
+msgid "Cardboard box"
+msgstr "Karton"
+
+msgid "DVD/CD cabinet"
+msgstr "DVD-/CD-Regal"
+
+msgid "Pool Table"
+msgstr "Billardtisch"
+
+msgid "Piano"
+msgstr "Klavier"
+
+msgid "Trophy"
+msgstr "Trophäe"
+
+msgid "Sport bench"
+msgstr "Fitnessgerät"
+
+msgid "Skateboard"
+msgstr "Skateboard"
+
+msgid "wood"
+msgstr "Holz"
+
+msgid "dark topped"
+msgstr "dunkler Handlauf"
+
+msgid "brass"
+msgstr "Messing"
+
+msgid "wrought iron"
+msgstr "Schmiedeeisen"
+
+msgid "diagonal"
+msgstr "diagonal"
+
+msgid "horizontal"
+msgstr "horizontal"
+
+msgid "Banister for Stairs (@1, @2)"
+msgstr "Treppengeländer (@1, @2)"
+
+msgid "Spiral Staircase"
+msgstr ""
+
+msgid "not enough space"
+msgstr "nicht genügend Platz"
+
+msgid "Japanese tatami"
+msgstr "Japanische Tatami"
+
+msgid "Dartboard"
+msgstr "Dartscheibe"
+
+msgid "Small Flower Pot"
+msgstr "Kleiner Blumentopf"
+
+msgid "Japanese wall (top)"
+msgstr "Japanische Wand (oben)"
+
+msgid "Japanese wall"
+msgstr "Japanische Wand"
+
+msgid "Japanese wall (bottom)"
+msgstr "Japanische Wand (unten)"
+

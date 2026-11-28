@@ -1,0 +1,32 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: it\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Bed"
+msgstr "rosso"
+
+msgid "Bed (king sized)"
+msgstr ""
+
+msgid "mahogany"
+msgstr ""
+
+msgid "oak"
+msgstr ""
+
+msgid "Nightstand with One Drawer (@1)"
+msgstr "Comodino in quercia con un cassetto (@1)"
+
+msgid "One-drawer Nightstand"
+msgstr "Comodino a singolo cassetto"
+
+msgid "Nightstand with Two Drawers (@1)"
+msgstr "Comodino in quercia con due cassetti (@1)"
+
+msgid "Two-drawer Nightstand"
+msgstr "Comodino a doppio cassetto"
+

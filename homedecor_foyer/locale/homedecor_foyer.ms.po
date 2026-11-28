@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ms\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Wall-mounted coat rack"
+msgstr "Penyangkut Baju Dinding"
+
+msgid "Coat tree"
+msgstr "Penyangkut Baju Berdiri"
+
+msgid "Green welcome mat"
+msgstr "Alas Kaki \"Welcome\" Hijau"
+
+msgid "Brown welcome mat"
+msgstr "Alas Kaki \"Welcome\" Perang"
+
+msgid "Grey welcome mat"
+msgstr "Alas Kaki \"Welcome\" Kelabu"
+

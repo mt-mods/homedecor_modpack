@@ -1,0 +1,62 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Plain Wooden Door"
+msgstr "Porte en bois simple"
+
+msgid "Fancy Wood/Glass Door"
+msgstr "Porte chic en bois et verre"
+
+msgid "French door, Oak-colored"
+msgstr "Porte française, couleur chêne"
+
+msgid "French door, Mahogany-colored"
+msgstr "Porte française, couleur acajou"
+
+msgid "French door, White"
+msgstr "Porte française, blanche"
+
+msgid "Basic white panel Door"
+msgstr "Porte blanche simple à panneaux"
+
+msgid "Wrought Iron Gate/Door"
+msgstr "Porte en fer forgé"
+
+msgid "Wooden Carolina door"
+msgstr "Porte en pin de caroline"
+
+msgid "Wooden door with glass insert, type 3"
+msgstr "Porte en bois avec fenêtre en verre, type 3"
+
+msgid "Mahogany Closet Door"
+msgstr "Porte de placard en acajou"
+
+msgid "Oak Closet Door"
+msgstr "Porte de placard en chêne"
+
+msgid "Unpainted Picket Fence Gate"
+msgstr "Portillon en piquets bruts"
+
+msgid "White Picket Fence Gate"
+msgstr "Portillon en piquets blancs"
+
+msgid "Barbed Wire Fence Gate"
+msgstr "Portillon en fil barbelé"
+
+msgid "Chainlink Fence Gate"
+msgstr "Portillon grillagé"
+
+msgid "\"Half\" Door"
+msgstr "Demi-porte"
+
+msgid "\"Half\" Door (white)"
+msgstr "Demi-porte (blanche)"
+
+msgid "Japanese-style door"
+msgstr "Porte japonaise"
+

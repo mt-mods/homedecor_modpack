@@ -1,0 +1,65 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ms\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Granite"
+msgstr "Granit"
+
+msgid "Grate"
+msgstr "Jeriji"
+
+msgid "Streak Free Glass"
+msgstr "Kaca Bebas Calar"
+
+msgid "Wood Framed Glass"
+msgstr "Kaca Berbingkai Kayu"
+
+msgid "Adobe"
+msgstr "Adob"
+
+msgid "Fake Grass"
+msgstr "Rumput Tiruan"
+
+msgid "Hardwood"
+msgstr "Kayu Keras"
+
+msgid "Roof block"
+msgstr "Blok Bumbung"
+
+msgid "Tar"
+msgstr "Tar"
+
+msgid "Marble"
+msgstr "Marmar"
+
+msgid "Brobble Spread"
+msgstr "Sebaran Batu Merah"
+
+msgid "Gravel Spread"
+msgstr "Sebaran Kelikir"
+
+msgid "Tarmac Spread"
+msgstr "Sebaran Tar"
+
+msgid "Terrycloth towel"
+msgstr "Kain Tuala"
+
+msgid "Chess board tiling"
+msgstr "Jubin Papan Catur"
+
+msgid "Fireplace"
+msgstr "Pendiangan"
+
+msgid "Small bundle of sticks"
+msgstr "Seberkas Kecil Serpihan Kayu"
+
+msgid "Tar base"
+msgstr "Campuran Tar"
+
+msgid "Tar Knife"
+msgstr "Pisau Tar"
+

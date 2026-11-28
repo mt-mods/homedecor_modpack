@@ -1,0 +1,48 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Window (quartered)"
+msgstr "Окно (разделённое)"
+
+msgid "Window (plain)"
+msgstr "Окно (простое)"
+
+msgid "Window Blinds (thick)"
+msgstr "Жалюзи (широкие)"
+
+msgid "Window Blinds (thin)"
+msgstr "Жалюзи (узкие)"
+
+msgid "Curtains"
+msgstr "Шторы"
+
+msgid "Curtains (open)"
+msgstr "Шторы"
+
+msgid "brass"
+msgstr "латунь"
+
+msgid "wrought iron"
+msgstr "кованное железо"
+
+msgid "wood"
+msgstr "дерево"
+
+msgid "Curtain Rod (@1)"
+msgstr "Карниз для штор (@1)"
+
+msgid "Window flowerbox"
+msgstr "Оконный цветочный ящик"
+
+msgid "Stained Glass"
+msgstr "Витражное стекло"
+
+msgid "Wooden Shutter"
+msgstr "Деревянные ставни"
+

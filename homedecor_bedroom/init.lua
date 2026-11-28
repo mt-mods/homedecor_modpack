@@ -67,7 +67,7 @@ homedecor.register("bed_regular", {
 			return homedecor.bed_expansion(pos, placer, itemstack, pointed_thing)
 		end
 	end,
-	after_dig_node = function(pos, oldnode, oldmetadata, digger)
+	after_dig_node = function(pos)
 		homedecor.unextend_bed(pos)
 	end,
 	preserve_metadata = unifieddyes.preserve_metadata,
@@ -111,11 +111,11 @@ homedecor.register("bed_extended", {
 	},
 	expand = { forward = "air" },
 	on_rotate = sc_disallow or nil,
-	after_dig_node = function(pos, oldnode, oldmetadata, digger)
+	after_dig_node = function(pos)
 		homedecor.unextend_bed(pos)
 	end,
 	preserve_metadata = unifieddyes.preserve_metadata,
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos, node, clicker, itemstack)
 		if bed_on_rightclick then
 			bed_on_rightclick(pos, node, clicker)
 		end
@@ -148,7 +148,7 @@ homedecor.register("bed_kingsize", {
 	after_place_node = function(pos, placer, itemstack, pointed_thing)
 		unifieddyes.fix_rotation_nsew(pos, placer, itemstack, pointed_thing)
 	end,
-	after_dig_node = function(pos, oldnode, oldmetadata, digger)
+	after_dig_node = function(_pos, _oldnode, _oldmetadata, digger)
 		local inv = digger:get_inventory()
 		if digger:get_player_control().sneak and inv:room_for_item("main", "homedecor:bed_regular 2") then
 			inv:remove_item("main", "homedecor:bed_kingsize 1")
@@ -156,7 +156,7 @@ homedecor.register("bed_kingsize", {
 		end
 	end,
 	preserve_metadata = unifieddyes.preserve_metadata,
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos, node, clicker, itemstack)
 		if bed_on_rightclick then
 			bed_on_rightclick(pos, node, clicker)
 		end

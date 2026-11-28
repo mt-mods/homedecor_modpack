@@ -1,0 +1,71 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Refrigerator (stainless steel)"
+msgstr "冰箱（不锈钢）"
+
+msgid "Refrigerator"
+msgstr "冰箱"
+
+msgid "Oven"
+msgstr "烤箱"
+
+msgid "Oven (stainless steel)"
+msgstr "烤箱（不锈钢）"
+
+msgid "Microwave Oven"
+msgstr "微波炉"
+
+msgid "Dishwasher"
+msgstr "洗碗机"
+
+msgid "granite"
+msgstr "花岗岩"
+
+msgid "marble"
+msgstr "大理石"
+
+msgid "steel"
+msgstr "钢"
+
+msgid "wood"
+msgstr "木材"
+
+msgid "Dishwasher (@1)"
+msgstr "洗碗机（@1）"
+
+msgid "Kitchen Cabinet"
+msgstr "厨柜"
+
+msgid "Kitchen Cabinet with drawers"
+msgstr ""
+
+msgid "Kitchen Cabinet (@1 top)"
+msgstr "厨柜（@1顶）"
+
+msgid "Kitchen Cabinet with drawers (@1 top)"
+msgstr ""
+
+msgid "Half-height Kitchen Cabinet (on ceiling)"
+msgstr "半高厨柜（悬挂式）"
+
+msgid "Kitchen Cabinet with sink"
+msgstr "带水槽的橱柜"
+
+msgid "Under-sink cabinet"
+msgstr "水槽柜下"
+
+msgid "Copper pans"
+msgstr "铜锅"
+
+msgid "Kitchen Faucet"
+msgstr "厨房水龙头"
+
+msgid "Paper towels"
+msgstr "纸巾"
+

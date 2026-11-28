@@ -108,7 +108,7 @@ local def = {
 				itemstack:get_name(), "placeholder")
 	end,
 
-	can_dig = function(pos,player)
+	can_dig = function(pos)
 
 		local meta = core.get_meta(pos)
 
@@ -149,7 +149,7 @@ local def = {
 		)
 	end,
 
-	on_receive_fields = function(pos, formname, fields, sender)
+	on_receive_fields = function(_pos, _formname, fields, sender)
 
 		if fields.default then
 

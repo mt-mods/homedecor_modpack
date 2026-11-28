@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Thick Glowlight"
+msgstr "Dalle lumineuse épaisse"
+
+msgid "Thin Glowlight"
+msgstr "Dalle lumineuse fine"
+
+msgid "Small Glowlight Cube"
+msgstr "Petit cube lumineux"
+
+msgid "Plasma Lamp/Light"
+msgstr "Lampe plasma"
+
+msgid "Ground Lantern/Light"
+msgstr "Lanterne de jardin"
+
+msgid "Hanging Lantern/Light"
+msgstr "Lanterne suspendue"
+
+msgid "Ceiling Lantern/Light"
+msgstr "Lanterne de plafond"
+
+msgid "Lattice lantern/Light (large)"
+msgstr "Lanterne à grille (grande)"
+
+msgid "Lattice lantern/light (small)"
+msgstr "Lanterne à grille (petite)"
+
+msgid "Desk Lamp/Light"
+msgstr "Lampe de bureau"
+
+msgid "Ceiling Lamp/Light"
+msgstr "Plafonnier"
+
+msgid "Table Lamp/Light"
+msgstr "Lampe de table"
+
+msgid "Standing Lamp/Light"
+msgstr "Lampe à pied"
+
+msgid "Plasma Ball/light"
+msgstr "Boule plasma"
+
+msgid "Rope lighting (on floor)"
+msgstr ""
+
+msgid "Rope lighting (on ceiling)"
+msgstr ""
+
+msgid "Wall Lamp/light"
+msgstr "Lampe murale"
+
+msgid "Thick Candle"
+msgstr "Grosse bougie"
+
+msgid "Thin Candle"
+msgstr "Petite bougie"
+
+msgid "Candlestick (wrought iron)"
+msgstr "Chandelier (fer forgé)"
+
+msgid "Candlestick (brass)"
+msgstr "Chandelier (laiton)"
+
+msgid "Wall sconce"
+msgstr "Bougeoir mural"
+
+msgid "Oil lamp/Light (hurricane)"
+msgstr "Lampe tempête"
+
+msgid "Oil Lamp/Light (tabletop)"
+msgstr "Lampe à huile"
+
+msgid "Hanging chain (ceiling mount, steel)"
+msgstr "Chaine suspendue (plafonnier, acier)"
+
+msgid "Hanging chain (ceiling mount, brass)"
+msgstr "Chaine suspendue (plafonnier, laiton)"
+
+msgid "Chandelier (steel)"
+msgstr "Chandelier (acier)"
+
+msgid "Chandelier (brass)"
+msgstr "Chandelier (laiton)"
+
+msgid "Wall Torch"
+msgstr "Torche murale"
+

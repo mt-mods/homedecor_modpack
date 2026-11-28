@@ -7,7 +7,7 @@ local has_safe_hopper = has_hopper and
 	-- mod from https://notabug.org/TenPlus1/hopper respects the owner since 20220123
 	(hopper.version and hopper.version >= "20220123"))
 
-local default_can_dig = function(pos,player)
+local default_can_dig = function(pos)
 	local meta = core.get_meta(pos)
 	return meta:get_inventory():is_empty("main")
 end
@@ -85,20 +85,22 @@ function homedecor.handle_inventory(name, def, original_def)
 			local meta = core.get_meta(pos)
 			meta:get_inventory():set_size("main", size)
 			meta:set_string("formspec", inventory.formspec or get_formspec_by_size(size))
-			if on_construct then on_construct(pos) end
+			if on_construct then
+				on_construct(pos)
+			end
 		end
 	end
 
 	def.can_dig = def.can_dig or default_can_dig
 	def.on_metadata_inventory_move = def.on_metadata_inventory_move or
-			function(pos, from_list, from_index, to_list, to_index, count, player)
+			function(pos, _from_list, _from_index, _to_list, _to_index, _count, player)
 		core.log("action", player:get_player_name().." moves stuff in "..name.." at "..core.pos_to_string(pos))
 	end
-	def.on_metadata_inventory_put = def.on_metadata_inventory_put or function(pos, listname, index, stack, player)
+	def.on_metadata_inventory_put = def.on_metadata_inventory_put or function(pos, _listname, _index, stack, player)
 		core.log("action", player:get_player_name().." moves "..stack:get_name()
 			.." to "..name.." at "..core.pos_to_string(pos))
 	end
-	def.on_metadata_inventory_take = def.on_metadata_inventory_take or function(pos, listname, index, stack, player)
+	def.on_metadata_inventory_take = def.on_metadata_inventory_take or function(pos, _listname, _index, stack, player)
 		core.log("action", player:get_player_name().." takes "..stack:get_name()
 			.." from "..name.." at "..core.pos_to_string(pos))
 	end

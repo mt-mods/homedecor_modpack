@@ -1,0 +1,32 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Bed"
+msgstr "Bett"
+
+msgid "Bed (king sized)"
+msgstr "Breites Doppelbett"
+
+msgid "mahogany"
+msgstr "Mahagoni"
+
+msgid "oak"
+msgstr "Eiche"
+
+msgid "Nightstand with One Drawer (@1)"
+msgstr "Nachttisch mit einer Schublade (@1)"
+
+msgid "One-drawer Nightstand"
+msgstr "Nachttisch mit einer Schublade"
+
+msgid "Nightstand with Two Drawers (@1)"
+msgstr "Nachttisch mit zwei Schubladen (@1)"
+
+msgid "Two-drawer Nightstand"
+msgstr "Nachttisch mit zwei Schubladen"
+

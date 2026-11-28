@@ -216,7 +216,7 @@ homedecor.register("fishtank", {
 	_sound_def = {
 		key = "node_sound_glass_defaults",
 	},
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos, node, _clicker, itemstack)
 		core.set_node(pos, {name = "homedecor:fishtank_lighted", param2 = node.param2})
 		return itemstack
 	end
@@ -241,7 +241,7 @@ homedecor.register("fishtank_lighted", {
 	_sound_def = {
 		key = "node_sound_glass_defaults",
 	},
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos, node, _clicker, itemstack)
 		core.set_node(pos, {name = "homedecor:fishtank", param2 = node.param2})
 		return itemstack
 	end,
@@ -570,7 +570,7 @@ homedecor.register("spiral_staircase", {
 		key = "node_sound_wood_defaults",
 	},
 	on_rotate = core.get_modpath("screwdriver") and screwdriver.rotate_simple or nil,
-	after_place_node = function(pos, placer, itemstack, pointed_thing)
+	after_place_node = function(pos, placer)
 		local fdir = core.dir_to_facedir(placer:get_look_dir())
 		local leftx =  homedecor.fdir_to_left[fdir+1][1]
 		local leftz =  homedecor.fdir_to_left[fdir+1][2]
@@ -604,7 +604,7 @@ homedecor.register("spiral_staircase", {
 	end
 })
 
-core.register_on_placenode(function(pos, newnode, placer, oldnode, itemstack, pointed_thing)
+core.register_on_placenode(function(pos, newnode, placer)
 	local belownode = core.get_node({ x = pos.x, y = pos.y - 1, z = pos.z })
 
 	if newnode.name ~= "homedecor:spiral_staircase"

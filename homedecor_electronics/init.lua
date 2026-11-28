@@ -13,7 +13,7 @@ homedecor.register("speaker", {
 	_sound_def = {
 		key = "node_sound_wood_defaults",
 	},
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos, node)
 		core.set_node(pos, {name = "homedecor:speaker_open", param2 = node.param2})
 	end,
 	crafts = {
@@ -47,7 +47,7 @@ homedecor.register("speaker_open", {
 	_sound_def = {
 		key = "node_sound_wood_defaults",
 	},
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos, node)
 		core.set_node(pos, {name = "homedecor:speaker", param2 = node.param2})
 	end
 })

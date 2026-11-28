@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Wall-mounted coat rack"
+msgstr "Wandgarderobe"
+
+msgid "Coat tree"
+msgstr "Kleiderständer"
+
+msgid "Green welcome mat"
+msgstr "Grüner Fußabtreter"
+
+msgid "Brown welcome mat"
+msgstr "Brauner Fußabtreter"
+
+msgid "Grey welcome mat"
+msgstr "Grauer Fußabtreter"
+

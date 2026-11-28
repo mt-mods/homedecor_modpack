@@ -114,13 +114,17 @@ local function generate_door(def)
 		groups = {choppy = 2, oddly_breakable_by_hand = 2, flammable = 2},
 		mesecons = {
 			effector = {
-				action_on = function(pos, node)
+				action_on = function(pos)
 					local door = doors.get(pos)
-					if door then door:open() end
+					if door then
+						door:open()
+					end
 				end,
-				action_off = function(pos, node)
+				action_off = function(pos)
 					local door = doors.get(pos)
-					if door then door:close() end
+					if door then
+						door:close()
+					end
 				end,
 				rules = core.global_exists("mesecon") and mesecon.rules.pplate or nil
 			}
@@ -128,7 +132,9 @@ local function generate_door(def)
 	}
 
 	for k, v in pairs(default_settings) do
-		if not def[k] then def[k] = v end
+		if not def[k] then
+			def[k] = v
+		end
 	end
 
 	def.name = nil
@@ -143,7 +149,9 @@ for _, door in ipairs(door_list) do
 	--hack to get around doors not allowing custom meshes
 	if mesh then
 		for _, v in pairs(door_types) do
-			if door_conversion[v] then v=door_conversion[v] end
+			if door_conversion[v] then
+				v=door_conversion[v]
+			end
 			core.override_item("doors:homedecor_" .. name .. v, {
 				mesh = mesh .. v .. ".obj"
 			})
@@ -270,7 +278,7 @@ for i, g in ipairs(gate_list) do
 			type = "fixed",
 			fixed = gate_models_closed[i]
 		},
-		on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+		on_rightclick = function(pos, node, clicker, itemstack)
 			homedecor_doors_and_gates.flip_gate(pos, node, clicker, gate, "closed")
 			return itemstack
 		end,
@@ -303,7 +311,7 @@ for i, g in ipairs(gate_list) do
 		tiles[3]
 	}
     def.drop = "homedecor:gate_"..gate.."_closed"
-	def.on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	def.on_rightclick = function(pos, node, clicker, itemstack)
         homedecor_doors_and_gates.flip_gate(pos, node, clicker, gate, "open")
         return itemstack
 	end
@@ -327,7 +335,7 @@ core.register_alias("homedecor:fence_picket_gate_closed",       "homedecor:gate_
 core.register_alias("homedecor:fence_picket_gate_white_open",   "homedecor:gate_picket_white_open")
 core.register_alias("homedecor:fence_picket_gate_white_closed", "homedecor:gate_picket_white_closed")
 
-function homedecor_doors_and_gates.flip_gate(pos, node, player, gate, oc)
+function homedecor_doors_and_gates.flip_gate(pos, node, _player, gate, oc)
 
 
 	local fdir = node.param2 or 0
@@ -382,7 +390,7 @@ homedecor.register("door_japanese_closed", {
 		fixed = {-0.5, -0.5, -0.0625, 0.5, 1.5, 0},
 	},
 	expand = { top = "placeholder" },
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos, node, _clicker, itemstack)
 		core.set_node(pos, {name = "homedecor:door_japanese_open", param2 = node.param2})
 		return itemstack
 	end
@@ -406,7 +414,7 @@ homedecor.register("door_japanese_open", {
 		fixed = {-1.5, -0.5, -0.0625, -0.5, 1.5, 0},
 	},
 	expand = { top = "placeholder" },
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos, node, _clicker, itemstack)
 		core.set_node(pos, {name = "homedecor:door_japanese_closed", param2 = node.param2})
 		return itemstack
 	end,

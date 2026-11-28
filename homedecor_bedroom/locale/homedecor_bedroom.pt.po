@@ -1,0 +1,32 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Bed"
+msgstr "Cama"
+
+msgid "Bed (king sized)"
+msgstr "Cama (tamanho king)"
+
+msgid "mahogany"
+msgstr "mogno"
+
+msgid "oak"
+msgstr "carvalho"
+
+msgid "Nightstand with One Drawer (@1)"
+msgstr "Mesa de Cabeceira com Gaveta (@1)"
+
+msgid "One-drawer Nightstand"
+msgstr "Mesinha de Uma Gaveta"
+
+msgid "Nightstand with Two Drawers (@1)"
+msgstr "Mesa de Cabeceira com Duas Gavetas (@1)"
+
+msgid "Two-drawer Nightstand"
+msgstr "Mesinha de Duas Gavetas"
+

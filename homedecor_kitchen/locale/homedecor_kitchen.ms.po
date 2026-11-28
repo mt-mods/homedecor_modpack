@@ -1,0 +1,71 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ms\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Refrigerator (stainless steel)"
+msgstr "Peti Sejuk (Keluli Tahan Karat)"
+
+msgid "Refrigerator"
+msgstr "Peti Sejuk"
+
+msgid "Oven"
+msgstr "Ketuhar"
+
+msgid "Oven (stainless steel)"
+msgstr "Ketuhar (Keluli Tahan Karat)"
+
+msgid "Microwave Oven"
+msgstr "Ketuhar Gelombang Mikro"
+
+msgid "Dishwasher"
+msgstr "Mesin Basuh Pinggan Mangkuk"
+
+msgid "granite"
+msgstr "Granit"
+
+msgid "marble"
+msgstr "Marmar"
+
+msgid "steel"
+msgstr "Keluli"
+
+msgid "wood"
+msgstr "Kayu"
+
+msgid "Dishwasher (@1)"
+msgstr "Mesin Basuh Pinggan Mangkuk (@1)"
+
+msgid "Kitchen Cabinet"
+msgstr "Kabinet Dapur"
+
+msgid "Kitchen Cabinet with drawers"
+msgstr ""
+
+msgid "Kitchen Cabinet (@1 top)"
+msgstr "Kabinet Dapur (Beralaskan @1)"
+
+msgid "Kitchen Cabinet with drawers (@1 top)"
+msgstr ""
+
+msgid "Half-height Kitchen Cabinet (on ceiling)"
+msgstr "Kabinet Dapur Separuh (dekat siling)"
+
+msgid "Kitchen Cabinet with sink"
+msgstr "Kabinet Dapur dengan Sinki"
+
+msgid "Under-sink cabinet"
+msgstr "Kabinet Bawah Sinki"
+
+msgid "Copper pans"
+msgstr "Kuali Leper Tembaga"
+
+msgid "Kitchen Faucet"
+msgstr "Kepala Paip Dapur"
+
+msgid "Paper towels"
+msgstr "Tuala Dapur Pakai Buang"
+

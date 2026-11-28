@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "homedecor_plasmascreen"
+msgid "Plasma Screen TV Stand"
+msgstr "Plasmafernseherbildschirmständer"
+
+msgctxt "homedecor_plasmascreen"
+msgid "Plasma TV"
+msgstr "Plasmafernseher"
+
+msgctxt "homedecor_plasmascreen"
+msgid "Plasma TV (off)"
+msgstr "Plasmafernseher (aus)"
+

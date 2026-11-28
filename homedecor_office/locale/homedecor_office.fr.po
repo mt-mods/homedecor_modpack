@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Filing cabinet"
+msgstr "Meuble de rangement"
+
+msgid "Desk"
+msgstr "Bureau"
+
+msgid "Desk globe"
+msgstr "Globe de bureau"
+
+msgid "Calendar"
+msgstr "Calendrier"
+
+msgid "Date (right-click to update):\n@1"
+msgstr "Date (clic-droit pour mettre à jour) :\n@1"
+

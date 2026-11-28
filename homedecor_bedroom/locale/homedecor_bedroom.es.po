@@ -1,0 +1,32 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Bed"
+msgstr "Cama"
+
+msgid "Bed (king sized)"
+msgstr "Cama (tamaño grande)"
+
+msgid "mahogany"
+msgstr "caoba"
+
+msgid "oak"
+msgstr "roble"
+
+msgid "Nightstand with One Drawer (@1)"
+msgstr "Mesa de luz con un cajón (@1)"
+
+msgid "One-drawer Nightstand"
+msgstr "Mesa de luz con un cajón"
+
+msgid "Nightstand with Two Drawers (@1)"
+msgstr "Mesa de luz con dos cajones (@1)"
+
+msgid "Two-drawer Nightstand"
+msgstr "Mesa de luz con dos cajones"
+

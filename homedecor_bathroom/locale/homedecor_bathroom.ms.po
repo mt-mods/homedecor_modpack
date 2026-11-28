@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ms\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Bathroom/kitchen tiles (dark)"
+msgstr "Jubin Dapur/Bilik Mandi (Gelap)"
+
+msgid "Bathroom/kitchen tiles (medium)"
+msgstr "Jubin Dapur/Bilik Mandi (Biasa)"
+
+msgid "Bathroom/kitchen tiles (light)"
+msgstr "Jubin Dapur/Bilik Mandi (Cerah)"
+
+msgid "Towel rod with towel"
+msgstr "Ampaian Beserta Tuala"
+
+msgid "Medicine cabinet"
+msgstr "Kabinet Ubat"
+
+msgid "Toilet"
+msgstr "Tandas"
+
+msgid "Toilet paper"
+msgstr "Tisu Tandas"
+
+msgid "Bathroom Sink"
+msgstr "Sinki Bilik Mandi"
+
+msgid "Bathroom taps/faucet"
+msgstr "Kepala Paip Bilik Mandi"
+
+msgid "Bathroom taps/faucet (brass)"
+msgstr "Kepala Paip Bilik Mandi (Loyang)"
+
+msgid "Shower Tray"
+msgstr "Lubang Air Mandi"
+
+msgid "Shower Head"
+msgstr "Kepala Pancuran"
+
+msgid "Bathtub, clawfoot, with brass taps"
+msgstr "Tab Mandi Berkaki Cakar, dengan Kepala Paip Loyang"
+
+msgid "Bathtub, clawfoot, with chrome taps"
+msgstr "Tab Mandi Berkaki Cakar, dengan Kepala Paip Krom"
+
+msgid "Bathroom sundries set"
+msgstr "Set Barangan Bilik Mandi"
+

@@ -1,0 +1,146 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Textured Ceiling Paint"
+msgstr "Pintura Texturizada do Teto"
+
+msgid "Drop-Ceiling Tile"
+msgstr "Placa de Teto"
+
+msgid "small"
+msgstr ""
+
+msgid "large"
+msgstr ""
+
+msgid "persian"
+msgstr ""
+
+msgid "Rug (@1)"
+msgstr "Carpete (@1)"
+
+msgid "black"
+msgstr ""
+
+msgid "green"
+msgstr ""
+
+msgid "terracotta"
+msgstr ""
+
+msgid "Flower Pot (@1)"
+msgstr "Vaso de Flores (@1)"
+
+msgid "Rose"
+msgstr "Rosa"
+
+msgid "Tulip"
+msgstr "Tulipa"
+
+msgid "Yellow Dandelion"
+msgstr "Dente de Leão Amarelo"
+
+msgid "White Dandelion"
+msgstr "Dente de Leão Branco"
+
+msgid "Blue Geranium"
+msgstr "Gerânio Azul"
+
+msgid "Viola"
+msgstr "Violeta"
+
+msgid "Cactus"
+msgstr "Cacto"
+
+msgid "Bonsai"
+msgstr "Bonsai"
+
+msgid "Potted flower (@1)"
+msgstr "Vaso de Flor (@1)"
+
+msgid "Brass Pole"
+msgstr "Poste de bronze"
+
+msgid "Wrought Iron Pole"
+msgstr "Poste de Ferro Forjado"
+
+msgid "Fishtank"
+msgstr "Aquário"
+
+msgid "Fishtank (lighted)"
+msgstr "Aquário (iluminado)"
+
+msgid "Cardboard box (big)"
+msgstr "Caixa de Papelão (grande)"
+
+msgid "Cardboard box"
+msgstr "Caixa de Papelão"
+
+msgid "DVD/CD cabinet"
+msgstr "Gabinete de DVD/CD"
+
+msgid "Pool Table"
+msgstr "Mesa de Sinuca"
+
+msgid "Piano"
+msgstr "Piano"
+
+msgid "Trophy"
+msgstr "Troféu"
+
+msgid "Sport bench"
+msgstr "Supino Reto"
+
+msgid "Skateboard"
+msgstr "Skate"
+
+msgid "wood"
+msgstr "madeira"
+
+msgid "dark topped"
+msgstr "coberto escuro"
+
+msgid "brass"
+msgstr "latão"
+
+msgid "wrought iron"
+msgstr "ferro forjado"
+
+msgid "diagonal"
+msgstr "diagonal"
+
+msgid "horizontal"
+msgstr "horizontal"
+
+msgid "Banister for Stairs (@1, @2)"
+msgstr "Corrimão para Escadas (@1, @2)"
+
+msgid "Spiral Staircase"
+msgstr ""
+
+msgid "not enough space"
+msgstr "espaço insuficiente"
+
+msgid "Japanese tatami"
+msgstr "Tatami Japonês"
+
+msgid "Dartboard"
+msgstr "Alvo"
+
+msgid "Small Flower Pot"
+msgstr "Vaso de Flor Pequeno"
+
+msgid "Japanese wall (top)"
+msgstr "Divisória japonesa (superior)"
+
+msgid "Japanese wall"
+msgstr "Divisória japonesa"
+
+msgid "Japanese wall (bottom)"
+msgstr "Divisória japonesa (inferior)"
+

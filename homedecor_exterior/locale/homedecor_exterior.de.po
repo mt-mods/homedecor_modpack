@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Barbecue"
+msgstr "Grill"
+
+msgid "Doghouse"
+msgstr "Hundehütte"
+
+msgid "Garden stone path"
+msgstr "Gartensteinpfad"
+
+msgid "wood"
+msgstr "Holz"
+
+msgid "white wood"
+msgstr "weißes Holz"
+
+msgid "wood, with vegetation"
+msgstr "Holz mit Vegetation"
+
+msgid "white wood, with vegetation"
+msgstr "weißes Holz mit Vegetation"
+
+msgid "Garden Lattice (@1)"
+msgstr "Gartenzaun (@1)"
+
+msgid "Tree's swing"
+msgstr "Baumschaukel"
+
+msgid "No room under there to hang a swing."
+msgstr "Darunter ist kein Platz zum Aufhängen einer Schaukel."
+
+msgid ""
+"You have to point at the bottom side of an overhanging object to place a "
+"swing."
+msgstr ""
+"Um eine Schaukel zu plazieren, muss auf die Unterseite eines überhängenden "
+"Objektes gezeigt werden."
+
+msgid "Water well"
+msgstr "Wasserbrunnen"
+
+msgid "No room in your inventory to add a filled bucket!"
+msgstr "Kein Platz im Inventar für einen vollen Eimer."
+
+msgid "green"
+msgstr "grün"
+
+msgid "red"
+msgstr "rot"
+
+msgid "yellow"
+msgstr "gelb"
+
+msgid "Shrubbery (large, @1)"
+msgstr "Gebüsch (@1)"
+
+msgid "Shrubbery (@1)"
+msgstr "Gebüsch (@1)"
+

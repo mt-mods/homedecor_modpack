@@ -1,0 +1,71 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: it\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Refrigerator (stainless steel)"
+msgstr "Frigorifero"
+
+msgid "Refrigerator"
+msgstr "Frigorifero"
+
+msgid "Oven"
+msgstr "Forno"
+
+msgid "Oven (stainless steel)"
+msgstr ""
+
+msgid "Microwave Oven"
+msgstr "Forno a microonde"
+
+msgid "Dishwasher"
+msgstr ""
+
+msgid "granite"
+msgstr ""
+
+msgid "marble"
+msgstr ""
+
+msgid "steel"
+msgstr ""
+
+msgid "wood"
+msgstr ""
+
+msgid "Dishwasher (@1)"
+msgstr ""
+
+msgid "Kitchen Cabinet"
+msgstr "Armadietto della cucina"
+
+msgid "Kitchen Cabinet with drawers"
+msgstr ""
+
+msgid "Kitchen Cabinet (@1 top)"
+msgstr "Armadietto della cucina (superiore in @1)"
+
+msgid "Kitchen Cabinet with drawers (@1 top)"
+msgstr ""
+
+msgid "Half-height Kitchen Cabinet (on ceiling)"
+msgstr "Armadietto della cucina di altezza dimezzata (sul soffitto)"
+
+msgid "Kitchen Cabinet with sink"
+msgstr "Armadietto della cucina con il lavandino"
+
+msgid "Under-sink cabinet"
+msgstr "Armadietto sotto il lavandino"
+
+msgid "Copper pans"
+msgstr ""
+
+msgid "Kitchen Faucet"
+msgstr "Armadietto della cucina"
+
+msgid "Paper towels"
+msgstr ""
+

@@ -1,0 +1,26 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Air Conditioner"
+msgstr "空调"
+
+msgid "Desk Fan"
+msgstr "台扇"
+
+msgid "Ceiling Fan"
+msgstr "吊扇"
+
+msgid "Space heater"
+msgstr "暖气机"
+
+msgid "Radiator heater"
+msgstr "散热器加热器"
+
+msgid "Fan blades"
+msgstr "风扇叶片"
+

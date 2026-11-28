@@ -1,0 +1,47 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Glass Skylight"
+msgstr "Glasdachfenster"
+
+msgid "Glass Skylight Frosted"
+msgstr "Milchglasdachfenster"
+
+msgid "asphalt"
+msgstr "Asphalt"
+
+msgid "terracotta"
+msgstr "Terrakotta"
+
+msgid "wood"
+msgstr "Holz"
+
+msgid "Shingles (@1)"
+msgstr "Schindeln (@1)"
+
+msgid "@1 (outer corner)"
+msgstr "@1 (Aussenecke)"
+
+msgid "@1 (inner corner)"
+msgstr "@1 (Innenecke)"
+
+msgid "Wood Shingles"
+msgstr "Holzschindeln"
+
+msgid "Asphalt Shingles"
+msgstr "Asphaltschindeln"
+
+msgid "Terracotta Shingles"
+msgstr "Terrakottaschindeln"
+
+msgid "Glass Shingles"
+msgstr "Glasschindeln"
+
+msgid "Chimney"
+msgstr "Schornstein"
+

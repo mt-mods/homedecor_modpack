@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Thick Glowlight"
+msgstr "Dickes Glimmlicht"
+
+msgid "Thin Glowlight"
+msgstr "Dünnes Glimmlicht"
+
+msgid "Small Glowlight Cube"
+msgstr "Kleiner Glimmlichtwürfel"
+
+msgid "Plasma Lamp/Light"
+msgstr "Plasmalampe"
+
+msgid "Ground Lantern/Light"
+msgstr "Standlaterne"
+
+msgid "Hanging Lantern/Light"
+msgstr "hängende Laterne"
+
+msgid "Ceiling Lantern/Light"
+msgstr "Deckenlaterne"
+
+msgid "Lattice lantern/Light (large)"
+msgstr "Gitterlaterne (groß)"
+
+msgid "Lattice lantern/light (small)"
+msgstr "Gitterlaterne (klein)"
+
+msgid "Desk Lamp/Light"
+msgstr "Schreibtischlampe"
+
+msgid "Ceiling Lamp/Light"
+msgstr "Deckenlampe"
+
+msgid "Table Lamp/Light"
+msgstr "Tischlampe"
+
+msgid "Standing Lamp/Light"
+msgstr "Stehlampe"
+
+msgid "Plasma Ball/light"
+msgstr "Plasmakugel"
+
+msgid "Rope lighting (on floor)"
+msgstr "Lichtband am Boden"
+
+msgid "Rope lighting (on ceiling)"
+msgstr "Lichtband an der Decke"
+
+msgid "Wall Lamp/light"
+msgstr "Wandlaterne"
+
+msgid "Thick Candle"
+msgstr "Dicke Kerze"
+
+msgid "Thin Candle"
+msgstr "Dünne Kerze"
+
+msgid "Candlestick (wrought iron)"
+msgstr "Kerzenhalter (Schmiedeeisen)"
+
+msgid "Candlestick (brass)"
+msgstr "Kerzenhalter (Messing)"
+
+msgid "Wall sconce"
+msgstr "Wandkerze"
+
+msgid "Oil lamp/Light (hurricane)"
+msgstr "Öl-Sturmlaterne"
+
+msgid "Oil Lamp/Light (tabletop)"
+msgstr "Tisch-Öllampe"
+
+msgid "Hanging chain (ceiling mount, steel)"
+msgstr "Hängende Kette (Decke, Eisen)"
+
+msgid "Hanging chain (ceiling mount, brass)"
+msgstr "Hängende Kette (Decke, Messing)"
+
+msgid "Chandelier (steel)"
+msgstr "Kronleuchter (Stahl)"
+
+msgid "Chandelier (brass)"
+msgstr "Kronleuchter (Messing)"
+
+msgid "Wall Torch"
+msgstr "Wandfackel"
+

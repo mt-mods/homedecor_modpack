@@ -1,0 +1,64 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Barbecue"
+msgstr "Barbacoa"
+
+msgid "Doghouse"
+msgstr "Casa de perros"
+
+msgid "Garden stone path"
+msgstr "Camino de piedra de jardín"
+
+msgid "wood"
+msgstr "madera"
+
+msgid "white wood"
+msgstr "madera blanca"
+
+msgid "wood, with vegetation"
+msgstr "madera, con vegetación"
+
+msgid "white wood, with vegetation"
+msgstr "madera blanca, con vegetación"
+
+msgid "Garden Lattice (@1)"
+msgstr "Enrejado de jardín (@1)"
+
+msgid "Tree's swing"
+msgstr "Columpio"
+
+msgid "No room under there to hang a swing."
+msgstr "No hay espacio para colgar el columpio"
+
+msgid ""
+"You have to point at the bottom side of an overhanging object to place a "
+"swing."
+msgstr "Debe ser la parte inferior de un objeto para colocar el columpio."
+
+msgid "Water well"
+msgstr "Pozo de agua"
+
+msgid "No room in your inventory to add a filled bucket!"
+msgstr "No hay espacio en tu inv para el cubo"
+
+msgid "green"
+msgstr "verde"
+
+msgid "red"
+msgstr "roja"
+
+msgid "yellow"
+msgstr "amarilla"
+
+msgid "Shrubbery (large, @1)"
+msgstr "Arbustos (@1)"
+
+msgid "Shrubbery (@1)"
+msgstr "Arbustos (@1)"
+

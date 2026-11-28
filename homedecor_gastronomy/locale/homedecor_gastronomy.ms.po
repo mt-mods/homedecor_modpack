@@ -1,0 +1,35 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ms\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Cutlery set"
+msgstr "Set Kutleri"
+
+msgid "Brown bottle"
+msgstr "Botol Perang"
+
+msgid "Four brown bottles"
+msgstr "Empat Botol Perang"
+
+msgid "Green bottle"
+msgstr "Botol Hijau"
+
+msgid "Four green bottles"
+msgstr "Empat Botol Hijau"
+
+msgid "Four misc brown/green bottles"
+msgstr "Empat Botol Pelbagai Warna"
+
+msgid "Wine rack"
+msgstr "Rak Wain"
+
+msgid "Coffee Maker"
+msgstr "Alat Pembuat Kopi"
+
+msgid "Toaster"
+msgstr "Pembakar Roti"
+

@@ -131,7 +131,7 @@ if core.get_modpath("digilines") then
 		local pos = player_last_clicked[name]
 		if pos and formname == "homedecor:lamp_set_channel" then
 			if is_protected(pos, player) then return end
-			if (fields.channel) then
+			if fields.channel then
 				local meta = core.get_meta(pos)
 				meta:set_string("channel", fields.channel)
 			end
@@ -167,7 +167,7 @@ if core.get_modpath("digilines") then
 		}
 	}
 
-	function digiline_on_punch(pos, node, puncher, pointed_thing)
+	function digiline_on_punch(pos, _node, puncher)
 		if is_protected(pos, puncher) then return end
 
 		if puncher:get_player_control().sneak then
@@ -184,7 +184,7 @@ end
 
 -- turn on/off, cycle brightness
 
-function homedecor_lighting.toggle_light(pos, node, clicker, itemstack, pointed_thing)
+function homedecor_lighting.toggle_light(pos, node, clicker)
 	if is_protected(pos, clicker) then return end
 	local sep = string.find(node.name, "_", -5)
 	local level = string.sub(node.name, sep + 1)
@@ -218,10 +218,14 @@ for brightness_level = 0, 14 do
 	local nici = (brightness_level ~= 14) and 1 or nil
 
 	local gen_ls_tex_white =           "homedecor_generic_light_source_off.png"
-	if onflag then gen_ls_tex_white =  "homedecor_generic_light_source_white.png" end
+	if onflag then
+		gen_ls_tex_white =  "homedecor_generic_light_source_white.png"
+	end
 
 	local gen_ls_tex_yellow =          "homedecor_generic_light_source_off.png"
-	if onflag then gen_ls_tex_yellow = "homedecor_generic_light_source_yellow.png" end
+	if onflag then
+		gen_ls_tex_yellow = "homedecor_generic_light_source_yellow.png"
+	end
 
 	local h = (brightness_level == 0) and "0" or string.format("%x", brightness_level+1)
 	local brightness_hex = tonumber("0xff"..string.rep(h, 6))
@@ -799,10 +803,14 @@ for _, light_brightn_name in ipairs({"off", "on"}) do
 	end
 
 	local gen_ls_tex_white =           "homedecor_generic_light_source_off.png"
-	if onflag then gen_ls_tex_white =  "homedecor_generic_light_source_white.png" end
+	if onflag then
+		gen_ls_tex_white =  "homedecor_generic_light_source_white.png"
+	end
 
 	local gen_ls_tex_yellow =          "homedecor_generic_light_source_off.png"
-	if onflag then gen_ls_tex_yellow = "homedecor_generic_light_source_yellow.png" end
+	if onflag then
+		gen_ls_tex_yellow = "homedecor_generic_light_source_yellow.png"
+	end
 
 	local lighttex = "blank.png"
 	if onflag then
@@ -1492,7 +1500,7 @@ if core.get_modpath("darkage") then
 	for n = 0, 14 do
 		core.register_alias("homedecor:lattice_lantern_large_"..n, "darkage:lamp")
 	end
-	for name, level in pairs(word_to_bright) do
+	for name in pairs(word_to_bright) do
 		core.register_alias("homedecor:lattice_lantern_large_"..name, "darkage:lamp")
 	end
 end

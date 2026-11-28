@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Bathroom/kitchen tiles (dark)"
+msgstr "Badezimmer-/Küchenkacheln (dunkel)"
+
+msgid "Bathroom/kitchen tiles (medium)"
+msgstr "Badezimmer-/Küchenkacheln (mittel)"
+
+msgid "Bathroom/kitchen tiles (light)"
+msgstr "Badezimmer-/Küchenkacheln (hell)"
+
+msgid "Towel rod with towel"
+msgstr "Handtuchhalter mit Handtuch"
+
+msgid "Medicine cabinet"
+msgstr "Medizinschrank"
+
+msgid "Toilet"
+msgstr "Toilette"
+
+msgid "Toilet paper"
+msgstr "Toilettenpapier"
+
+msgid "Bathroom Sink"
+msgstr "Badezimmerwaschbecken"
+
+msgid "Bathroom taps/faucet"
+msgstr "Badezimmerwasserhahn"
+
+msgid "Bathroom taps/faucet (brass)"
+msgstr "Badezimmerwasserhahn (Messing)"
+
+msgid "Shower Tray"
+msgstr "Duschtasse"
+
+msgid "Shower Head"
+msgstr "Duschbrause"
+
+msgid "Bathtub, clawfoot, with brass taps"
+msgstr "Badewanne, Krallenfuß, mit Messingwasserhähnen"
+
+msgid "Bathtub, clawfoot, with chrome taps"
+msgstr "Badewanne, Krallenfuß, mit Chromwasserhähnen"
+
+msgid "Bathroom sundries set"
+msgstr "Badezimmerkrimskrams"
+

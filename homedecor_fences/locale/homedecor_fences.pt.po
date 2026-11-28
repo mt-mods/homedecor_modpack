@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "brass"
+msgstr "latão"
+
+msgid "wrought iron"
+msgstr "ferro forjado"
+
+msgid "Fence/railing (@1)"
+msgstr "Cerca/corrimão (@1)"
+
+msgid "Unpainted Picket Fence"
+msgstr "Cerca de Piquete Não Pintada"
+
+msgid "Unpainted Picket Fence Corner"
+msgstr "Cerca de Piquete Não Pintada de Canto"
+
+msgid "White Picket Fence"
+msgstr "Cerca de Piquete Branca"
+
+msgid "White Picket Fence Corner"
+msgstr "Cerca de Piquete Branca de Canto"
+
+msgid "Wooden Privacy Fence"
+msgstr "Cerca Privativa de Madeira"
+
+msgid "Wooden Privacy Fence Corner"
+msgstr "Cerca Privativa de Madeira de Canto"
+
+msgid "Barbed Wire Fence"
+msgstr "Cerca de Arame Farpado"
+
+msgid "Barbed Wire Fence Corner"
+msgstr "Cerca de Arame Farpado de Canto"
+
+msgid "Chainlink Fence"
+msgstr "Cerca de Tela de Arame"
+
+msgid "Chainlink Fence Corner"
+msgstr "Cerca de Tela de Arame de Canto"
+
+msgid "Wrought Iron fence (type 2)"
+msgstr "Cerca de Ferro Forjado (tipo 2)"
+
+msgid "Wrought Iron fence (type 2) Corner"
+msgstr "Cerca de Ferro Forjado (tipo 2) de Canto"
+

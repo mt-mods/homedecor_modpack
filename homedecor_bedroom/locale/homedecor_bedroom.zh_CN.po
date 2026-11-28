@@ -1,0 +1,32 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Bed"
+msgstr "床"
+
+msgid "Bed (king sized)"
+msgstr "双人床"
+
+msgid "mahogany"
+msgstr "桃花心木"
+
+msgid "oak"
+msgstr "橡木"
+
+msgid "Nightstand with One Drawer (@1)"
+msgstr "带一个抽屉的床头柜(@1)"
+
+msgid "One-drawer Nightstand"
+msgstr "单抽屉床头柜"
+
+msgid "Nightstand with Two Drawers (@1)"
+msgstr "带两个抽屉的床头柜(@1)"
+
+msgid "Two-drawer Nightstand"
+msgstr "两抽屉床头柜"
+

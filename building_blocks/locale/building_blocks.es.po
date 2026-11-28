@@ -1,0 +1,65 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Granite"
+msgstr "Granito"
+
+msgid "Grate"
+msgstr "Reja"
+
+msgid "Streak Free Glass"
+msgstr "Vídrio sin rayas"
+
+msgid "Wood Framed Glass"
+msgstr "Vídrio enmarcado en madera"
+
+msgid "Adobe"
+msgstr "Adobe"
+
+msgid "Fake Grass"
+msgstr "Hierba falsa"
+
+msgid "Hardwood"
+msgstr "Madera dura"
+
+msgid "Roof block"
+msgstr "Bloque de techo"
+
+msgid "Tar"
+msgstr "Alquitrán"
+
+msgid "Marble"
+msgstr "Mármol"
+
+msgid "Brobble Spread"
+msgstr "Mezcla de Ladroquines"
+
+msgid "Gravel Spread"
+msgstr "Mezcla de gravilla"
+
+msgid "Tarmac Spread"
+msgstr "Mezcla de asfalto"
+
+msgid "Terrycloth towel"
+msgstr "Toalla"
+
+msgid "Chess board tiling"
+msgstr "Azulejos de ajedrez"
+
+msgid "Fireplace"
+msgstr "Chimenea"
+
+msgid "Small bundle of sticks"
+msgstr "Manojo de palitos"
+
+msgid "Tar base"
+msgstr "Base de alquitrán"
+
+msgid "Tar Knife"
+msgstr "Cuchillo de alquitrán"
+

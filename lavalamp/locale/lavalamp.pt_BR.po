@@ -1,0 +1,14 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt_BR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Lava Lamp/Light"
+msgstr "Lâmpada de Lava"
+
+msgid "Lava Lamp/Light (off)"
+msgstr "Lâmpada de Lava (desligada)"
+

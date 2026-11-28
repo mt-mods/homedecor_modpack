@@ -1,0 +1,64 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: it\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Barbecue"
+msgstr ""
+
+msgid "Doghouse"
+msgstr ""
+
+msgid "Garden stone path"
+msgstr ""
+
+msgid "wood"
+msgstr ""
+
+msgid "white wood"
+msgstr "bianco"
+
+msgid "wood, with vegetation"
+msgstr ""
+
+msgid "white wood, with vegetation"
+msgstr ""
+
+msgid "Garden Lattice (@1)"
+msgstr ""
+
+msgid "Tree's swing"
+msgstr ""
+
+msgid "No room under there to hang a swing."
+msgstr ""
+
+msgid ""
+"You have to point at the bottom side of an overhanging object to place a "
+"swing."
+msgstr ""
+
+msgid "Water well"
+msgstr ""
+
+msgid "No room in your inventory to add a filled bucket!"
+msgstr ""
+
+msgid "green"
+msgstr "verde"
+
+msgid "red"
+msgstr "rosso"
+
+msgid "yellow"
+msgstr ""
+
+msgid "Shrubbery (large, @1)"
+msgstr ""
+
+msgid "Shrubbery (@1)"
+msgstr ""
+

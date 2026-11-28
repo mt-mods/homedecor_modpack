@@ -1,0 +1,41 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ms\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Large Stereo Speaker"
+msgstr "Pembesar Suara Stereo Besar"
+
+msgid "Large Stereo Speaker, open front"
+msgstr "Pembesar Suara Stereo Besar, bahagian depan terbuka"
+
+msgid "Small Surround Speaker"
+msgstr "Pembesar Suara Keliling Kecil"
+
+msgid "Stereo Receiver"
+msgstr "Penerima Stereo"
+
+msgid "Projection Screen Material"
+msgstr "Bahan Skrin Pemancaran"
+
+msgid "Small CRT Television"
+msgstr "Televisyen CRT Kecil"
+
+msgid "DVD and VCR"
+msgstr "Pemain DVD beserta Perakam VCR"
+
+msgid "Telephone"
+msgstr "Telefon"
+
+msgid "VCR"
+msgstr "Perakam Kaset Video"
+
+msgid "DVD Player"
+msgstr "Pemain DVD"
+
+msgid "Speaker driver"
+msgstr "Pemacu Pembesar Suara"
+

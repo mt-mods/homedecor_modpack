@@ -1,0 +1,29 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "red"
+msgstr "roja"
+
+msgid "green"
+msgstr "verde"
+
+msgid "blue"
+msgstr "azul"
+
+msgid "violet"
+msgstr "violeta"
+
+msgid "grey"
+msgstr "gris"
+
+msgid "brown"
+msgstr "marrón"
+
+msgid "Writable Book (@1)"
+msgstr "Libro (@1)"
+

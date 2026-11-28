@@ -1,0 +1,47 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Glass Skylight"
+msgstr "玻璃天窗"
+
+msgid "Glass Skylight Frosted"
+msgstr "磨砂玻璃天窗"
+
+msgid "asphalt"
+msgstr "沥青"
+
+msgid "terracotta"
+msgstr "陶土"
+
+msgid "wood"
+msgstr "木材"
+
+msgid "Shingles (@1)"
+msgstr "瓦（@1）"
+
+msgid "@1 (outer corner)"
+msgstr "@1（外角）"
+
+msgid "@1 (inner corner)"
+msgstr "@1（内角）"
+
+msgid "Wood Shingles"
+msgstr "木头瓦"
+
+msgid "Asphalt Shingles"
+msgstr "沥青瓦"
+
+msgid "Terracotta Shingles"
+msgstr "陶瓦"
+
+msgid "Glass Shingles"
+msgstr "玻璃瓦"
+
+msgid "Chimney"
+msgstr "烟囱"
+

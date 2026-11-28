@@ -1,0 +1,146 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ms\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Textured Ceiling Paint"
+msgstr "Cat Siling Bertekstur"
+
+msgid "Drop-Ceiling Tile"
+msgstr "Kepingan Siling"
+
+msgid "small"
+msgstr ""
+
+msgid "large"
+msgstr ""
+
+msgid "persian"
+msgstr ""
+
+msgid "Rug (@1)"
+msgstr "Ambal (@1)"
+
+msgid "black"
+msgstr ""
+
+msgid "green"
+msgstr ""
+
+msgid "terracotta"
+msgstr ""
+
+msgid "Flower Pot (@1)"
+msgstr "Pasu Bunga (@1)"
+
+msgid "Rose"
+msgstr "Ros"
+
+msgid "Tulip"
+msgstr "Tulip"
+
+msgid "Yellow Dandelion"
+msgstr "Dandelion Kuning"
+
+msgid "White Dandelion"
+msgstr "Dandelion Putih"
+
+msgid "Blue Geranium"
+msgstr "Geranium Biru"
+
+msgid "Viola"
+msgstr "Violet"
+
+msgid "Cactus"
+msgstr "Kaktus"
+
+msgid "Bonsai"
+msgstr "Bonsai"
+
+msgid "Potted flower (@1)"
+msgstr "Pasu Berbunga (@1)"
+
+msgid "Brass Pole"
+msgstr "Tiang Loyang"
+
+msgid "Wrought Iron Pole"
+msgstr "Tiang Besi Tempaan"
+
+msgid "Fishtank"
+msgstr "Tangki Ikan"
+
+msgid "Fishtank (lighted)"
+msgstr "Tangki Ikan (Bercahaya)"
+
+msgid "Cardboard box (big)"
+msgstr "Kotak Kadbod (Besar)"
+
+msgid "Cardboard box"
+msgstr "Kotak Kadbod (Kecil)"
+
+msgid "DVD/CD cabinet"
+msgstr "Kabinet DVD/CD"
+
+msgid "Pool Table"
+msgstr "Meja Pool"
+
+msgid "Piano"
+msgstr "Piano"
+
+msgid "Trophy"
+msgstr "Trofi"
+
+msgid "Sport bench"
+msgstr "Bangku Angkat Berat"
+
+msgid "Skateboard"
+msgstr "Papan Luncur"
+
+msgid "wood"
+msgstr "Kayu"
+
+msgid "dark topped"
+msgstr "atasan gelap"
+
+msgid "brass"
+msgstr "Loyang"
+
+msgid "wrought iron"
+msgstr "Besi Tempaan"
+
+msgid "diagonal"
+msgstr "pepenjuru"
+
+msgid "horizontal"
+msgstr "mendatar"
+
+msgid "Banister for Stairs (@1, @2)"
+msgstr "Selusur Tangga (@1, @2)"
+
+msgid "Spiral Staircase"
+msgstr ""
+
+msgid "not enough space"
+msgstr "Tidak cukup ruang"
+
+msgid "Japanese tatami"
+msgstr "Tatami Jepun"
+
+msgid "Dartboard"
+msgstr "Papan Damak"
+
+msgid "Small Flower Pot"
+msgstr "Pasu Bunga Kecil"
+
+msgid "Japanese wall (top)"
+msgstr "Dinding Jepun (Atas)"
+
+msgid "Japanese wall"
+msgstr "Dinding Jepun"
+
+msgid "Japanese wall (bottom)"
+msgstr "Dinding Jepun (Bawah)"
+

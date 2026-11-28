@@ -47,7 +47,9 @@ function homedecor.register(name, original_def)
 		def.on_construct = function(pos)
 			local meta = core.get_meta(pos)
 			meta:set_string("infotext", infotext)
-			if on_construct then on_construct(pos) end
+			if on_construct then
+				on_construct(pos)
+			end
 		end
 	end
 
@@ -75,7 +77,7 @@ function homedecor.register(name, original_def)
 				return homedecor.stack_sideways(itemstack, placer, pointed_thing, itemstack:get_name(), expand.forward, false)
 			end
 		end
-		def.after_dig_node = def.after_dig_node or function(pos, oldnode, oldmetadata, digger)
+		def.after_dig_node = def.after_dig_node or function(pos, oldnode)
 			if expand.top and expand.forward ~= "air" then
 				local top_pos = { x=pos.x, y=pos.y+1, z=pos.z }
 				local node = core.get_node(top_pos).name

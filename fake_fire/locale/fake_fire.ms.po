@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ms\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Ice fire"
+msgstr "Api Ais"
+
+msgid "Fancy Fire"
+msgstr "Api Hiasan"
+
+msgid "Glowing Embers"
+msgstr "Bara Api"
+
+msgid "Stone chimney top"
+msgstr "Kepala Serombong Batu"
+
+msgid "Sandstone chimney top"
+msgstr "Kepala Serombong Batu Pasir"
+

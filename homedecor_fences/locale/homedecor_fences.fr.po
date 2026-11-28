@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "brass"
+msgstr "laiton"
+
+msgid "wrought iron"
+msgstr "fer forgé"
+
+msgid "Fence/railing (@1)"
+msgstr "Barrière (@1)"
+
+msgid "Unpainted Picket Fence"
+msgstr "Clôture en piquets bruts"
+
+msgid "Unpainted Picket Fence Corner"
+msgstr "Clôture en piquets bruts (angle)"
+
+msgid "White Picket Fence"
+msgstr "Clôture en piquets blancs"
+
+msgid "White Picket Fence Corner"
+msgstr "Clôture en piquets blancs (angle)"
+
+msgid "Wooden Privacy Fence"
+msgstr "Clôture de confidentialité en bois"
+
+msgid "Wooden Privacy Fence Corner"
+msgstr "Clôture de confidentialité en bois (angle)"
+
+msgid "Barbed Wire Fence"
+msgstr "Clôture en fil barbelé"
+
+msgid "Barbed Wire Fence Corner"
+msgstr "Clôture en fil barbelé (angle)"
+
+msgid "Chainlink Fence"
+msgstr "Grillage"
+
+msgid "Chainlink Fence Corner"
+msgstr "Grillage (angle)"
+
+msgid "Wrought Iron fence (type 2)"
+msgstr "Clôture en fer forgé"
+
+msgid "Wrought Iron fence (type 2) Corner"
+msgstr "Clôture en fer forgé (angle)"
+

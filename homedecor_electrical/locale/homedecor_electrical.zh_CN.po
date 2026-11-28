@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Power Outlet"
+msgstr "电源插座"
+
+msgid "Light switch"
+msgstr "灯光开关"
+
+msgid "Doorbell"
+msgstr "门铃"
+

@@ -72,7 +72,7 @@ local function make_tiles(tiles, fmt, active)
 	return tiles
 end
 
-local furnace_can_dig = function(pos,player)
+local furnace_can_dig = function(pos)
 	local meta = core.get_meta(pos);
 	local inv = meta:get_inventory()
 	return inv:is_empty("fuel")
@@ -91,7 +91,7 @@ function homedecor.register_furnace(name, furnacedef)
 
 	local description = furnacedef.description or S("Furnace")
 
-	local furnace_allow_put = function(pos, listname, index, stack, player)
+	local furnace_allow_put = function(pos, listname, _index, stack)
 		local meta = core.get_meta(pos)
 		local inv = meta:get_inventory()
 		if listname == "fuel" then
@@ -109,7 +109,7 @@ function homedecor.register_furnace(name, furnacedef)
 			return 0
 		end
 	end
-	local furnace_allow_move = function(pos, from_list, from_index, to_list, to_index, count, player)
+	local furnace_allow_move = function(pos, from_list, from_index, to_list, _to_index, count)
 		local meta = core.get_meta(pos)
 		local inv = meta:get_inventory()
 		local stack = inv:get_stack(from_list, from_index)

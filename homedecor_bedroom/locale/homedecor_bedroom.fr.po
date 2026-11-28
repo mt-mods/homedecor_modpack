@@ -1,0 +1,32 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Bed"
+msgstr "Lit"
+
+msgid "Bed (king sized)"
+msgstr "Grand lit"
+
+msgid "mahogany"
+msgstr "acajou"
+
+msgid "oak"
+msgstr "chêne"
+
+msgid "Nightstand with One Drawer (@1)"
+msgstr "Meuble de chevet avec un tiroir (@1)"
+
+msgid "One-drawer Nightstand"
+msgstr "Meuble de chevet avec un tiroir"
+
+msgid "Nightstand with Two Drawers (@1)"
+msgstr "Meuble de chevet avec deux tiroirs (@1)"
+
+msgid "Two-drawer Nightstand"
+msgstr "Meuble de chevet avec deux tiroirs"
+

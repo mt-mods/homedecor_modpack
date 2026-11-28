@@ -1,0 +1,26 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Air Conditioner"
+msgstr "Climatiseur"
+
+msgid "Desk Fan"
+msgstr "Ventilateur de bureau"
+
+msgid "Ceiling Fan"
+msgstr "Ventilateur (plafonnier)"
+
+msgid "Space heater"
+msgstr "Chaufferette"
+
+msgid "Radiator heater"
+msgstr "Radiateur"
+
+msgid "Fan blades"
+msgstr "Pales de ventilateur"
+

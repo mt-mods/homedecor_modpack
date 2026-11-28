@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ms\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgctxt "homedecor_plasmascreen"
+msgid "Plasma Screen TV Stand"
+msgstr "Kaki TV Plasma"
+
+msgctxt "homedecor_plasmascreen"
+msgid "Plasma TV"
+msgstr "TV Plasma"
+
+msgctxt "homedecor_plasmascreen"
+msgid "Plasma TV (off)"
+msgstr "TV Plasma (tutup)"
+

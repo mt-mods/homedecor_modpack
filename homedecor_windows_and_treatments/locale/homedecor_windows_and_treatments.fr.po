@@ -1,0 +1,47 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Window (quartered)"
+msgstr "Fenêtre à petits carreaux"
+
+msgid "Window (plain)"
+msgstr "Fenêtre"
+
+msgid "Window Blinds (thick)"
+msgstr "Store (épais)"
+
+msgid "Window Blinds (thin)"
+msgstr "Store (fin)"
+
+msgid "Curtains"
+msgstr "Rideaux"
+
+msgid "Curtains (open)"
+msgstr "Rideaux"
+
+msgid "brass"
+msgstr "laiton"
+
+msgid "wrought iron"
+msgstr "fer forgé"
+
+msgid "wood"
+msgstr "bois"
+
+msgid "Curtain Rod (@1)"
+msgstr "Tringle à rideaux (@1)"
+
+msgid "Window flowerbox"
+msgstr "Jardinière"
+
+msgid "Stained Glass"
+msgstr "Vitreaux"
+
+msgid "Wooden Shutter"
+msgstr "Store en bois"
+

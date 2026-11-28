@@ -145,7 +145,7 @@ core.register_node("itemframes:frame",{
 		key = "node_sound_wood_defaults",
 	},
 	on_rotate = sd_disallow or nil,
-	after_place_node = function(pos, placer, itemstack)
+	after_place_node = function(pos, placer)
 		local meta = core.get_meta(pos)
 		meta:set_string("owner",placer:get_player_name())
 		meta:set_string("infotext", S("Item frame (owned by @1)", placer:get_player_name()))
@@ -226,7 +226,7 @@ core.register_node("itemframes:pedestal",{
 		key = "node_sound_stone_defaults",
 	},
 	on_rotate = sd_disallow or nil,
-	after_place_node = function(pos, placer, itemstack)
+	after_place_node = function(pos, placer)
 		local meta = core.get_meta(pos)
 		meta:set_string("owner",placer:get_player_name())
 		meta:set_string("infotext", S("Pedestal (owned by @1)", placer:get_player_name()))

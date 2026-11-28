@@ -131,7 +131,7 @@ homedecor.register("calendar", {
 		key = "node_sound_default",
 	},
 	infotext = S("Date (right-click to update):\n@1", os.date("%Y-%m-%d")), -- ISO 8601 format
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos, _node, _clicker, itemstack)
 		local meta = core.get_meta(pos)
 		local date = os.date("%Y-%m-%d")
 		meta:set_string("infotext", S("Date (right-click to update):\n@1", date))

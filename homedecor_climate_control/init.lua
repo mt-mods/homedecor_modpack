@@ -39,7 +39,7 @@ core.register_entity(":homedecor:mesh_desk_fan", {
 	initial_properties = {
 		collisionbox = homedecor.nodebox.null,
 		visual = "mesh",
-		mesh = "homedecor_desk_fan.b3d",
+		mesh = "homedecor_desk_fan.glb",
 		textures = {"homedecor_desk_fan_uv.png"},
 		visual_size = {x=10, y=10},
 	}
@@ -79,7 +79,7 @@ homedecor.register("desk_fan", {
 		meta:set_string("active", "no")
 		add_mesh_desk_fan_entity(pos)
 	end,
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos)
 		local meta = core.get_meta(pos)
 		local entities = core.get_objects_inside_radius(pos, 0.1)
 		local entity = entities[1] or add_mesh_desk_fan_entity(pos)
@@ -93,7 +93,9 @@ homedecor.register("desk_fan", {
 	end,
 	after_dig_node = function(pos)
 		local entities = core.get_objects_inside_radius(pos, 0.1)
-		if entities[1] then entities[1]:remove() end
+		if entities[1] then
+			entities[1]:remove()
+		end
 	end,
 	crafts = {
 		{

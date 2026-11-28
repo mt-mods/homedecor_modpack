@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt_BR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Ice fire"
+msgstr "Fogo de gelo"
+
+msgid "Fancy Fire"
+msgstr "Fogo Chique"
+
+msgid "Glowing Embers"
+msgstr "Brasas Brilhantes"
+
+msgid "Stone chimney top"
+msgstr "Topo de chaminé de pedra"
+
+msgid "Sandstone chimney top"
+msgstr "Topo de chaminé de arenito"
+

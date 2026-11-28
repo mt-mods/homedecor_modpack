@@ -1,0 +1,50 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Terracotta Roof Tile"
+msgstr "Terrakottadachziegel"
+
+msgid "Small Wooden Drawer"
+msgstr "Kleine Holzschublade"
+
+msgid "Not enough room - the space for the headboard is occupied!"
+msgstr "Nicht genügeng Platz – Der Platz für das Kopfende ist belegt!"
+
+msgid "Someone already owns the spot where the headboard goes."
+msgstr "Jemanden gehört schon der Platz, wo das Kopfende hingehen würde."
+
+msgid "Not enough room - the upper space is occupied!"
+msgstr "Nicht genügend Platz – der obere Teil ist belegt!"
+
+msgid "Someone already owns that spot."
+msgstr "Jemanden gehört diese Stelle schon."
+
+msgid "Furnace"
+msgstr "Ofen"
+
+msgid "@1 (empty)"
+msgstr "@1 (leer)"
+
+msgid "@1 (out of fuel)"
+msgstr "@1 (kein Brennmaterial vorhanden)"
+
+msgid "@1 (output bins are full)"
+msgstr "@1 (Ausgabe ist voll)"
+
+msgid "@1 (active: @2%)"
+msgstr "@1 (aktiv: @2%)"
+
+msgid "@1 (active)"
+msgstr "@1 (aktiv)"
+
+msgid "@1 (owned by @2)"
+msgstr "@1 (gehört @2)"
+
+msgid "@1 (Locked)"
+msgstr "@1 (abgeschlossen)"
+

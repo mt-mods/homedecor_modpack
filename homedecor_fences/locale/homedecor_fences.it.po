@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: it\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "brass"
+msgstr ""
+
+msgid "wrought iron"
+msgstr "Palo di ferro battuto"
+
+msgid "Fence/railing (@1)"
+msgstr "Recinzione di ottone/ringhiera (@1)"
+
+msgid "Unpainted Picket Fence"
+msgstr "Recinzione non verniciata di paletti"
+
+msgid "Unpainted Picket Fence Corner"
+msgstr "Angolo della recinzione non verniciata di paletti"
+
+msgid "White Picket Fence"
+msgstr "Recinzione di paletti bianca"
+
+msgid "White Picket Fence Corner"
+msgstr "Angolo della recinzione di paletti bianca"
+
+msgid "Wooden Privacy Fence"
+msgstr "Recinzione di isolamento in legno"
+
+msgid "Wooden Privacy Fence Corner"
+msgstr "Angolo della recinzione di isolamento in legno"
+
+msgid "Barbed Wire Fence"
+msgstr "Recinzione di filo spinato"
+
+msgid "Barbed Wire Fence Corner"
+msgstr "Angolo della recinzione di filo spinato"
+
+msgid "Chainlink Fence"
+msgstr "Rete metallica"
+
+msgid "Chainlink Fence Corner"
+msgstr "Angolo della rete metallica"
+
+msgid "Wrought Iron fence (type 2)"
+msgstr "Recinzione/ringhiera in ferro battuto"
+
+msgid "Wrought Iron fence (type 2) Corner"
+msgstr "Recinzione/ringhiera in ferro battuto"
+

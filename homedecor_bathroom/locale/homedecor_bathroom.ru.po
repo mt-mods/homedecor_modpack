@@ -1,0 +1,54 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Bathroom/kitchen tiles (dark)"
+msgstr "Плитка для ванной/кухни (тёмная)"
+
+msgid "Bathroom/kitchen tiles (medium)"
+msgstr "Плитка для ванной/кухни (обычная)"
+
+msgid "Bathroom/kitchen tiles (light)"
+msgstr "Плитка для ванной/кухни (светлая)"
+
+msgid "Towel rod with towel"
+msgstr "Полотенцедержатель с полотенцем"
+
+msgid "Medicine cabinet"
+msgstr "Медицинский кабинет"
+
+msgid "Toilet"
+msgstr "Туалет"
+
+msgid "Toilet paper"
+msgstr "Туалетная бумага"
+
+msgid "Bathroom Sink"
+msgstr "Раковина для ванной комнаты"
+
+msgid "Bathroom taps/faucet"
+msgstr "м"
+
+msgid "Bathroom taps/faucet (brass)"
+msgstr "Краны(смесители) для ванной комнаты (латунь)"
+
+msgid "Shower Tray"
+msgstr "Душевой поддон"
+
+msgid "Shower Head"
+msgstr "Душевая лейка"
+
+msgid "Bathtub, clawfoot, with brass taps"
+msgstr "Ванна на острых ножках с латунными кранами"
+
+msgid "Bathtub, clawfoot, with chrome taps"
+msgstr "Ванна на острых ножках с хромированными кранами"
+
+msgid "Bathroom sundries set"
+msgstr "Набор для ванных комнат"
+

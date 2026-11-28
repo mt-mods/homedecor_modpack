@@ -1,0 +1,95 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Thick Glowlight"
+msgstr "厚辉光"
+
+msgid "Thin Glowlight"
+msgstr "薄辉光"
+
+msgid "Small Glowlight Cube"
+msgstr "小发光体"
+
+msgid "Plasma Lamp/Light"
+msgstr ""
+
+msgid "Ground Lantern/Light"
+msgstr ""
+
+msgid "Hanging Lantern/Light"
+msgstr ""
+
+msgid "Ceiling Lantern/Light"
+msgstr ""
+
+msgid "Lattice lantern/Light (large)"
+msgstr ""
+
+msgid "Lattice lantern/light (small)"
+msgstr ""
+
+msgid "Desk Lamp/Light"
+msgstr ""
+
+msgid "Ceiling Lamp/Light"
+msgstr ""
+
+msgid "Table Lamp/Light"
+msgstr ""
+
+msgid "Standing Lamp/Light"
+msgstr ""
+
+msgid "Plasma Ball/light"
+msgstr ""
+
+msgid "Rope lighting (on floor)"
+msgstr ""
+
+msgid "Rope lighting (on ceiling)"
+msgstr ""
+
+msgid "Wall Lamp/light"
+msgstr ""
+
+msgid "Thick Candle"
+msgstr "粗蜡烛"
+
+msgid "Thin Candle"
+msgstr "薄蜡烛"
+
+msgid "Candlestick (wrought iron)"
+msgstr "烛台（锻铁）"
+
+msgid "Candlestick (brass)"
+msgstr "烛台（黄铜）"
+
+msgid "Wall sconce"
+msgstr "壁灯"
+
+msgid "Oil lamp/Light (hurricane)"
+msgstr ""
+
+msgid "Oil Lamp/Light (tabletop)"
+msgstr ""
+
+msgid "Hanging chain (ceiling mount, steel)"
+msgstr ""
+
+msgid "Hanging chain (ceiling mount, brass)"
+msgstr "黄铜吊链"
+
+msgid "Chandelier (steel)"
+msgstr ""
+
+msgid "Chandelier (brass)"
+msgstr "黄铜吊灯"
+
+msgid "Wall Torch"
+msgstr "壁灯"
+

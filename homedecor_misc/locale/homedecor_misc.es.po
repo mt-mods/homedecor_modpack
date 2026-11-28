@@ -1,0 +1,146 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Textured Ceiling Paint"
+msgstr "Pintura de techo con textura"
+
+msgid "Drop-Ceiling Tile"
+msgstr "Azulejo de techo"
+
+msgid "small"
+msgstr ""
+
+msgid "large"
+msgstr ""
+
+msgid "persian"
+msgstr ""
+
+msgid "Rug (@1)"
+msgstr "Tapete (@1)"
+
+msgid "black"
+msgstr ""
+
+msgid "green"
+msgstr ""
+
+msgid "terracotta"
+msgstr ""
+
+msgid "Flower Pot (@1)"
+msgstr "Maceta (@1)"
+
+msgid "Rose"
+msgstr "Rosa"
+
+msgid "Tulip"
+msgstr "Tulipán"
+
+msgid "Yellow Dandelion"
+msgstr "Diente de león amarillo"
+
+msgid "White Dandelion"
+msgstr "Diente de león blanco"
+
+msgid "Blue Geranium"
+msgstr "Geranio azul"
+
+msgid "Viola"
+msgstr "Viola"
+
+msgid "Cactus"
+msgstr "Cacto"
+
+msgid "Bonsai"
+msgstr "Bonsai"
+
+msgid "Potted flower (@1)"
+msgstr "Flor en maceta (@1)"
+
+msgid "Brass Pole"
+msgstr "Poste de latón"
+
+msgid "Wrought Iron Pole"
+msgstr "Poste de hierro forjado"
+
+msgid "Fishtank"
+msgstr "Estanque para peces"
+
+msgid "Fishtank (lighted)"
+msgstr "Estanque para peces (iliminado)"
+
+msgid "Cardboard box (big)"
+msgstr "Caja de cartón (grande)"
+
+msgid "Cardboard box"
+msgstr "Caja de cartón"
+
+msgid "DVD/CD cabinet"
+msgstr "Gabinete de CDs/DVDs"
+
+msgid "Pool Table"
+msgstr "Mesa de pool"
+
+msgid "Piano"
+msgstr "Piano"
+
+msgid "Trophy"
+msgstr "Trofeo"
+
+msgid "Sport bench"
+msgstr "Banco deportivo"
+
+msgid "Skateboard"
+msgstr "Patineta"
+
+msgid "wood"
+msgstr "madera"
+
+msgid "dark topped"
+msgstr "mesada oscura"
+
+msgid "brass"
+msgstr "latón"
+
+msgid "wrought iron"
+msgstr "hierro forjado"
+
+msgid "diagonal"
+msgstr "diagonal"
+
+msgid "horizontal"
+msgstr "horizontal"
+
+msgid "Banister for Stairs (@1, @2)"
+msgstr "Barandilla para escaleras (@1, @2)"
+
+msgid "Spiral Staircase"
+msgstr ""
+
+msgid "not enough space"
+msgstr "no hay suficiente espacio"
+
+msgid "Japanese tatami"
+msgstr "Tatami"
+
+msgid "Dartboard"
+msgstr "Diana"
+
+msgid "Small Flower Pot"
+msgstr "Maceta pequeña"
+
+msgid "Japanese wall (top)"
+msgstr "Pared japonesa (parte más alta)"
+
+msgid "Japanese wall"
+msgstr "Pared japonesa"
+
+msgid "Japanese wall (bottom)"
+msgstr "Pared japonesa (parte más baja)"
+

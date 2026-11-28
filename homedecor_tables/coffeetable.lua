@@ -10,7 +10,9 @@ local fdir_to_right = {
 }
 
 local function check_right(pos, fdir, long, placer)
-	if not fdir or fdir > 3 then fdir = 0 end
+	if not fdir or fdir > 3 then
+		fdir = 0
+	end
 
 	local pos2 = { x = pos.x + fdir_to_right[fdir+1][1],     y=pos.y, z = pos.z + fdir_to_right[fdir+1][2]     }
 	local pos3 = { x = pos.x + fdir_to_right[fdir+1][1] * 2, y=pos.y, z = pos.z + fdir_to_right[fdir+1][2] * 2 }
@@ -83,7 +85,7 @@ core.register_node(":lrfurn:coffeetable", {
 				}
 	},
 
-	after_place_node = function(pos, placer, itemstack, pointed_thing)
+	after_place_node = function(pos, placer)
 		if core.is_protected(pos, placer:get_player_name()) then return true end
 		local node = core.get_node(pos)
 		local fdir = node.param2

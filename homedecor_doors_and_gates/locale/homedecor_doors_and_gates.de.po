@@ -1,0 +1,62 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Plain Wooden Door"
+msgstr "Echtholz-Zimmertür"
+
+msgid "Fancy Wood/Glass Door"
+msgstr "Moderne Tür mit Lichtausschnitt"
+
+msgid "French door, Oak-colored"
+msgstr "Französische Flügeltür (Eichendesign)"
+
+msgid "French door, Mahogany-colored"
+msgstr "Französische Flügeltür (Mahagonidesign)"
+
+msgid "French door, White"
+msgstr "Französische Flügeltür (weiß)"
+
+msgid "Basic white panel Door"
+msgstr "Weiße Zimmertür"
+
+msgid "Wrought Iron Gate/Door"
+msgstr "Schmiedeeisernes Tor"
+
+msgid "Wooden Carolina door"
+msgstr "Holztür, Carolina-Stil"
+
+msgid "Wooden door with glass insert, type 3"
+msgstr "Tür mit Lichtausschnitt"
+
+msgid "Mahogany Closet Door"
+msgstr "Mahagonilamellentür"
+
+msgid "Oak Closet Door"
+msgstr "Eichenlamellentür"
+
+msgid "Unpainted Picket Fence Gate"
+msgstr "Unlackiertes Lattenzauntor"
+
+msgid "White Picket Fence Gate"
+msgstr "Weißes Lattenzauntor"
+
+msgid "Barbed Wire Fence Gate"
+msgstr "Stacheldrahtzauntor"
+
+msgid "Chainlink Fence Gate"
+msgstr "Maschendrahtzauntor"
+
+msgid "\"Half\" Door"
+msgstr "„Halbe“ Tür"
+
+msgid "\"Half\" Door (white)"
+msgstr "„Halbe“ Tür (weiß)"
+
+msgid "Japanese-style door"
+msgstr "Tür im japanischen Stil"
+

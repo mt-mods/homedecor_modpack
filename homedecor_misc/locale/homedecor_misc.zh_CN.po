@@ -1,0 +1,146 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Textured Ceiling Paint"
+msgstr "纹理天花板漆"
+
+msgid "Drop-Ceiling Tile"
+msgstr "落地砖"
+
+msgid "small"
+msgstr ""
+
+msgid "large"
+msgstr ""
+
+msgid "persian"
+msgstr ""
+
+msgid "Rug (@1)"
+msgstr "地毯（@1）"
+
+msgid "black"
+msgstr ""
+
+msgid "green"
+msgstr ""
+
+msgid "terracotta"
+msgstr ""
+
+msgid "Flower Pot (@1)"
+msgstr "花盆（@1）"
+
+msgid "Rose"
+msgstr "玫瑰"
+
+msgid "Tulip"
+msgstr "郁金香"
+
+msgid "Yellow Dandelion"
+msgstr "黄色蒲公英"
+
+msgid "White Dandelion"
+msgstr "白色蒲公英"
+
+msgid "Blue Geranium"
+msgstr "蓝色天竺葵"
+
+msgid "Viola"
+msgstr "中提琴"
+
+msgid "Cactus"
+msgstr "仙人掌"
+
+msgid "Bonsai"
+msgstr "盆景"
+
+msgid "Potted flower (@1)"
+msgstr "盆花（@1）"
+
+msgid "Brass Pole"
+msgstr "铜柱"
+
+msgid "Wrought Iron Pole"
+msgstr "锻铁杆"
+
+msgid "Fishtank"
+msgstr "鱼缸"
+
+msgid "Fishtank (lighted)"
+msgstr "鱼缸（带灯光）"
+
+msgid "Cardboard box (big)"
+msgstr "纸箱（大）"
+
+msgid "Cardboard box"
+msgstr "纸箱"
+
+msgid "DVD/CD cabinet"
+msgstr "DVD/CD柜"
+
+msgid "Pool Table"
+msgstr "台球桌"
+
+msgid "Piano"
+msgstr "钢琴"
+
+msgid "Trophy"
+msgstr "奖杯"
+
+msgid "Sport bench"
+msgstr "运动板凳"
+
+msgid "Skateboard"
+msgstr "滑板"
+
+msgid "wood"
+msgstr "木材"
+
+msgid "dark topped"
+msgstr ""
+
+msgid "brass"
+msgstr "黄铜"
+
+msgid "wrought iron"
+msgstr "锻铁"
+
+msgid "diagonal"
+msgstr "对角线的"
+
+msgid "horizontal"
+msgstr "水平的"
+
+msgid "Banister for Stairs (@1, @2)"
+msgstr "楼梯栏杆（@1，@2）"
+
+msgid "Spiral Staircase"
+msgstr ""
+
+msgid "not enough space"
+msgstr "空间不足"
+
+msgid "Japanese tatami"
+msgstr "日本榻榻米"
+
+msgid "Dartboard"
+msgstr "飞镖板"
+
+msgid "Small Flower Pot"
+msgstr "小花盆"
+
+msgid "Japanese wall (top)"
+msgstr "日本墙（上）"
+
+msgid "Japanese wall"
+msgstr "日本墙"
+
+msgid "Japanese wall (bottom)"
+msgstr "日本墙（下）"
+

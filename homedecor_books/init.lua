@@ -26,7 +26,7 @@ local player_current_book = { }
 for _, c in ipairs(bookcolors) do
 	local color, hue = unpack(c)
 
-	local function book_dig(pos, node, digger)
+	local function book_dig(pos, _node, digger)
 		if not digger or core.is_protected(pos, digger:get_player_name()) then return end
 		local meta = core.get_meta(pos)
 		local data = core.serialize({
@@ -60,7 +60,7 @@ for _, c in ipairs(bookcolors) do
 		groups = { snappy=3, oddly_breakable_by_hand=3, book=1 },
 		walkable = false,
 		stack_max = 1,
-		on_punch = function(pos, node, puncher, pointed_thing)
+		on_punch = function(pos, node)
 			local fdir = node.param2
 			core.swap_node(pos, { name = "homedecor:book_open_"..color, param2 = fdir })
 		end,
@@ -120,7 +120,7 @@ for _, c in ipairs(bookcolors) do
 		drop = "homedecor:book_"..color,
 		walkable = false,
 		on_dig = book_dig,
-		on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+		on_rightclick = function(pos, _node, clicker, itemstack)
 			local meta = core.get_meta(pos)
 			local player_name = clicker:get_player_name()
 			local title = meta:get_string("title") or ""
@@ -145,7 +145,7 @@ for _, c in ipairs(bookcolors) do
 			core.show_formspec(player_name, BOOK_FORMNAME, formspec)
 			return itemstack
 		end,
-		on_punch = function(pos, node, puncher, pointed_thing)
+		on_punch = function(pos, node)
 			local fdir = node.param2
 			core.swap_node(pos, { name = "homedecor:book_"..color, param2 = fdir })
 			core.sound_play("homedecor_book_close", {

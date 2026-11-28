@@ -56,7 +56,7 @@ local tables_cbox = {
 	fixed = { -0.5, -0.5,    -0.5,  0.5,    -0.4375, 0.5 },
 }
 
-for i, mat in ipairs(tabletop_materials) do
+for _, mat in ipairs(tabletop_materials) do
 	local m = unpack(mat)
 	local s
 

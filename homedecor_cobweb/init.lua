@@ -20,7 +20,7 @@ homedecor.register("cobweb_corner", {
 	selection_box = { type = "regular" },
 	visual_scale = 1.4,
 	groups = { snappy = 3, liquid=3, dig_glass = 1 },
-	after_place_node = function(pos, placer, itemstack, pointed_thing)
+	after_place_node = function(pos)
 		homedecor_cobweb.rotate(pos)
 	end,
 	crafts = {

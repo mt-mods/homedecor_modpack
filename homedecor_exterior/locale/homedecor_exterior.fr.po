@@ -1,0 +1,66 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Barbecue"
+msgstr "Barbecue"
+
+msgid "Doghouse"
+msgstr "Niche"
+
+msgid "Garden stone path"
+msgstr "Chemin de pierres"
+
+msgid "wood"
+msgstr "bois"
+
+msgid "white wood"
+msgstr "bois blanc"
+
+msgid "wood, with vegetation"
+msgstr "bois, avec végétation"
+
+msgid "white wood, with vegetation"
+msgstr "bois blanc, avec végétation"
+
+msgid "Garden Lattice (@1)"
+msgstr "Treillage (@1)"
+
+msgid "Tree's swing"
+msgstr "Balançoire"
+
+msgid "No room under there to hang a swing."
+msgstr "Il n’y a pas la place en dessous pour y accrocher une balançoire."
+
+msgid ""
+"You have to point at the bottom side of an overhanging object to place a "
+"swing."
+msgstr ""
+"Vous devez viser le dessous d’un objet en hauteur pour placer la balançoire."
+
+msgid "Water well"
+msgstr "Puits"
+
+msgid "No room in your inventory to add a filled bucket!"
+msgstr ""
+"Il n’y a pas de place dans votre inventaire pour y ajouter un seau plein!"
+
+msgid "green"
+msgstr "vert"
+
+msgid "red"
+msgstr "rouge"
+
+msgid "yellow"
+msgstr "jaune"
+
+msgid "Shrubbery (large, @1)"
+msgstr "Arbustes (@1)"
+
+msgid "Shrubbery (@1)"
+msgstr "Arbustes (@1)"
+

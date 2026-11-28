@@ -1,0 +1,47 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Window (quartered)"
+msgstr "Janela (dividida em 4)"
+
+msgid "Window (plain)"
+msgstr "Janela (Sem Acabamento)"
+
+msgid "Window Blinds (thick)"
+msgstr "Persiana (grossa)"
+
+msgid "Window Blinds (thin)"
+msgstr "Persiana (fina)"
+
+msgid "Curtains"
+msgstr "Cortinas"
+
+msgid "Curtains (open)"
+msgstr "Cortinas"
+
+msgid "brass"
+msgstr "latão"
+
+msgid "wrought iron"
+msgstr "ferro forjado"
+
+msgid "wood"
+msgstr "madeira"
+
+msgid "Curtain Rod (@1)"
+msgstr "Suporte de Cortina (@1)"
+
+msgid "Window flowerbox"
+msgstr "Janela com Caixa de Flores"
+
+msgid "Stained Glass"
+msgstr "Vitral"
+
+msgid "Wooden Shutter"
+msgstr "Obturador de Madeira"
+

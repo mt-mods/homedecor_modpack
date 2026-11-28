@@ -1,0 +1,147 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "Textured Ceiling Paint"
+msgstr "Текстурированная потолочная краска"
+
+msgid "Drop-Ceiling Tile"
+msgstr "Потолочная плитка"
+
+msgid "small"
+msgstr ""
+
+msgid "large"
+msgstr ""
+
+msgid "persian"
+msgstr ""
+
+msgid "Rug (@1)"
+msgstr "Ковёр (@1)"
+
+msgid "black"
+msgstr ""
+
+msgid "green"
+msgstr ""
+
+msgid "terracotta"
+msgstr ""
+
+msgid "Flower Pot (@1)"
+msgstr "Цветочный горшок (@1)"
+
+msgid "Rose"
+msgstr "Роза"
+
+msgid "Tulip"
+msgstr "Тюльпан"
+
+msgid "Yellow Dandelion"
+msgstr "Жёлтый одуванчик"
+
+msgid "White Dandelion"
+msgstr "Белый одуванчик"
+
+msgid "Blue Geranium"
+msgstr "Голубая герань"
+
+msgid "Viola"
+msgstr "Фиалка"
+
+msgid "Cactus"
+msgstr "Кактус"
+
+msgid "Bonsai"
+msgstr "Карликовое дерево"
+
+msgid "Potted flower (@1)"
+msgstr "Цветок в горшке (@1)"
+
+msgid "Brass Pole"
+msgstr "Латунный столб"
+
+msgid "Wrought Iron Pole"
+msgstr "Кованный железный столб"
+
+msgid "Fishtank"
+msgstr "Аквариум"
+
+msgid "Fishtank (lighted)"
+msgstr "Аквариум (освещённый)"
+
+msgid "Cardboard box (big)"
+msgstr "Картонная коробка (большая)"
+
+msgid "Cardboard box"
+msgstr "Картонная коробка"
+
+msgid "DVD/CD cabinet"
+msgstr "Шкаф с дисками DVD/CD"
+
+msgid "Pool Table"
+msgstr "Бильярдный стол"
+
+msgid "Piano"
+msgstr "Пианино"
+
+msgid "Trophy"
+msgstr "Награда"
+
+msgid "Sport bench"
+msgstr "Спортивная скамья"
+
+msgid "Skateboard"
+msgstr "Скейт"
+
+msgid "wood"
+msgstr "дерево"
+
+msgid "dark topped"
+msgstr "тёмный верх"
+
+msgid "brass"
+msgstr "латунь"
+
+msgid "wrought iron"
+msgstr "кованное железо"
+
+msgid "diagonal"
+msgstr "диагональный"
+
+msgid "horizontal"
+msgstr "горизонтальный"
+
+msgid "Banister for Stairs (@1, @2)"
+msgstr "Перила для ступеней (@1, @2)"
+
+msgid "Spiral Staircase"
+msgstr ""
+
+msgid "not enough space"
+msgstr "не хватает места"
+
+msgid "Japanese tatami"
+msgstr "Японский татами"
+
+msgid "Dartboard"
+msgstr "Мишень для дротиков"
+
+msgid "Small Flower Pot"
+msgstr "Маленький цветочный горшок"
+
+msgid "Japanese wall (top)"
+msgstr "Японская стена (верх)"
+
+msgid "Japanese wall"
+msgstr "Японская стена"
+
+msgid "Japanese wall (bottom)"
+msgstr "Японская стена (низ)"
+

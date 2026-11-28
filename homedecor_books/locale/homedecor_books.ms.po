@@ -1,0 +1,29 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ms\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "red"
+msgstr "Merah"
+
+msgid "green"
+msgstr "Hijau"
+
+msgid "blue"
+msgstr "Biru"
+
+msgid "violet"
+msgstr "Ungu"
+
+msgid "grey"
+msgstr "Kelabu"
+
+msgid "brown"
+msgstr "Perang"
+
+msgid "Writable Book (@1)"
+msgstr "Buku Boleh Ditulis (@1)"
+

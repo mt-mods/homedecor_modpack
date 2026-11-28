@@ -1,0 +1,65 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Granite"
+msgstr "Granit"
+
+msgid "Grate"
+msgstr "Rost"
+
+msgid "Streak Free Glass"
+msgstr "Schlierenfreies Glas"
+
+msgid "Wood Framed Glass"
+msgstr "Holzrahmenglas"
+
+msgid "Adobe"
+msgstr "Adobe"
+
+msgid "Fake Grass"
+msgstr "Falsches Gras"
+
+msgid "Hardwood"
+msgstr "Hartholz"
+
+msgid "Roof block"
+msgstr "Dachblock"
+
+msgid "Tar"
+msgstr "Teer"
+
+msgid "Marble"
+msgstr "Marmor"
+
+msgid "Brobble Spread"
+msgstr "Ziesterboden"
+
+msgid "Gravel Spread"
+msgstr "Kiesboden"
+
+msgid "Tarmac Spread"
+msgstr "Asphaltboden"
+
+msgid "Terrycloth towel"
+msgstr "Frottiertuch"
+
+msgid "Chess board tiling"
+msgstr "Schachbrettkacheln"
+
+msgid "Fireplace"
+msgstr "Kamin"
+
+msgid "Small bundle of sticks"
+msgstr "Kleines Bündel Stöcke"
+
+msgid "Tar base"
+msgstr "Teerbase"
+
+msgid "Tar Knife"
+msgstr "Teermesser"
+

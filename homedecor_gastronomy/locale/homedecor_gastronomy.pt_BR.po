@@ -1,0 +1,35 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt_BR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Cutlery set"
+msgstr "Conjunto de Talheres"
+
+msgid "Brown bottle"
+msgstr "Garrafa marrom"
+
+msgid "Four brown bottles"
+msgstr "Quatro garrafas marrons"
+
+msgid "Green bottle"
+msgstr "Garrafa verde"
+
+msgid "Four green bottles"
+msgstr "Quatro garrafas verdes"
+
+msgid "Four misc brown/green bottles"
+msgstr "Quatro garrafas mescladas verde/marrom"
+
+msgid "Wine rack"
+msgstr "Prateleira de Vinho"
+
+msgid "Coffee Maker"
+msgstr "Cafeteira"
+
+msgid "Toaster"
+msgstr "Torradeira"
+

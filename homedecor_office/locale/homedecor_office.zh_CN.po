@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Filing cabinet"
+msgstr "文件柜"
+
+msgid "Desk"
+msgstr "办公桌"
+
+msgid "Desk globe"
+msgstr "台式地球仪"
+
+msgid "Calendar"
+msgstr "日历"
+
+msgid "Date (right-click to update):\n@1"
+msgstr ""
+

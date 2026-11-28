@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Plastic analog clock"
+msgstr "塑料时钟"
+
+msgid "Wooden analog clock"
+msgstr "木钟"
+
+msgid "Digital clock"
+msgstr "数字时钟"
+
+msgid "Alarm clock"
+msgstr "闹钟"
+
+msgid "Grandfather Clock"
+msgstr "祖父钟"
+

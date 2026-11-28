@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Wall-mounted coat rack"
+msgstr "壁挂衣架"
+
+msgid "Coat tree"
+msgstr "种树"
+
+msgid "Green welcome mat"
+msgstr "绿色迎宾垫"
+
+msgid "Brown welcome mat"
+msgstr "棕色迎宾垫"
+
+msgid "Grey welcome mat"
+msgstr "灰色迎宾垫"
+

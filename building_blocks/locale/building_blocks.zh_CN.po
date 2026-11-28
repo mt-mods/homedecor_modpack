@@ -1,0 +1,65 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Granite"
+msgstr "花岗岩"
+
+msgid "Grate"
+msgstr "磨碎"
+
+msgid "Streak Free Glass"
+msgstr "无条纹玻璃"
+
+msgid "Wood Framed Glass"
+msgstr "木框玻璃"
+
+msgid "Adobe"
+msgstr "土砖"
+
+msgid "Fake Grass"
+msgstr "塑料草"
+
+msgid "Hardwood"
+msgstr "硬木"
+
+msgid "Roof block"
+msgstr "天台"
+
+msgid "Tar"
+msgstr "焦油"
+
+msgid "Marble"
+msgstr "大理石"
+
+msgid "Brobble Spread"
+msgstr "石砖路面"
+
+msgid "Gravel Spread"
+msgstr "碎石路面"
+
+msgid "Tarmac Spread"
+msgstr "柏油路面"
+
+msgid "Terrycloth towel"
+msgstr "毛巾"
+
+msgid "Chess board tiling"
+msgstr "棋盘铺贴"
+
+msgid "Fireplace"
+msgstr "壁炉"
+
+msgid "Small bundle of sticks"
+msgstr "小捆棍子"
+
+msgid "Tar base"
+msgstr "焦油基"
+
+msgid "Tar Knife"
+msgstr "焦油刀"
+

@@ -1,0 +1,71 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt_BR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Refrigerator (stainless steel)"
+msgstr "Refrigerador (aço inoxidável)"
+
+msgid "Refrigerator"
+msgstr "Refrigerador"
+
+msgid "Oven"
+msgstr "Forno"
+
+msgid "Oven (stainless steel)"
+msgstr "Forno (aço inoxidável)"
+
+msgid "Microwave Oven"
+msgstr "Forno Microondas"
+
+msgid "Dishwasher"
+msgstr "Lava Louças"
+
+msgid "granite"
+msgstr "granito"
+
+msgid "marble"
+msgstr "mármore"
+
+msgid "steel"
+msgstr "aço"
+
+msgid "wood"
+msgstr "madeira"
+
+msgid "Dishwasher (@1)"
+msgstr "Lava Louças (@1)"
+
+msgid "Kitchen Cabinet"
+msgstr "Armário de Cozinha"
+
+msgid "Kitchen Cabinet with drawers"
+msgstr ""
+
+msgid "Kitchen Cabinet (@1 top)"
+msgstr "Armário de Cozinha (tampo de @1)"
+
+msgid "Kitchen Cabinet with drawers (@1 top)"
+msgstr ""
+
+msgid "Half-height Kitchen Cabinet (on ceiling)"
+msgstr "Armário Superior de Cozinha (no teto)"
+
+msgid "Kitchen Cabinet with sink"
+msgstr "Armário de Cozinha com Pia"
+
+msgid "Under-sink cabinet"
+msgstr "Armário sob a Pia"
+
+msgid "Copper pans"
+msgstr "Panelas de cobre"
+
+msgid "Kitchen Faucet"
+msgstr "Armário de Cozinha"
+
+msgid "Paper towels"
+msgstr "Papel toalha"
+

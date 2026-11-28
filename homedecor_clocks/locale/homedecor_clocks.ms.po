@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ms\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Plastic analog clock"
+msgstr "Jam Analog Plastik"
+
+msgid "Wooden analog clock"
+msgstr "Jam Analog Kayu"
+
+msgid "Digital clock"
+msgstr "Jam Digital"
+
+msgid "Alarm clock"
+msgstr "Jam Loceng"
+
+msgid "Grandfather Clock"
+msgstr "Jam Besar Berdiri"
+

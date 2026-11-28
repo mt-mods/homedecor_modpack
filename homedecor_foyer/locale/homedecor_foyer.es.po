@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Wall-mounted coat rack"
+msgstr "Perchero de pared"
+
+msgid "Coat tree"
+msgstr "Perchero de piso"
+
+msgid "Green welcome mat"
+msgstr "Tapete verde de bienvenida"
+
+msgid "Brown welcome mat"
+msgstr "Tapete marrón de bienvenida"
+
+msgid "Grey welcome mat"
+msgstr "Tapete gris de bienvenida"
+

@@ -1,0 +1,62 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Plain Wooden Door"
+msgstr ""
+
+msgid "Fancy Wood/Glass Door"
+msgstr ""
+
+msgid "French door, Oak-colored"
+msgstr ""
+
+msgid "French door, Mahogany-colored"
+msgstr ""
+
+msgid "French door, White"
+msgstr ""
+
+msgid "Basic white panel Door"
+msgstr ""
+
+msgid "Wrought Iron Gate/Door"
+msgstr ""
+
+msgid "Wooden Carolina door"
+msgstr ""
+
+msgid "Wooden door with glass insert, type 3"
+msgstr ""
+
+msgid "Mahogany Closet Door"
+msgstr ""
+
+msgid "Oak Closet Door"
+msgstr ""
+
+msgid "Unpainted Picket Fence Gate"
+msgstr "Porteira de Madeira Não Pintada"
+
+msgid "White Picket Fence Gate"
+msgstr "Porteira Branca de Piquete "
+
+msgid "Barbed Wire Fence Gate"
+msgstr "Porteira de Arame Farpado"
+
+msgid "Chainlink Fence Gate"
+msgstr "Porteira de Tela de Arame"
+
+msgid "\"Half\" Door"
+msgstr ""
+
+msgid "\"Half\" Door (white)"
+msgstr ""
+
+msgid "Japanese-style door"
+msgstr "Porta estilo japonês"
+

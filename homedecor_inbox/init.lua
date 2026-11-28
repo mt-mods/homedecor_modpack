@@ -26,7 +26,7 @@ homedecor.register("inbox", {
 		key = "node_sound_wood_defaults",
 	},
 	on_rotate = core.get_modpath("screwdriver") and screwdriver.rotate_simple or nil,
-	after_place_node = function(pos, placer, itemstack)
+	after_place_node = function(pos, placer)
 		local meta = core.get_meta(pos)
 		local owner = placer:get_player_name()
 		meta:set_string("owner", owner)
@@ -35,7 +35,7 @@ homedecor.register("inbox", {
 		inv:set_size("main", 8*4)
 		inv:set_size("drop", 1)
 	end,
-	on_rightclick = function(pos, node, clicker, itemstack)
+	on_rightclick = function(pos, _node, clicker, itemstack)
 		local meta = core.get_meta(pos)
 		local player = clicker:get_player_name()
 		local owner  = meta:get_string("owner")
@@ -61,7 +61,7 @@ homedecor.register("inbox", {
 		local inv = meta:get_inventory()
 		return name == owner and inv:is_empty("main")
 	end,
-	on_metadata_inventory_put = function(pos, listname, index, stack, player)
+	on_metadata_inventory_put = function(pos, listname, _index, stack)
 		local meta = core.get_meta(pos)
 		local inv = meta:get_inventory()
 		if listname == "drop" and inv:room_for_item("main", stack) then
@@ -69,7 +69,7 @@ homedecor.register("inbox", {
 			inv:add_item("main", stack)
 		end
 	end,
-	allow_metadata_inventory_put = function(pos, listname, index, stack, player)
+	allow_metadata_inventory_put = function(pos, listname, _index, stack)
 		if listname == "main" then
 			return 0
 		end
@@ -83,7 +83,7 @@ homedecor.register("inbox", {
 			end
 		end
 	end,
-	allow_metadata_inventory_take = function(pos, listname, index, stack, player)
+	allow_metadata_inventory_take = function(pos, _listname, _index, stack, player)
 		local meta = core.get_meta(pos)
 		local owner = meta:get_string("owner")
 		if player:get_player_name() == owner or
@@ -93,7 +93,7 @@ homedecor.register("inbox", {
 		end
 		return 0
 	end,
-	allow_metadata_inventory_move = function(pos)
+	allow_metadata_inventory_move = function()
 		return 0
 	end,
 	crafts = {

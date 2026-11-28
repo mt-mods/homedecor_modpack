@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Bathroom/kitchen tiles (dark)"
+msgstr "深色浴室/厨房瓷砖"
+
+msgid "Bathroom/kitchen tiles (medium)"
+msgstr "浴室/厨房瓷砖"
+
+msgid "Bathroom/kitchen tiles (light)"
+msgstr "浅色浴室/厨房瓷砖"
+
+msgid "Towel rod with towel"
+msgstr "毛巾杆"
+
+msgid "Medicine cabinet"
+msgstr "药柜"
+
+msgid "Toilet"
+msgstr "卫生间"
+
+msgid "Toilet paper"
+msgstr "厕纸"
+
+msgid "Bathroom Sink"
+msgstr "浴室水槽"
+
+msgid "Bathroom taps/faucet"
+msgstr "浴室水龙头"
+
+msgid "Bathroom taps/faucet (brass)"
+msgstr "黄铜浴室水龙头"
+
+msgid "Shower Tray"
+msgstr "淋浴盆"
+
+msgid "Shower Head"
+msgstr "淋浴喷头"
+
+msgid "Bathtub, clawfoot, with brass taps"
+msgstr "带黄铜水龙头的浴缸"
+
+msgid "Bathtub, clawfoot, with chrome taps"
+msgstr "带镀铬水龙头的浴缸"
+
+msgid "Bathroom sundries set"
+msgstr "浴室杂物套装"
+

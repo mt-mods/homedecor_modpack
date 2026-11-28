@@ -1,0 +1,17 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ms\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Power Outlet"
+msgstr "Palam Elektrik"
+
+msgid "Light switch"
+msgstr "Suis Lampu"
+
+msgid "Doorbell"
+msgstr "Loceng Pintu"
+

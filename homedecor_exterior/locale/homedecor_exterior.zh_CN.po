@@ -1,0 +1,64 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Barbecue"
+msgstr "烧烤"
+
+msgid "Doghouse"
+msgstr "狗窝"
+
+msgid "Garden stone path"
+msgstr "花园石径"
+
+msgid "wood"
+msgstr "木材"
+
+msgid "white wood"
+msgstr "白木"
+
+msgid "wood, with vegetation"
+msgstr "带植被的木材"
+
+msgid "white wood, with vegetation"
+msgstr "带植被的白木"
+
+msgid "Garden Lattice (@1)"
+msgstr "花园格子（@1）"
+
+msgid "Tree's swing"
+msgstr "树的秋千"
+
+msgid "No room under there to hang a swing."
+msgstr ""
+
+msgid ""
+"You have to point at the bottom side of an overhanging object to place a "
+"swing."
+msgstr ""
+
+msgid "Water well"
+msgstr "水井"
+
+msgid "No room in your inventory to add a filled bucket!"
+msgstr ""
+
+msgid "green"
+msgstr "绿色"
+
+msgid "red"
+msgstr "红色"
+
+msgid "yellow"
+msgstr "黄色的"
+
+msgid "Shrubbery (large, @1)"
+msgstr "大灌木丛（@1）"
+
+msgid "Shrubbery (@1)"
+msgstr "灌木丛（@1）"
+

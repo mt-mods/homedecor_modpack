@@ -1,0 +1,62 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pt_BR\n"
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "Someone else owns the spot where the other end goes!"
+msgstr "Alguém já é proprietário do local onde a cabeceira vai."
+
+msgid "Someone else owns the spot where the middle or far end goes!"
+msgstr "Alguém já é proprietário do local onde a cabeceira vai."
+
+msgid "Coffee Table"
+msgstr "Mesa de Café"
+
+msgid "No room to place the coffee table!"
+msgstr "Sem espaço para colocar a mesa de café"
+
+msgid "End Table"
+msgstr "Mesa"
+
+msgid "Small square glass tabletop"
+msgstr ""
+
+msgid "Small round glass tabletop"
+msgstr ""
+
+msgid "Large glass tabletop piece"
+msgstr ""
+
+msgid "Small square wooden tabletop"
+msgstr ""
+
+msgid "Small round wooden tabletop"
+msgstr ""
+
+msgid "Large wooden tabletop piece"
+msgstr ""
+
+msgid "brass"
+msgstr "latão"
+
+msgid "wrought iron"
+msgstr "ferro forjado"
+
+msgid "wood"
+msgstr ""
+
+msgid "Table Legs (@1)"
+msgstr "Pernas de Mesa (@1)"
+
+msgid "Table"
+msgstr ""
+
+msgid "Mahogany Table"
+msgstr ""
+
+msgid "White Table"
+msgstr ""
+

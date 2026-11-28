@@ -122,13 +122,13 @@ homedecor.register("tv", {
 	collision_box = tv_cbox,
 	on_rotate = sc_disallow or nil,
 	groups = {snappy=1, choppy=2, oddly_breakable_by_hand=2},
-	after_place_node = function(pos, placer, itemstack)
+	after_place_node = function(pos)
 		if not checkwall(pos) then
 			core.set_node(pos, {name = "air"})
 			return true	-- "API: If return true no item is taken from itemstack"
 		end
 	end,
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos, node)
 		core.set_node(pos, {name = "homedecor:tv_off", param2 = node.param2})
 	end,
 	crafts = {
@@ -163,13 +163,13 @@ homedecor.register("tv_off", {
 	collision_box = tv_cbox,
 	on_rotate = sc_disallow or nil,
 	groups = {snappy=1, choppy=2, oddly_breakable_by_hand=2, not_in_creative_inventory=1},
-	after_place_node = function(pos, placer, itemstack)
+	after_place_node = function(pos)
 		if not checkwall(pos) then
 			core.set_node(pos, {name = "air"})
 			return true	-- "API: If return true no item is taken from itemstack"
 		end
 	end,
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos, node)
 		core.set_node(pos, {name = "homedecor:tv", param2 = node.param2})
 	end,
 	drop = "homedecor:tv",

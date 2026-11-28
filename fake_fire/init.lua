@@ -75,7 +75,7 @@ local function fire_particles_off(pos)
 	core.delete_particlespawner(id_3)
 end
 
-local function start_fire_effects(pos, node, clicker, chimney)
+local function start_fire_effects(pos, _node, _clicker, chimney)
 	local this_spawner_meta = core.get_meta(pos)
 	local id = this_spawner_meta:get_int("smoky")
 	local s_handle = this_spawner_meta:get_int("sound")
@@ -157,7 +157,7 @@ core.register_node("fake_fire:ice_fire", {
 		{name="ice_fire_animated.png", animation={type="vertical_frames",
 		aspect_w=16, aspect_h=16, length=1.5}},
 	},
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos, node, clicker, itemstack)
 		start_fire_effects(pos, node, clicker)
 		return itemstack
 	end,
@@ -202,7 +202,7 @@ core.register_node("fake_fire:fancy_fire", {
 		wtex,
 		"fake_fire_empty_tile.png"
 	},
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos, _node, _clicker, itemstack)
 		fire_particles_off(pos)
 		fire_particles_on(pos)
 		return itemstack
@@ -210,7 +210,7 @@ core.register_node("fake_fire:fancy_fire", {
 	on_construct = function(pos)
 		fire_particles_on(pos)
 	end,
-	on_destruct = function(pos, oldnode, oldmetadata, digger)
+	on_destruct = function(pos)
 		fire_particles_off(pos)
 		core.sound_play("fire_extinguish", {
 			pos = pos, max_hear_distance = 5
@@ -280,7 +280,7 @@ for _, mat in ipairs(materials) do
 			type = "fixed",
 			fixed = {-0.5, -0.5, -0.5, 0.5, 0, 0.5},
 		},
-		on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+		on_rightclick = function(pos, node, clicker, itemstack)
 			local chimney = 1
 			start_fire_effects(pos, node, clicker, chimney)
 			return itemstack
@@ -303,7 +303,7 @@ core.register_alias("fake_fire:flint_and_steel", "fire:flint_and_steel")
 
 if core.get_modpath("default") then
 	core.override_item("default:ice", {
-		on_ignite = function(pos, igniter)
+		on_ignite = function(pos)
 			local flame_pos = {x = pos.x, y = pos.y + 1, z = pos.z}
 			if core.get_node(flame_pos).name == "air" then
 				core.set_node(flame_pos, {name = "fake_fire:ice_fire"})
@@ -342,7 +342,7 @@ core.register_lbm({
 	label = "restart fire particles on reload",
 	nodenames = { "fake_fire:fancy_fire" },
 	run_at_every_load = true,
-	action = function(pos, node)
+	action = function(pos)
 		fire_particles_off(pos)
 		fire_particles_on(pos)
 	end

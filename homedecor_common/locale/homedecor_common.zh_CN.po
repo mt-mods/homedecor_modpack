@@ -1,0 +1,50 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Terracotta Roof Tile"
+msgstr "陶土屋顶瓦"
+
+msgid "Small Wooden Drawer"
+msgstr "小的木抽屉"
+
+msgid "Not enough room - the space for the headboard is occupied!"
+msgstr "没有足够的空间-床头板的空间被占用了！"
+
+msgid "Someone already owns the spot where the headboard goes."
+msgstr "有东西已经占用床头板的位置了。"
+
+msgid "Not enough room - the upper space is occupied!"
+msgstr "没有足够的空间-上面的空间被占用了！"
+
+msgid "Someone already owns that spot."
+msgstr "已经有东西占用那个地方了。"
+
+msgid "Furnace"
+msgstr "熔炉"
+
+msgid "@1 (empty)"
+msgstr "@1（空）"
+
+msgid "@1 (out of fuel)"
+msgstr "@1（燃油耗尽）"
+
+msgid "@1 (output bins are full)"
+msgstr "@1（输出箱已满）"
+
+msgid "@1 (active: @2%)"
+msgstr "@1（活动：@2%）"
+
+msgid "@1 (active)"
+msgstr "@1（活动）"
+
+msgid "@1 (owned by @2)"
+msgstr "@1（归@2所有）"
+
+msgid "@1 (Locked)"
+msgstr "@1（锁定）"
+

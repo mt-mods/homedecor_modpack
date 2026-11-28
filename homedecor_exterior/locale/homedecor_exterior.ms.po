@@ -1,0 +1,64 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ms\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Barbecue"
+msgstr "Barbeku"
+
+msgid "Doghouse"
+msgstr "Rumah Anjing"
+
+msgid "Garden stone path"
+msgstr "Laluan Berbatu Taman"
+
+msgid "wood"
+msgstr "Kayu"
+
+msgid "white wood"
+msgstr "Kayu Putih"
+
+msgid "wood, with vegetation"
+msgstr "Kayu, dengan Tumbuhan"
+
+msgid "white wood, with vegetation"
+msgstr "Kayu Putih, dengan Tumbuhan"
+
+msgid "Garden Lattice (@1)"
+msgstr "Kekisi Taman (@1)"
+
+msgid "Tree's swing"
+msgstr "Buaian Pokok"
+
+msgid "No room under there to hang a swing."
+msgstr ""
+
+msgid ""
+"You have to point at the bottom side of an overhanging object to place a "
+"swing."
+msgstr ""
+
+msgid "Water well"
+msgstr "Perigi Air"
+
+msgid "No room in your inventory to add a filled bucket!"
+msgstr ""
+
+msgid "green"
+msgstr "Hijau"
+
+msgid "red"
+msgstr "Merah"
+
+msgid "yellow"
+msgstr "Kuning"
+
+msgid "Shrubbery (large, @1)"
+msgstr "Rumpun Pokok Renek (Besar, @1)"
+
+msgid "Shrubbery (@1)"
+msgstr "Rumpun Pokok Renek (@1)"
+

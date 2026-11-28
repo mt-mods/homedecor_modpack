@@ -1,0 +1,23 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Plastic analog clock"
+msgstr "Reloj análogo de plástico"
+
+msgid "Wooden analog clock"
+msgstr "Reloj análogo de madera"
+
+msgid "Digital clock"
+msgstr "Reloj digital"
+
+msgid "Alarm clock"
+msgstr "Reloj de alarma"
+
+msgid "Grandfather Clock"
+msgstr "Reloj de péndulo"
+

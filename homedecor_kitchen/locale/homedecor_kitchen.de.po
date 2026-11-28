@@ -1,0 +1,71 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "Refrigerator (stainless steel)"
+msgstr "Kühlschrank (Edelstahl)"
+
+msgid "Refrigerator"
+msgstr "Kühlschrank"
+
+msgid "Oven"
+msgstr "Backofen"
+
+msgid "Oven (stainless steel)"
+msgstr "Backofen (Edelstahl)"
+
+msgid "Microwave Oven"
+msgstr "Mikrowelle"
+
+msgid "Dishwasher"
+msgstr "Spülmaschine"
+
+msgid "granite"
+msgstr "Granit"
+
+msgid "marble"
+msgstr "Marmor"
+
+msgid "steel"
+msgstr "Stahl"
+
+msgid "wood"
+msgstr "Holz"
+
+msgid "Dishwasher (@1)"
+msgstr "Spülmaschine (@1)"
+
+msgid "Kitchen Cabinet"
+msgstr "Küchenschrank"
+
+msgid "Kitchen Cabinet with drawers"
+msgstr ""
+
+msgid "Kitchen Cabinet (@1 top)"
+msgstr "Küchenschrank (@1platte)"
+
+msgid "Kitchen Cabinet with drawers (@1 top)"
+msgstr ""
+
+msgid "Half-height Kitchen Cabinet (on ceiling)"
+msgstr "Halbhoher Küchenschrank (oben)"
+
+msgid "Kitchen Cabinet with sink"
+msgstr "Küchenschrank mit Spüle"
+
+msgid "Under-sink cabinet"
+msgstr "Waschbeckenunterschrank"
+
+msgid "Copper pans"
+msgstr "Kupferpfannen"
+
+msgid "Kitchen Faucet"
+msgstr "Küchenwasserhahn"
+
+msgid "Paper towels"
+msgstr "Küchenpapier"
+

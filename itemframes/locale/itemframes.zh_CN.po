@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+msgid "Item frame"
+msgstr "项目框架"
+
+msgid "Item frame (owned by @1)"
+msgstr "物品框架（归@1所有）"
+
+msgid "Pedestal"
+msgstr "底座"
+
+msgid "Pedestal (owned by @1)"
+msgstr "基座（归@1所有）"
+

@@ -155,7 +155,9 @@ local ic_cabinet_sides_colored = string.gsub(cabinet_sides_colored, "%^", "&")
 local cabinet_bottom = "("..wood_tex.."^[colorize:#000000:100)^homedecor_kitchen_cabinet_bevel.png"
 local cabinet_bottom_colored = "homedecor_generic_wood_plain.png^homedecor_kitchen_cabinet_bevel.png"
 
-local function N_(x) return x end
+local function N_(x)
+	return x
+end
 
 local counter_materials = { "", N_("granite"), N_("marble"), N_("steel") }
 
@@ -493,7 +495,7 @@ homedecor.register("kitchen_faucet", {
 	selection_box = kf_cbox,
 	walkable = false,
 	on_rotate = core.get_modpath("screwdriver") and screwdriver.disallow or nil,
-	on_rightclick = function(pos, node, clicker, itemstack, pointed_thing)
+	on_rightclick = function(pos, node, _clicker, itemstack)
 		local below = core.get_node_or_nil({x=pos.x, y=pos.y-1, z=pos.z})
 		if below and string.find(below.name, "homedecor:.*sink") then
 			local particledef = {
