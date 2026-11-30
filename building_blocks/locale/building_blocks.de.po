@@ -63,3 +63,6 @@ msgstr "Teerbase"
 msgid "Tar Knife"
 msgstr "Teermesser"
 
+#: mod.conf
+msgid "Building Blocks"
+msgstr ""

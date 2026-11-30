@@ -21,3 +21,10 @@ msgstr "棕色迎宾垫"
 msgid "Grey welcome mat"
 msgstr "灰色迎宾垫"
 
+#: mod.conf
+msgid "Homedecor Foyer"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: foyer"
+msgstr ""

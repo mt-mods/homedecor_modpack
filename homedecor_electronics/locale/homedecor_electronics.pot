@@ -1,0 +1,58 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_electronics\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor Electronics"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: electronics"
+msgstr ""
+
+#: init.lua:6
+msgid "Large Stereo Speaker"
+msgstr ""
+
+#: init.lua:38
+msgid "Large Stereo Speaker, open front"
+msgstr ""
+
+#: init.lua:61
+msgid "Small Surround Speaker"
+msgstr ""
+
+#: init.lua:88
+msgid "Stereo Receiver"
+msgstr ""
+
+#: init.lua:111
+msgid "Projection Screen Material"
+msgstr ""
+
+#: init.lua:139
+msgid "Small CRT Television"
+msgstr ""
+
+#: init.lua:178
+msgid "DVD and VCR"
+msgstr ""
+
+#: init.lua:233
+msgid "Telephone"
+msgstr ""
+
+#: init.lua:254
+msgid "VCR"
+msgstr ""
+
+#: init.lua:259
+msgid "DVD Player"
+msgstr ""
+
+#: init.lua:264
+msgid "Speaker driver"
+msgstr ""

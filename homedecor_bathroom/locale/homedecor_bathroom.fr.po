@@ -51,3 +51,10 @@ msgstr "Baignoire sur pieds, avec robinetterie en chrome"
 msgid "Bathroom sundries set"
 msgstr "Miroir et tablette de salle de bain"
 
+#: mod.conf
+msgid "Homedecor Bathroom"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: bathroom"
+msgstr ""

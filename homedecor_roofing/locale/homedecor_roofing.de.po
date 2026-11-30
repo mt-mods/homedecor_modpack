@@ -45,3 +45,10 @@ msgstr "Glasschindeln"
 msgid "Chimney"
 msgstr "Schornstein"
 
+#: mod.conf
+msgid "Homedecor Roofing"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: roofing"
+msgstr ""

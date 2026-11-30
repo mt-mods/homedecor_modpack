@@ -22,3 +22,10 @@ msgstr "Будильник"
 msgid "Grandfather Clock"
 msgstr "Дедушкины часы"
 
+#: mod.conf
+msgid "Homedecor Clocks"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: clocks"
+msgstr ""

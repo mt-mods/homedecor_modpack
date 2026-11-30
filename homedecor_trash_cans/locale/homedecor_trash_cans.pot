@@ -1,0 +1,26 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_trash_cans\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor Trash Cans"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: trash cans"
+msgstr ""
+
+#: init.lua:15
+msgid "Green Trash Can"
+msgstr ""
+
+#: init.lua:44
+msgid "Trash Can"
+msgstr ""
+
+#: init.lua:72
+msgid "Small Trash Can"
+msgstr ""

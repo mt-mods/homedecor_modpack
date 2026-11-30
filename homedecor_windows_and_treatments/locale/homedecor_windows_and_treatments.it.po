@@ -45,3 +45,10 @@ msgstr ""
 msgid "Wooden Shutter"
 msgstr "Persiana in legno (rossa)"
 
+#: mod.conf
+msgid "Homedecor Windows And Treatments"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: windows and treatments"
+msgstr ""

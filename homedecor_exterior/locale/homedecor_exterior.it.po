@@ -62,3 +62,10 @@ msgstr ""
 msgid "Shrubbery (@1)"
 msgstr ""
 
+#: mod.conf
+msgid "Homedecor Exterior"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: exterior"
+msgstr ""

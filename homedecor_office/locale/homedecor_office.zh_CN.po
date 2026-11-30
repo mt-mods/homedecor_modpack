@@ -21,3 +21,10 @@ msgstr "日历"
 msgid "Date (right-click to update):\n@1"
 msgstr ""
 
+#: mod.conf
+msgid "Homedecor Office"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: office"
+msgstr ""

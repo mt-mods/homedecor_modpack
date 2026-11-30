@@ -70,3 +70,10 @@ msgstr "Кухонный смеситель"
 msgid "Paper towels"
 msgstr "Бумажные полотенца"
 
+#: mod.conf
+msgid "Homedecor Kitchen"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: kitchen"
+msgstr ""

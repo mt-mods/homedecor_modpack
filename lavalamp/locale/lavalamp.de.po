@@ -12,3 +12,6 @@ msgstr "Lavalampe"
 msgid "Lava Lamp/Light (off)"
 msgstr "Lavalampe (aus)"
 
+#: mod.conf
+msgid "Lavalamp"
+msgstr ""

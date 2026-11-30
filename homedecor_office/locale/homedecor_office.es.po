@@ -21,3 +21,10 @@ msgstr "Calendario"
 msgid "Date (right-click to update):\n@1"
 msgstr "Fecha (clic derecho para actualizar):\n@1"
 
+#: mod.conf
+msgid "Homedecor Office"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: office"
+msgstr ""

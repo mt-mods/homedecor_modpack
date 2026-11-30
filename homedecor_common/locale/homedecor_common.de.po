@@ -48,3 +48,10 @@ msgstr "@1 (gehört @2)"
 msgid "@1 (Locked)"
 msgstr "@1 (abgeschlossen)"
 
+#: mod.conf
+msgid "Homedecor Common"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: common"
+msgstr ""

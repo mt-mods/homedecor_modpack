@@ -1,0 +1,42 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_books\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor Books"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: books"
+msgstr ""
+
+#: init.lua:13
+msgid "red"
+msgstr ""
+
+#: init.lua:14
+msgid "green"
+msgstr ""
+
+#: init.lua:15
+msgid "blue"
+msgstr ""
+
+#: init.lua:16
+msgid "violet"
+msgstr ""
+
+#: init.lua:17
+msgid "grey"
+msgstr ""
+
+#: init.lua:18
+msgid "brown"
+msgstr ""
+
+#: init.lua:50
+msgid "Writable Book (@1)"
+msgstr ""

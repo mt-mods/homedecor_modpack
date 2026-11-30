@@ -39,3 +39,10 @@ msgstr ""
 msgid "Speaker driver"
 msgstr ""
 
+#: mod.conf
+msgid "Homedecor Electronics"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: electronics"
+msgstr ""

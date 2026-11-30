@@ -1,0 +1,75 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_bathroom\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor Bathroom"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: bathroom"
+msgstr ""
+
+#: init.lua:13
+msgid "Bathroom/kitchen tiles (dark)"
+msgstr ""
+
+#: init.lua:41
+msgid "Bathroom/kitchen tiles (medium)"
+msgstr ""
+
+#: init.lua:69
+msgid "Bathroom/kitchen tiles (light)"
+msgstr ""
+
+#: init.lua:102
+msgid "Towel rod with towel"
+msgstr ""
+
+#: init.lua:126
+#: init.lua:150
+msgid "Medicine cabinet"
+msgstr ""
+
+#: init.lua:205
+msgid "Toilet"
+msgstr ""
+
+#: init.lua:269
+msgid "Toilet paper"
+msgstr ""
+
+#: init.lua:312
+msgid "Bathroom Sink"
+msgstr ""
+
+#: init.lua:361
+msgid "Bathroom taps/faucet"
+msgstr ""
+
+#: init.lua:393
+msgid "Bathroom taps/faucet (brass)"
+msgstr ""
+
+#: init.lua:427
+msgid "Shower Tray"
+msgstr ""
+
+#: init.lua:476
+msgid "Shower Head"
+msgstr ""
+
+#: init.lua:542
+msgid "Bathtub, clawfoot, with brass taps"
+msgstr ""
+
+#: init.lua:571
+msgid "Bathtub, clawfoot, with chrome taps"
+msgstr ""
+
+#: init.lua:605
+msgid "Bathroom sundries set"
+msgstr ""

@@ -1,0 +1,86 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_doors_and_gates\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor Doors And Gates"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: doors and gates"
+msgstr ""
+
+#: init.lua:18
+msgid "Plain Wooden Door"
+msgstr ""
+
+#: init.lua:26
+msgid "Fancy Wood/Glass Door"
+msgstr ""
+
+#: init.lua:35
+msgid "French door, Oak-colored"
+msgstr ""
+
+#: init.lua:42
+msgid "French door, Mahogany-colored"
+msgstr ""
+
+#: init.lua:49
+msgid "French door, White"
+msgstr ""
+
+#: init.lua:56
+msgid "Basic white panel Door"
+msgstr ""
+
+#: init.lua:64
+msgid "Wrought Iron Gate/Door"
+msgstr ""
+
+#: init.lua:73
+msgid "Wooden Carolina door"
+msgstr ""
+
+#: init.lua:81
+msgid "Wooden door with glass insert, type 3"
+msgstr ""
+
+#: init.lua:90
+msgid "Mahogany Closet Door"
+msgstr ""
+
+#: init.lua:97
+msgid "Oak Closet Door"
+msgstr ""
+
+#: init.lua:172
+msgid "Unpainted Picket Fence Gate"
+msgstr ""
+
+#: init.lua:173
+msgid "White Picket Fence Gate"
+msgstr ""
+
+#: init.lua:174
+msgid "Barbed Wire Fence Gate"
+msgstr ""
+
+#: init.lua:175
+msgid "Chainlink Fence Gate"
+msgstr ""
+
+#: init.lua:176
+msgid "\"Half\" Door"
+msgstr ""
+
+#: init.lua:177
+msgid "\"Half\" Door (white)"
+msgstr ""
+
+#: init.lua:375
+msgid "Japanese-style door"
+msgstr ""

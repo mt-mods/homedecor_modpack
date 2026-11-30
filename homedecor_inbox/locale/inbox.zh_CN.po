@@ -14,3 +14,10 @@ msgctxt "homedecor_inbox"
 msgid "@1's Mailbox"
 msgstr "@1的邮箱"
 
+#: init.lua:14
+msgid "Mailbox"
+msgstr ""
+
+#: init.lua:33
+msgid "@1's Mailbox"
+msgstr ""

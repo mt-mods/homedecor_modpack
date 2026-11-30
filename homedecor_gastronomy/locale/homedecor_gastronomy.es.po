@@ -33,3 +33,10 @@ msgstr "Cafetera"
 msgid "Toaster"
 msgstr "Tostador"
 
+#: mod.conf
+msgid "Homedecor Gastronomy"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: gastronomy"
+msgstr ""

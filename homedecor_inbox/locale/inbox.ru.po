@@ -15,3 +15,10 @@ msgctxt "homedecor_inbox"
 msgid "@1's Mailbox"
 msgstr "Почтовый ящик @1"
 
+#: init.lua:14
+msgid "Mailbox"
+msgstr ""
+
+#: init.lua:33
+msgid "@1's Mailbox"
+msgstr ""

@@ -30,3 +30,10 @@ msgstr "Comodino in quercia con due cassetti (@1)"
 msgid "Two-drawer Nightstand"
 msgstr "Comodino a doppio cassetto"
 
+#: mod.conf
+msgid "Homedecor Bedroom"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: bedroom"
+msgstr ""

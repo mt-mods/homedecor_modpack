@@ -13,3 +13,6 @@ msgstr "Лавовый светильник"
 msgid "Lava Lamp/Light (off)"
 msgstr "Лавовый светильник (выключен)"
 
+#: mod.conf
+msgid "Lavalamp"
+msgstr ""

@@ -63,3 +63,6 @@ msgstr "焦油基"
 msgid "Tar Knife"
 msgstr "焦油刀"
 
+#: mod.conf
+msgid "Building Blocks"
+msgstr ""

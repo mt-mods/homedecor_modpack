@@ -12,3 +12,6 @@ msgstr "Lâmpada de Lava"
 msgid "Lava Lamp/Light (off)"
 msgstr "Lâmpada de Lava (desligada)"
 
+#: mod.conf
+msgid "Lavalamp"
+msgstr ""

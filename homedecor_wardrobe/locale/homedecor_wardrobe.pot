@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_wardrobe\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor Wardrobe"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: wardrobe"
+msgstr ""
+
+#: init.lua:40
+#: init.lua:83
+#: init.lua:122
+msgid "Wardrobe"
+msgstr ""
+
+#: init.lua:142
+msgid "Clothes"
+msgstr ""
+
+#: init.lua:145
+msgid "Storage"
+msgstr ""

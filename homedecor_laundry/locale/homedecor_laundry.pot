@@ -1,0 +1,26 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_laundry\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor Laundry"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: laundry"
+msgstr ""
+
+#: init.lua:5
+msgid "Washing Machine"
+msgstr ""
+
+#: init.lua:42
+msgid "Tumble dryer"
+msgstr ""
+
+#: init.lua:86
+msgid "Ironing board"
+msgstr ""

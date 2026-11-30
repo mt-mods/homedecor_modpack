@@ -9,3 +9,10 @@ msgstr ""
 msgid "Cobweb"
 msgstr "Spinnennetz"
 
+#: mod.conf
+msgid "Homedecor Cobweb"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: cobweb"
+msgstr ""

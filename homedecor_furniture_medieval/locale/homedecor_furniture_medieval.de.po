@@ -15,3 +15,10 @@ msgstr "Gitterstäbeverbindung"
 msgid "Chains"
 msgstr "Ketten"
 
+#: mod.conf
+msgid "Homedecor Furniture Medieval"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: furniture medieval"
+msgstr ""

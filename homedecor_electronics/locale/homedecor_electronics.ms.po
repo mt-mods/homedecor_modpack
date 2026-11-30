@@ -39,3 +39,10 @@ msgstr "Pemain DVD"
 msgid "Speaker driver"
 msgstr "Pemacu Pembesar Suara"
 
+#: mod.conf
+msgid "Homedecor Electronics"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: electronics"
+msgstr ""

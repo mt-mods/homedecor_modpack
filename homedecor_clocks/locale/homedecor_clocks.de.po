@@ -21,3 +21,10 @@ msgstr "Wecker"
 msgid "Grandfather Clock"
 msgstr "Standuhr"
 
+#: mod.conf
+msgid "Homedecor Clocks"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: clocks"
+msgstr ""

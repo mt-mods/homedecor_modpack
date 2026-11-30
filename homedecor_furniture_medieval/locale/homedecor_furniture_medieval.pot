@@ -1,0 +1,26 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_furniture_medieval\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor Furniture Medieval"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: furniture medieval"
+msgstr ""
+
+#: init.lua:4
+msgid "Bars"
+msgstr ""
+
+#: init.lua:37
+msgid "Binding Bars"
+msgstr ""
+
+#: init.lua:72
+msgid "Chains"
+msgstr ""

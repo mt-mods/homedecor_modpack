@@ -21,3 +21,6 @@ msgstr "Topo de chaminé de pedra"
 msgid "Sandstone chimney top"
 msgstr "Topo de chaminé de arenito"
 
+#: mod.conf
+msgid "Fake Fire"
+msgstr ""

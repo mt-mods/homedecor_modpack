@@ -19,3 +19,6 @@ msgstr "Пьедестал"
 msgid "Pedestal (owned by @1)"
 msgstr "Пьедестал (принадлежит @1)"
 
+#: mod.conf
+msgid "Itemframes"
+msgstr ""

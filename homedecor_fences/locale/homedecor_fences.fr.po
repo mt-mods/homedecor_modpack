@@ -51,3 +51,10 @@ msgstr "Clôture en fer forgé"
 msgid "Wrought Iron fence (type 2) Corner"
 msgstr "Clôture en fer forgé (angle)"
 
+#: mod.conf
+msgid "Homedecor Fences"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: fences"
+msgstr ""

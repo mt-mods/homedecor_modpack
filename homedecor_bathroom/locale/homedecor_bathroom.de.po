@@ -51,3 +51,10 @@ msgstr "Badewanne, Krallenfuß, mit Chromwasserhähnen"
 msgid "Bathroom sundries set"
 msgstr "Badezimmerkrimskrams"
 
+#: mod.conf
+msgid "Homedecor Bathroom"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: bathroom"
+msgstr ""

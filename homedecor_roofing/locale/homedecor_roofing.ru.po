@@ -46,3 +46,10 @@ msgstr "Стеклянная черепица"
 msgid "Chimney"
 msgstr "Дымоход"
 
+#: mod.conf
+msgid "Homedecor Roofing"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: roofing"
+msgstr ""

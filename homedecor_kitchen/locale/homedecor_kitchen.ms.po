@@ -69,3 +69,10 @@ msgstr "Kepala Paip Dapur"
 msgid "Paper towels"
 msgstr "Tuala Dapur Pakai Buang"
 
+#: mod.conf
+msgid "Homedecor Kitchen"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: kitchen"
+msgstr ""

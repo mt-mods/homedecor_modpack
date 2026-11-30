@@ -24,3 +24,10 @@ msgstr "散热器加热器"
 msgid "Fan blades"
 msgstr "风扇叶片"
 
+#: mod.conf
+msgid "Homedecor Climate Control"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: climate control"
+msgstr ""

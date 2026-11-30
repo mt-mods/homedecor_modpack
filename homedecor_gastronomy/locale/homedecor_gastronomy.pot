@@ -1,0 +1,50 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_gastronomy\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor Gastronomy"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: gastronomy"
+msgstr ""
+
+#: init.lua:49
+msgid "Cutlery set"
+msgstr ""
+
+#: init.lua:73
+msgid "Brown bottle"
+msgstr ""
+
+#: init.lua:73
+msgid "Four brown bottles"
+msgstr ""
+
+#: init.lua:74
+msgid "Green bottle"
+msgstr ""
+
+#: init.lua:74
+msgid "Four green bottles"
+msgstr ""
+
+#: init.lua:119
+msgid "Four misc brown/green bottles"
+msgstr ""
+
+#: init.lua:131
+msgid "Wine rack"
+msgstr ""
+
+#: init.lua:168
+msgid "Coffee Maker"
+msgstr ""
+
+#: init.lua:191
+msgid "Toaster"
+msgstr ""

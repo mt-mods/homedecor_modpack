@@ -15,3 +15,10 @@ msgstr "垃圾桶"
 msgid "Small Trash Can"
 msgstr "小垃圾桶"
 
+#: mod.conf
+msgid "Homedecor Trash Cans"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: trash cans"
+msgstr ""

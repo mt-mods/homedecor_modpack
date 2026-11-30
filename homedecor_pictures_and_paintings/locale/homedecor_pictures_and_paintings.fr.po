@@ -15,3 +15,10 @@ msgstr "Painture décorative #@1"
 msgid "Blank Canvas"
 msgstr "Toile vierge"
 
+#: mod.conf
+msgid "Homedecor Pictures And Paintings"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: pictures and paintings"
+msgstr ""

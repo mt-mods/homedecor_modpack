@@ -1,0 +1,20 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_inbox\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor Inbox"
+msgstr ""
+
+#: init.lua:14
+msgctxt "inbox"
+msgid "Mailbox"
+msgstr ""
+
+#: init.lua:33
+msgctxt "inbox"
+msgid "@1's Mailbox"
+msgstr ""

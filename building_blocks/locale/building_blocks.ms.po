@@ -63,3 +63,6 @@ msgstr "Campuran Tar"
 msgid "Tar Knife"
 msgstr "Pisau Tar"
 
+#: mod.conf
+msgid "Building Blocks"
+msgstr ""

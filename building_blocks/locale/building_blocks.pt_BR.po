@@ -63,3 +63,6 @@ msgstr "Base para alcatrão"
 msgid "Tar Knife"
 msgstr "Faca de Alcatrão"
 
+#: mod.conf
+msgid "Building Blocks"
+msgstr ""

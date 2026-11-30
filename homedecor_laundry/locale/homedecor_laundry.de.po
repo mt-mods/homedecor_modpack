@@ -15,3 +15,10 @@ msgstr "Wäschetrockner"
 msgid "Ironing board"
 msgstr "Bügelbrett"
 
+#: mod.conf
+msgid "Homedecor Laundry"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: laundry"
+msgstr ""

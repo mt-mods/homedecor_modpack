@@ -15,3 +15,10 @@ msgstr "Interruptor de luz"
 msgid "Doorbell"
 msgstr "Timbre"
 
+#: mod.conf
+msgid "Homedecor Electrical"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: electrical"
+msgstr ""

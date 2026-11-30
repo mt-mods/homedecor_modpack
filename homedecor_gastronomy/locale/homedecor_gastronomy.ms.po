@@ -33,3 +33,10 @@ msgstr "Alat Pembuat Kopi"
 msgid "Toaster"
 msgstr "Pembakar Roti"
 
+#: mod.conf
+msgid "Homedecor Gastronomy"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: gastronomy"
+msgstr ""

@@ -21,3 +21,10 @@ msgstr "Reloj de alarma"
 msgid "Grandfather Clock"
 msgstr "Reloj de péndulo"
 
+#: mod.conf
+msgid "Homedecor Clocks"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: clocks"
+msgstr ""

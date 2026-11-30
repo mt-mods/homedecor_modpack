@@ -1,0 +1,38 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_climate_control\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor Climate Control"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: climate control"
+msgstr ""
+
+#: init.lua:6
+msgid "Air Conditioner"
+msgstr ""
+
+#: init.lua:64
+msgid "Desk Fan"
+msgstr ""
+
+#: init.lua:113
+msgid "Ceiling Fan"
+msgstr ""
+
+#: init.lua:156
+msgid "Space heater"
+msgstr ""
+
+#: init.lua:199
+msgid "Radiator heater"
+msgstr ""
+
+#: init.lua:219
+msgid "Fan blades"
+msgstr ""

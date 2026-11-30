@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_common\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor Common"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: common"
+msgstr ""
+
+#: crafts.lua:8
+msgid "Terracotta Roof Tile"
+msgstr ""
+
+#: crafts.lua:13
+msgid "Small Wooden Drawer"
+msgstr ""
+
+#: expansion.lua:194
+msgid "Not enough room - the space for the headboard is occupied!"
+msgstr ""
+
+#: expansion.lua:201
+msgid "Someone already owns the spot where the headboard goes."
+msgstr ""
+
+#: expansion.lua:270
+msgid "Not enough room - the upper space is occupied!"
+msgstr ""
+
+#: expansion.lua:275
+msgid "Someone already owns that spot."
+msgstr ""
+
+#: furnaces.lua:92
+msgid "Furnace"
+msgstr ""
+
+#: furnaces.lua:100
+#: furnaces.lua:119
+#: furnaces.lua:278
+msgid "@1 (empty)"
+msgstr ""
+
+#: furnaces.lua:270
+msgid "@1 (out of fuel)"
+msgstr ""
+
+#: furnaces.lua:282
+msgid "@1 (output bins are full)"
+msgstr ""
+
+#: furnaces.lua:293
+msgid "@1 (active: @2%)"
+msgstr ""
+
+#: furnaces.lua:346
+msgid "@1 (active)"
+msgstr ""
+
+#: inventory.lua:133
+msgid "@1 (owned by @2)"
+msgstr ""
+
+#: inventory.lua:215
+msgid "@1 (Locked)"
+msgstr ""

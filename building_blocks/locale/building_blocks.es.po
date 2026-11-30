@@ -63,3 +63,6 @@ msgstr "Base de alquitrán"
 msgid "Tar Knife"
 msgstr "Cuchillo de alquitrán"
 
+#: mod.conf
+msgid "Building Blocks"
+msgstr ""

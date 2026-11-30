@@ -30,3 +30,10 @@ msgstr "Meuble de chevet avec deux tiroirs (@1)"
 msgid "Two-drawer Nightstand"
 msgstr "Meuble de chevet avec deux tiroirs"
 
+#: mod.conf
+msgid "Homedecor Bedroom"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: bedroom"
+msgstr ""

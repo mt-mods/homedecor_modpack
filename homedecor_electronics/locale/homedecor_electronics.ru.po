@@ -40,3 +40,10 @@ msgstr "DVD-проигрыватель"
 msgid "Speaker driver"
 msgstr "Динамик"
 
+#: mod.conf
+msgid "Homedecor Electronics"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: electronics"
+msgstr ""

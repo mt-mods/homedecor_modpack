@@ -15,3 +15,10 @@ msgstr "Barres de renfort (angle)"
 msgid "Chains"
 msgstr "Chaînes"
 
+#: mod.conf
+msgid "Homedecor Furniture Medieval"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: furniture medieval"
+msgstr ""

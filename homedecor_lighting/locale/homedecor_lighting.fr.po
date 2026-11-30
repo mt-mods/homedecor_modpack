@@ -93,3 +93,10 @@ msgstr "Chandelier (laiton)"
 msgid "Wall Torch"
 msgstr "Torche murale"
 
+#: mod.conf
+msgid "Homedecor Lighting"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: lighting"
+msgstr ""

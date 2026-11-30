@@ -21,3 +21,10 @@ msgstr "闹钟"
 msgid "Grandfather Clock"
 msgstr "祖父钟"
 
+#: mod.conf
+msgid "Homedecor Clocks"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: clocks"
+msgstr ""

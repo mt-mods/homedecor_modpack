@@ -18,3 +18,6 @@ msgstr "底座"
 msgid "Pedestal (owned by @1)"
 msgstr "基座（归@1所有）"
 
+#: mod.conf
+msgid "Itemframes"
+msgstr ""

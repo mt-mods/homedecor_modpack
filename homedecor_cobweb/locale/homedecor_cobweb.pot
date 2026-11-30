@@ -1,0 +1,21 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_cobweb\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor Cobweb"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: cobweb"
+msgstr ""
+
+#: init.lua:5
+#: init.lua:39
+#: init.lua:67
+#: init.lua:95
+msgid "Cobweb"
+msgstr ""

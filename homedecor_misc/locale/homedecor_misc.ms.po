@@ -144,3 +144,10 @@ msgstr "Dinding Jepun"
 msgid "Japanese wall (bottom)"
 msgstr "Dinding Jepun (Bawah)"
 
+#: mod.conf
+msgid "Homedecor Misc"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: miscellaneous"
+msgstr ""

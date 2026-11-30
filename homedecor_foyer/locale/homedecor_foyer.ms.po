@@ -21,3 +21,10 @@ msgstr "Alas Kaki \"Welcome\" Perang"
 msgid "Grey welcome mat"
 msgstr "Alas Kaki \"Welcome\" Kelabu"
 
+#: mod.conf
+msgid "Homedecor Foyer"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: foyer"
+msgstr ""

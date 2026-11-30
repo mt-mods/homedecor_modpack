@@ -45,3 +45,10 @@ msgstr "Vídrio coloreado"
 msgid "Wooden Shutter"
 msgstr "Postigo de madera"
 
+#: mod.conf
+msgid "Homedecor Windows And Treatments"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: windows and treatments"
+msgstr ""

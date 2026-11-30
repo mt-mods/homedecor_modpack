@@ -30,3 +30,10 @@ msgstr "Nachttisch mit zwei Schubladen (@1)"
 msgid "Two-drawer Nightstand"
 msgstr "Nachttisch mit zwei Schubladen"
 
+#: mod.conf
+msgid "Homedecor Bedroom"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: bedroom"
+msgstr ""

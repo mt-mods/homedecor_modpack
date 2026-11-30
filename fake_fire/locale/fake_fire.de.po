@@ -21,3 +21,6 @@ msgstr "Steinschornsteinaufsatz"
 msgid "Sandstone chimney top"
 msgstr "Sandsteinschornsteinaufsatz"
 
+#: mod.conf
+msgid "Fake Fire"
+msgstr ""

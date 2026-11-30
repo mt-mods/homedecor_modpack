@@ -15,3 +15,10 @@ msgstr "Vêtements"
 msgid "Storage"
 msgstr "Rangement"
 
+#: mod.conf
+msgid "Homedecor Wardrobe"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: wardrobe"
+msgstr ""

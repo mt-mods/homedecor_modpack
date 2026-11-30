@@ -15,3 +15,10 @@ msgstr "Sèche-linge"
 msgid "Ironing board"
 msgstr "Planche à repasser"
 
+#: mod.conf
+msgid "Homedecor Laundry"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: laundry"
+msgstr ""

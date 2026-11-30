@@ -21,3 +21,6 @@ msgstr "鹅卵石烟囱顶部"
 msgid "Sandstone chimney top"
 msgstr "砂石烟囱顶部"
 
+#: mod.conf
+msgid "Fake Fire"
+msgstr ""

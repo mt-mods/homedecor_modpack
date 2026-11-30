@@ -15,3 +15,10 @@ msgstr "Poubelle"
 msgid "Small Trash Can"
 msgstr "Corbeille à papier"
 
+#: mod.conf
+msgid "Homedecor Trash Cans"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: trash cans"
+msgstr ""

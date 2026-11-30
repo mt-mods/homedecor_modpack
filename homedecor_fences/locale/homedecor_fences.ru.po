@@ -52,3 +52,10 @@ msgstr "Кованный железный забор (2й тип)"
 msgid "Wrought Iron fence (type 2) Corner"
 msgstr "Угол кованного железного забора (2й тип)"
 
+#: mod.conf
+msgid "Homedecor Fences"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: fences"
+msgstr ""

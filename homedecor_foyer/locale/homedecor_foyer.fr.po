@@ -21,3 +21,10 @@ msgstr "Paillasson marron"
 msgid "Grey welcome mat"
 msgstr "Paillasson gris"
 
+#: mod.conf
+msgid "Homedecor Foyer"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: foyer"
+msgstr ""

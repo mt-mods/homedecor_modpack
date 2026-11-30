@@ -1,0 +1,88 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_exterior\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor Exterior"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: exterior"
+msgstr ""
+
+#: init.lua:10
+msgid "Barbecue"
+msgstr ""
+
+#: init.lua:55
+msgid "Doghouse"
+msgstr ""
+
+#: init.lua:80
+msgid "Garden stone path"
+msgstr ""
+
+#: init.lua:135
+msgid "wood"
+msgstr ""
+
+#: init.lua:136
+msgid "white wood"
+msgstr ""
+
+#: init.lua:137
+msgid "wood, with vegetation"
+msgstr ""
+
+#: init.lua:139
+msgid "white wood, with vegetation"
+msgstr ""
+
+#: init.lua:146
+msgid "Garden Lattice (@1)"
+msgstr ""
+
+#: init.lua:172
+msgid "Tree's swing"
+msgstr ""
+
+#: init.lua:215
+msgid "No room under there to hang a swing."
+msgstr ""
+
+#: init.lua:236
+msgid ""
+"You have to point at the bottom side of an overhanging object to place a "
+"swing."
+msgstr ""
+
+#: init.lua:311
+msgid "Water well"
+msgstr ""
+
+#: init.lua:344
+msgid "No room in your inventory to add a filled bucket!"
+msgstr ""
+
+#: init.lua:355
+msgid "green"
+msgstr ""
+
+#: init.lua:356
+msgid "red"
+msgstr ""
+
+#: init.lua:357
+msgid "yellow"
+msgstr ""
+
+#: init.lua:364
+msgid "Shrubbery (large, @1)"
+msgstr ""
+
+#: init.lua:386
+msgid "Shrubbery (@1)"
+msgstr ""
