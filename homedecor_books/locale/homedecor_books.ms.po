@@ -27,3 +27,10 @@ msgstr "Perang"
 msgid "Writable Book (@1)"
 msgstr "Buku Boleh Ditulis (@1)"
 
+#: mod.conf
+msgid "Homedecor Books"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: books"
+msgstr ""

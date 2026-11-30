@@ -24,3 +24,10 @@ msgstr "Heizkörper"
 msgid "Fan blades"
 msgstr "Ventilatorblätter"
 
+#: mod.conf
+msgid "Homedecor Climate Control"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: climate control"
+msgstr ""

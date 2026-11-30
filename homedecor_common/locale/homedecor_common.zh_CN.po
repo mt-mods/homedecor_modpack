@@ -48,3 +48,10 @@ msgstr "@1（归@2所有）"
 msgid "@1 (Locked)"
 msgstr "@1（锁定）"
 
+#: mod.conf
+msgid "Homedecor Common"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: common"
+msgstr ""

@@ -27,3 +27,10 @@ msgstr "braun"
 msgid "Writable Book (@1)"
 msgstr "Schreibbares Buch (@1)"
 
+#: mod.conf
+msgid "Homedecor Books"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: books"
+msgstr ""

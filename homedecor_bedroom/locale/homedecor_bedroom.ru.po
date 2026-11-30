@@ -31,3 +31,10 @@ msgstr "Тумба с двумя ящиками (@1)"
 msgid "Two-drawer Nightstand"
 msgstr "Тумба с двумя ящиками"
 
+#: mod.conf
+msgid "Homedecor Bedroom"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: bedroom"
+msgstr ""

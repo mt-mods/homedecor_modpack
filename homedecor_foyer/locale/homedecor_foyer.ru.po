@@ -22,3 +22,10 @@ msgstr "Коричневый коврик под входную дверь"
 msgid "Grey welcome mat"
 msgstr "Серый коврик под входную дверь"
 
+#: mod.conf
+msgid "Homedecor Foyer"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: foyer"
+msgstr ""

@@ -1,0 +1,26 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_pictures_and_paintings\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor Pictures And Paintings"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: pictures and paintings"
+msgstr ""
+
+#: init.lua:13
+msgid "Picture Frame @1"
+msgstr ""
+
+#: init.lua:40
+msgid "Decorative painting #@1"
+msgstr ""
+
+#: init.lua:59
+msgid "Blank Canvas"
+msgstr ""

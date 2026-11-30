@@ -51,3 +51,10 @@ msgstr "带镀铬水龙头的浴缸"
 msgid "Bathroom sundries set"
 msgstr "浴室杂物套装"
 
+#: mod.conf
+msgid "Homedecor Bathroom"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: bathroom"
+msgstr ""

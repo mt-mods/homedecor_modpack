@@ -25,3 +25,10 @@ msgstr "Масленый обогреватель"
 msgid "Fan blades"
 msgstr "Лопасти вентилятора"
 
+#: mod.conf
+msgid "Homedecor Climate Control"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: climate control"
+msgstr ""

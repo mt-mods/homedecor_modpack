@@ -93,3 +93,10 @@ msgstr ""
 msgid "Wall Torch"
 msgstr "Torcia a muro"
 
+#: mod.conf
+msgid "Homedecor Lighting"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: lighting"
+msgstr ""

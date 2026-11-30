@@ -16,3 +16,10 @@ msgstr "Выключатель света"
 msgid "Doorbell"
 msgstr "Дверной звонок"
 
+#: mod.conf
+msgid "Homedecor Electrical"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: electrical"
+msgstr ""

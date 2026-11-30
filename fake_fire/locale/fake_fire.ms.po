@@ -21,3 +21,6 @@ msgstr "Kepala Serombong Batu"
 msgid "Sandstone chimney top"
 msgstr "Kepala Serombong Batu Pasir"
 
+#: mod.conf
+msgid "Fake Fire"
+msgstr ""

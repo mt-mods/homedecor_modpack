@@ -45,3 +45,10 @@ msgstr "玻璃瓦"
 msgid "Chimney"
 msgstr "烟囱"
 
+#: mod.conf
+msgid "Homedecor Roofing"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: roofing"
+msgstr ""

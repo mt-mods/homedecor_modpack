@@ -60,3 +60,10 @@ msgstr "\\半门（白色）"
 msgid "Japanese-style door"
 msgstr "日式门"
 
+#: mod.conf
+msgid "Homedecor Doors And Gates"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: doors and gates"
+msgstr ""

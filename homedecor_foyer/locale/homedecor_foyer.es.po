@@ -21,3 +21,10 @@ msgstr "Tapete marrón de bienvenida"
 msgid "Grey welcome mat"
 msgstr "Tapete gris de bienvenida"
 
+#: mod.conf
+msgid "Homedecor Foyer"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: foyer"
+msgstr ""

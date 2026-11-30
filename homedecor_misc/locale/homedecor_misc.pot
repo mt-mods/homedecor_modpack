@@ -1,0 +1,200 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_misc\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor Misc"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: miscellaneous"
+msgstr ""
+
+#: init.lua:18
+msgid "Textured Ceiling Paint"
+msgstr ""
+
+#: init.lua:32
+msgid "Drop-Ceiling Tile"
+msgstr ""
+
+#: init.lua:46
+msgid "small"
+msgstr ""
+
+#: init.lua:47
+msgid "large"
+msgstr ""
+
+#: init.lua:48
+msgid "persian"
+msgstr ""
+
+#: init.lua:72
+msgid "Rug (@1)"
+msgstr ""
+
+#: init.lua:87
+msgid "black"
+msgstr ""
+
+#: init.lua:88
+msgid "green"
+msgstr ""
+
+#: init.lua:89
+msgid "terracotta"
+msgstr ""
+
+#: init.lua:96
+msgid "Flower Pot (@1)"
+msgstr ""
+
+#: init.lua:111
+msgid "Rose"
+msgstr ""
+
+#: init.lua:112
+msgid "Tulip"
+msgstr ""
+
+#: init.lua:113
+msgid "Yellow Dandelion"
+msgstr ""
+
+#: init.lua:114
+msgid "White Dandelion"
+msgstr ""
+
+#: init.lua:115
+msgid "Blue Geranium"
+msgstr ""
+
+#: init.lua:116
+msgid "Viola"
+msgstr ""
+
+#: init.lua:117
+msgid "Cactus"
+msgstr ""
+
+#: init.lua:118
+msgid "Bonsai"
+msgstr ""
+
+#: init.lua:125
+msgid "Potted flower (@1)"
+msgstr ""
+
+#: init.lua:157
+msgid "Brass Pole"
+msgstr ""
+
+#: init.lua:178
+msgid "Wrought Iron Pole"
+msgstr ""
+
+#: init.lua:202
+msgid "Fishtank"
+msgstr ""
+
+#: init.lua:226
+msgid "Fishtank (lighted)"
+msgstr ""
+
+#: init.lua:252
+msgid "Cardboard box (big)"
+msgstr ""
+
+#: init.lua:260
+#: init.lua:267
+#: init.lua:281
+msgid "Cardboard box"
+msgstr ""
+
+#: init.lua:288
+msgid "DVD/CD cabinet"
+msgstr ""
+
+#: init.lua:324
+msgid "Pool Table"
+msgstr ""
+
+#: init.lua:351
+msgid "Piano"
+msgstr ""
+
+#: init.lua:371
+msgid "Trophy"
+msgstr ""
+
+#: init.lua:389
+msgid "Sport bench"
+msgstr ""
+
+#: init.lua:416
+msgid "Skateboard"
+msgstr ""
+
+#: init.lua:430
+msgid "wood"
+msgstr ""
+
+#: init.lua:440
+msgid "dark topped"
+msgstr ""
+
+#: init.lua:450
+msgid "brass"
+msgstr ""
+
+#: init.lua:460
+msgid "wrought iron"
+msgstr ""
+
+#: init.lua:472
+msgid "diagonal"
+msgstr ""
+
+#: init.lua:472
+msgid "horizontal"
+msgstr ""
+
+#: init.lua:492
+msgid "Banister for Stairs (@1, @2)"
+msgstr ""
+
+#: init.lua:535
+msgid "Spiral Staircase"
+msgstr ""
+
+#: init.lua:593
+msgid "not enough space"
+msgstr ""
+
+#: init.lua:636
+msgid "Japanese tatami"
+msgstr ""
+
+#: init.lua:651
+msgid "Dartboard"
+msgstr ""
+
+#: init.lua:975
+msgid "Small Flower Pot"
+msgstr ""
+
+#: init.lua:1031
+msgid "Japanese wall (top)"
+msgstr ""
+
+#: init.lua:1051
+msgid "Japanese wall"
+msgstr ""
+
+#: init.lua:1071
+msgid "Japanese wall (bottom)"
+msgstr ""

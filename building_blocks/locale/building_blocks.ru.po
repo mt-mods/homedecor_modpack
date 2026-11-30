@@ -64,3 +64,6 @@ msgstr "Смоляная основа"
 msgid "Tar Knife"
 msgstr "Смоляной нож"
 
+#: mod.conf
+msgid "Building Blocks"
+msgstr ""

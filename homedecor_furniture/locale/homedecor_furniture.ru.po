@@ -13,3 +13,10 @@ msgstr "Книжная полка (открытая)"
 msgid "Wall Shelf"
 msgstr "Настенная полка"
 
+#: mod.conf
+msgid "Homedecor Furniture"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: furniture"
+msgstr ""

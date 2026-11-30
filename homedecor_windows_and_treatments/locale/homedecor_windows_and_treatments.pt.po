@@ -45,3 +45,10 @@ msgstr "Vitral"
 msgid "Wooden Shutter"
 msgstr "Obturador de Madeira"
 
+#: mod.conf
+msgid "Homedecor Windows And Treatments"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: windows and treatments"
+msgstr ""

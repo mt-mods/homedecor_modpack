@@ -93,3 +93,10 @@ msgstr "Castiçal (latão)"
 msgid "Wall Torch"
 msgstr "Tocha de parede"
 
+#: mod.conf
+msgid "Homedecor Lighting"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: lighting"
+msgstr ""

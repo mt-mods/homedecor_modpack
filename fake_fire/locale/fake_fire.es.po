@@ -21,3 +21,6 @@ msgstr "Chimenea de piedra"
 msgid "Sandstone chimney top"
 msgstr "Chimenea de arenisca"
 
+#: mod.conf
+msgid "Fake Fire"
+msgstr ""

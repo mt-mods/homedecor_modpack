@@ -30,3 +30,10 @@ msgstr "Mesa de luz con dos cajones (@1)"
 msgid "Two-drawer Nightstand"
 msgstr "Mesa de luz con dos cajones"
 
+#: mod.conf
+msgid "Homedecor Bedroom"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: bedroom"
+msgstr ""

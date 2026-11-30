@@ -16,3 +16,10 @@ msgstr "Связующие стержни"
 msgid "Chains"
 msgstr "Цепи"
 
+#: mod.conf
+msgid "Homedecor Furniture Medieval"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: furniture medieval"
+msgstr ""

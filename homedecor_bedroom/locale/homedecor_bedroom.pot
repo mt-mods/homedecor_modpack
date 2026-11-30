@@ -1,0 +1,46 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_bedroom\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor Bedroom"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: bedroom"
+msgstr ""
+
+#: init.lua:56
+msgid "Bed"
+msgstr ""
+
+#: init.lua:140
+msgid "Bed (king sized)"
+msgstr ""
+
+#: init.lua:174
+msgid "mahogany"
+msgstr ""
+
+#: init.lua:174
+msgid "oak"
+msgstr ""
+
+#: init.lua:176
+msgid "Nightstand with One Drawer (@1)"
+msgstr ""
+
+#: init.lua:199
+msgid "One-drawer Nightstand"
+msgstr ""
+
+#: init.lua:207
+msgid "Nightstand with Two Drawers (@1)"
+msgstr ""
+
+#: init.lua:227
+msgid "Two-drawer Nightstand"
+msgstr ""

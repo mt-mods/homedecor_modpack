@@ -93,3 +93,10 @@ msgstr "Candelabro (latón)"
 msgid "Wall Torch"
 msgstr "Antorcha de pared"
 
+#: mod.conf
+msgid "Homedecor Lighting"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: lighting"
+msgstr ""

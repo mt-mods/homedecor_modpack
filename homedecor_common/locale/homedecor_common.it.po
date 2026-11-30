@@ -48,3 +48,10 @@ msgstr "@1 (di proprietà di @2)"
 msgid "@1 (Locked)"
 msgstr "@1 (Con lucchetto)"
 
+#: mod.conf
+msgid "Homedecor Common"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: common"
+msgstr ""

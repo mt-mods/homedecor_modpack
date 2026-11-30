@@ -62,3 +62,10 @@ msgstr "Rumpun Pokok Renek (Besar, @1)"
 msgid "Shrubbery (@1)"
 msgstr "Rumpun Pokok Renek (@1)"
 
+#: mod.conf
+msgid "Homedecor Exterior"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: exterior"
+msgstr ""

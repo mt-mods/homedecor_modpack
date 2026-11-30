@@ -1,0 +1,130 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_lighting\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor Lighting"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: lighting"
+msgstr ""
+
+#: init.lua:278
+msgid "Thick Glowlight"
+msgstr ""
+
+#: init.lua:348
+msgid "Thin Glowlight"
+msgstr ""
+
+#: init.lua:419
+msgid "Small Glowlight Cube"
+msgstr ""
+
+#: init.lua:472
+msgid "Plasma Lamp/Light"
+msgstr ""
+
+#: init.lua:503
+msgid "Ground Lantern/Light"
+msgstr ""
+
+#: init.lua:529
+msgid "Hanging Lantern/Light"
+msgstr ""
+
+#: init.lua:560
+msgid "Ceiling Lantern/Light"
+msgstr ""
+
+#: init.lua:578
+msgid "Lattice lantern/Light (large)"
+msgstr ""
+
+#: init.lua:610
+msgid "Lattice lantern/light (small)"
+msgstr ""
+
+#: init.lua:650
+msgid "Desk Lamp/Light"
+msgstr ""
+
+#: init.lua:686
+msgid "Ceiling Lamp/Light"
+msgstr ""
+
+#: init.lua:722
+msgid "Table Lamp/Light"
+msgstr ""
+
+#: init.lua:754
+msgid "Standing Lamp/Light"
+msgstr ""
+
+#: init.lua:824
+msgid "Plasma Ball/light"
+msgstr ""
+
+#: init.lua:863
+msgid "Rope lighting (on floor)"
+msgstr ""
+
+#: init.lua:913
+msgid "Rope lighting (on ceiling)"
+msgstr ""
+
+#: init.lua:963
+msgid "Wall Lamp/light"
+msgstr ""
+
+#: init.lua:999
+msgid "Thick Candle"
+msgstr ""
+
+#: init.lua:1021
+msgid "Thin Candle"
+msgstr ""
+
+#: init.lua:1043
+msgid "Candlestick (wrought iron)"
+msgstr ""
+
+#: init.lua:1059
+msgid "Candlestick (brass)"
+msgstr ""
+
+#: init.lua:1075
+msgid "Wall sconce"
+msgstr ""
+
+#: init.lua:1102
+msgid "Oil lamp/Light (hurricane)"
+msgstr ""
+
+#: init.lua:1124
+msgid "Oil Lamp/Light (tabletop)"
+msgstr ""
+
+#: init.lua:1146
+msgid "Hanging chain (ceiling mount, steel)"
+msgstr ""
+
+#: init.lua:1162
+msgid "Hanging chain (ceiling mount, brass)"
+msgstr ""
+
+#: init.lua:1178
+msgid "Chandelier (steel)"
+msgstr ""
+
+#: init.lua:1209
+msgid "Chandelier (brass)"
+msgstr ""
+
+#: init.lua:1240
+msgid "Wall Torch"
+msgstr ""

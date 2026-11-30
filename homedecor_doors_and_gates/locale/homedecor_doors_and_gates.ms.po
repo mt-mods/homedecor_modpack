@@ -60,3 +60,10 @@ msgstr "Pintu \"Separuh\" (Putih)"
 msgid "Japanese-style door"
 msgstr "Pintu Gaya Jepun"
 
+#: mod.conf
+msgid "Homedecor Doors And Gates"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: doors and gates"
+msgstr ""

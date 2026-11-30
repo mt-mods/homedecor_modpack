@@ -1,0 +1,14 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_3d_extras\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor 3d Extras"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor Mod: 3d extras"
+msgstr ""

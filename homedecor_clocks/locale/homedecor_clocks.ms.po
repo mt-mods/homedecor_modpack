@@ -21,3 +21,10 @@ msgstr "Jam Loceng"
 msgid "Grandfather Clock"
 msgstr "Jam Besar Berdiri"
 
+#: mod.conf
+msgid "Homedecor Clocks"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: clocks"
+msgstr ""

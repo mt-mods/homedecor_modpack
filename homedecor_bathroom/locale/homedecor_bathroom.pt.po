@@ -51,3 +51,10 @@ msgstr ""
 msgid "Bathroom sundries set"
 msgstr "Espelho de Banheiro com bancada"
 
+#: mod.conf
+msgid "Homedecor Bathroom"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: bathroom"
+msgstr ""

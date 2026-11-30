@@ -22,3 +22,6 @@ msgstr "Каменный дымоход на крышу"
 msgid "Sandstone chimney top"
 msgstr "Дымоход из песчаника на крышу"
 
+#: mod.conf
+msgid "Fake Fire"
+msgstr ""

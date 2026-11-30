@@ -12,3 +12,10 @@ msgstr "Bibliothèque (cadre ouvert)"
 msgid "Wall Shelf"
 msgstr "Étagère"
 
+#: mod.conf
+msgid "Homedecor Furniture"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: furniture"
+msgstr ""

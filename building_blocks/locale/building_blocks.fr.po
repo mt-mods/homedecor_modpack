@@ -63,3 +63,6 @@ msgstr "Pâte de goudron"
 msgid "Tar Knife"
 msgstr "Couteau à goudron"
 
+#: mod.conf
+msgid "Building Blocks"
+msgstr ""

@@ -1,0 +1,87 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_tables\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor Tables"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: tables"
+msgstr ""
+
+#: coffeetable.lua:25
+#: coffeetable.lua:38
+msgid "Someone else owns the spot where the other end goes!"
+msgstr ""
+
+#: coffeetable.lua:28
+msgid "Someone else owns the spot where the middle or far end goes!"
+msgstr ""
+
+#: coffeetable.lua:50
+msgid "Coffee Table"
+msgstr ""
+
+#: coffeetable.lua:97
+msgid "No room to place the coffee table!"
+msgstr ""
+
+#: endtable.lua:6
+msgid "End Table"
+msgstr ""
+
+#: misc.lua:11
+msgid "Small square glass tabletop"
+msgstr ""
+
+#: misc.lua:12
+msgid "Small round glass tabletop"
+msgstr ""
+
+#: misc.lua:13
+msgid "Large glass tabletop piece"
+msgstr ""
+
+#: misc.lua:16
+msgid "Small square wooden tabletop"
+msgstr ""
+
+#: misc.lua:17
+msgid "Small round wooden tabletop"
+msgstr ""
+
+#: misc.lua:18
+msgid "Large wooden tabletop piece"
+msgstr ""
+
+#: misc.lua:23
+msgid "brass"
+msgstr ""
+
+#: misc.lua:24
+msgid "wrought iron"
+msgstr ""
+
+#: misc.lua:25
+msgid "wood"
+msgstr ""
+
+#: misc.lua:31
+msgid "Table Legs (@1)"
+msgstr ""
+
+#: misc.lua:139
+msgid "Table"
+msgstr ""
+
+#: misc.lua:140
+msgid "Mahogany Table"
+msgstr ""
+
+#: misc.lua:141
+msgid "White Table"
+msgstr ""

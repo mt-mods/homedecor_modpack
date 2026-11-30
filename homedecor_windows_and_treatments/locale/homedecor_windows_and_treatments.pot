@@ -1,0 +1,67 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_windows_and_treatments\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor Windows And Treatments"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: windows and treatments"
+msgstr ""
+
+#: init.lua:10
+msgid "Window (quartered)"
+msgstr ""
+
+#: init.lua:43
+msgid "Window (plain)"
+msgstr ""
+
+#: init.lua:79
+msgid "Window Blinds (thick)"
+msgstr ""
+
+#: init.lua:100
+msgid "Window Blinds (thin)"
+msgstr ""
+
+#: init.lua:116
+msgid "Curtains"
+msgstr ""
+
+#: init.lua:141
+msgid "Curtains (open)"
+msgstr ""
+
+#: init.lua:166
+msgid "brass"
+msgstr ""
+
+#: init.lua:167
+msgid "wrought iron"
+msgstr ""
+
+#: init.lua:168
+msgid "wood"
+msgstr ""
+
+#: init.lua:176
+msgid "Curtain Rod (@1)"
+msgstr ""
+
+#: init.lua:190
+msgid "Window flowerbox"
+msgstr ""
+
+#: init.lua:213
+msgid "Stained Glass"
+msgstr ""
+
+#: init.lua:257
+#: init.lua:278
+msgid "Wooden Shutter"
+msgstr ""

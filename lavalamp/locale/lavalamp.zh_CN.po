@@ -12,3 +12,6 @@ msgstr "岩浆灯"
 msgid "Lava Lamp/Light (off)"
 msgstr "岩浆灯（关闭）"
 
+#: mod.conf
+msgid "Lavalamp"
+msgstr ""

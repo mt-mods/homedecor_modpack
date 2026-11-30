@@ -1,0 +1,87 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: building_blocks\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Building Blocks"
+msgstr ""
+
+#: alias.lua:31
+#: alias.lua:50
+msgid "Granite"
+msgstr ""
+
+#: node_stairs.lua:32
+msgid "Grate"
+msgstr ""
+
+#: node_stairs.lua:45
+msgid "Streak Free Glass"
+msgstr ""
+
+#: node_stairs.lua:58
+msgid "Wood Framed Glass"
+msgstr ""
+
+#: node_stairs.lua:72
+msgid "Adobe"
+msgstr ""
+
+#: node_stairs.lua:86
+msgid "Fake Grass"
+msgstr ""
+
+#: node_stairs.lua:96
+msgid "Hardwood"
+msgstr ""
+
+#: node_stairs.lua:105
+msgid "Roof block"
+msgstr ""
+
+#: node_stairs.lua:112
+msgid "Tar"
+msgstr ""
+
+#: node_stairs.lua:121
+msgid "Marble"
+msgstr ""
+
+#: node_stairs.lua:134
+msgid "Brobble Spread"
+msgstr ""
+
+#: node_stairs.lua:154
+msgid "Gravel Spread"
+msgstr ""
+
+#: node_stairs.lua:176
+msgid "Tarmac Spread"
+msgstr ""
+
+#: node_stairs.lua:196
+msgid "Terrycloth towel"
+msgstr ""
+
+#: node_stairs.lua:214
+msgid "Chess board tiling"
+msgstr ""
+
+#: node_stairs.lua:237
+msgid "Fireplace"
+msgstr ""
+
+#: others.lua:4
+msgid "Small bundle of sticks"
+msgstr ""
+
+#: others.lua:9
+msgid "Tar base"
+msgstr ""
+
+#: others.lua:14
+msgid "Tar Knife"
+msgstr ""

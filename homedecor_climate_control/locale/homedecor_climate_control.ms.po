@@ -24,3 +24,10 @@ msgstr "Pemanas Radiator"
 msgid "Fan blades"
 msgstr "Bilah Kipas"
 
+#: mod.conf
+msgid "Homedecor Climate Control"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: climate control"
+msgstr ""

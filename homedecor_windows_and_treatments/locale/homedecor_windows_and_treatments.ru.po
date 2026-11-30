@@ -46,3 +46,10 @@ msgstr "Витражное стекло"
 msgid "Wooden Shutter"
 msgstr "Деревянные ставни"
 
+#: mod.conf
+msgid "Homedecor Windows And Treatments"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: windows and treatments"
+msgstr ""

@@ -61,3 +61,10 @@ msgstr "Полуразмерная дверь (белая)"
 msgid "Japanese-style door"
 msgstr "Дверь в японском стиле"
 
+#: mod.conf
+msgid "Homedecor Doors And Gates"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: doors and gates"
+msgstr ""

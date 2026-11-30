@@ -24,3 +24,10 @@ msgstr "Radiador"
 msgid "Fan blades"
 msgstr "Aspas de ventilador"
 
+#: mod.conf
+msgid "Homedecor Climate Control"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: climate control"
+msgstr ""

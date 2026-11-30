@@ -94,3 +94,10 @@ msgstr "Люстра (латунь)"
 msgid "Wall Torch"
 msgstr "Настенный факел"
 
+#: mod.conf
+msgid "Homedecor Lighting"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: lighting"
+msgstr ""

@@ -93,3 +93,10 @@ msgstr "黄铜吊灯"
 msgid "Wall Torch"
 msgstr "壁灯"
 
+#: mod.conf
+msgid "Homedecor Lighting"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: lighting"
+msgstr ""

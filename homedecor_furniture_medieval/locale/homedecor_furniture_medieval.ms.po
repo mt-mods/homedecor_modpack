@@ -15,3 +15,10 @@ msgstr "Palang Bucu"
 msgid "Chains"
 msgstr "Rantai"
 
+#: mod.conf
+msgid "Homedecor Furniture Medieval"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: furniture medieval"
+msgstr ""

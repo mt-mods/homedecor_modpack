@@ -60,3 +60,10 @@ msgstr ""
 msgid "Japanese-style door"
 msgstr ""
 
+#: mod.conf
+msgid "Homedecor Doors And Gates"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: doors and gates"
+msgstr ""

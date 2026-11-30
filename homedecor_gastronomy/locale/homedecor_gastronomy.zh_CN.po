@@ -33,3 +33,10 @@ msgstr "咖啡机"
 msgid "Toaster"
 msgstr "烤面包机"
 
+#: mod.conf
+msgid "Homedecor Gastronomy"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: gastronomy"
+msgstr ""

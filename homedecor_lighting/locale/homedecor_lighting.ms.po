@@ -93,3 +93,10 @@ msgstr "Candelier (Loyang)"
 msgid "Wall Torch"
 msgstr "Obor Dinding"
 
+#: mod.conf
+msgid "Homedecor Lighting"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: lighting"
+msgstr ""

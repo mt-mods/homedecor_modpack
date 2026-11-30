@@ -45,3 +45,10 @@ msgstr "Kaca Berwarna"
 msgid "Wooden Shutter"
 msgstr "Pengatup Kayu"
 
+#: mod.conf
+msgid "Homedecor Windows And Treatments"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: windows and treatments"
+msgstr ""

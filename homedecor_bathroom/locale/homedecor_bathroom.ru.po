@@ -52,3 +52,10 @@ msgstr "Ванна на острых ножках с хромированным�
 msgid "Bathroom sundries set"
 msgstr "Набор для ванных комнат"
 
+#: mod.conf
+msgid "Homedecor Bathroom"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: bathroom"
+msgstr ""

@@ -10,3 +10,10 @@ msgstr ""
 msgid "Cobweb"
 msgstr "Паутина"
 
+#: mod.conf
+msgid "Homedecor Cobweb"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: cobweb"
+msgstr ""

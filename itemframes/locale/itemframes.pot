@@ -1,0 +1,30 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: itemframes\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Itemframes"
+msgstr ""
+
+#: init.lua:124
+msgid "Item frame"
+msgstr ""
+
+#: init.lua:151
+#: init.lua:174
+#: init.lua:185
+msgid "Item frame (owned by @1)"
+msgstr ""
+
+#: init.lua:206
+msgid "Pedestal"
+msgstr ""
+
+#: init.lua:232
+#: init.lua:255
+#: init.lua:266
+msgid "Pedestal (owned by @1)"
+msgstr ""

@@ -15,3 +15,10 @@ msgstr "Suis Lampu"
 msgid "Doorbell"
 msgstr "Loceng Pintu"
 
+#: mod.conf
+msgid "Homedecor Electrical"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: electrical"
+msgstr ""

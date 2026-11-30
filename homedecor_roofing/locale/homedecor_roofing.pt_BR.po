@@ -45,3 +45,10 @@ msgstr "Telhas de Vidro"
 msgid "Chimney"
 msgstr "Chaminé"
 
+#: mod.conf
+msgid "Homedecor Roofing"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: roofing"
+msgstr ""

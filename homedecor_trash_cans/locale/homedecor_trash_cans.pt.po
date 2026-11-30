@@ -15,3 +15,10 @@ msgstr "Lixeira"
 msgid "Small Trash Can"
 msgstr "Lixeira pequena"
 
+#: mod.conf
+msgid "Homedecor Trash Cans"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: trash cans"
+msgstr ""

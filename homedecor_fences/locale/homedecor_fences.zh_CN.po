@@ -51,3 +51,10 @@ msgstr "锻铁栅栏（2型）"
 msgid "Wrought Iron fence (type 2) Corner"
 msgstr "锻铁围栏（2类）转角"
 
+#: mod.conf
+msgid "Homedecor Fences"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: fences"
+msgstr ""

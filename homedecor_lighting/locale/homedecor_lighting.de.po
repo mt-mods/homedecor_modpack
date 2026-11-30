@@ -93,3 +93,10 @@ msgstr "Kronleuchter (Messing)"
 msgid "Wall Torch"
 msgstr "Wandfackel"
 
+#: mod.conf
+msgid "Homedecor Lighting"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: lighting"
+msgstr ""

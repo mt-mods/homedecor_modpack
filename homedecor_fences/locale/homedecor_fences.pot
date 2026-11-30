@@ -1,0 +1,74 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: homedecor_fences\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#: mod.conf
+msgid "Homedecor Fences"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: fences"
+msgstr ""
+
+#: init.lua:22
+msgid "brass"
+msgstr ""
+
+#: init.lua:23
+msgid "wrought iron"
+msgstr ""
+
+#: init.lua:31
+msgid "Fence/railing (@1)"
+msgstr ""
+
+#: init.lua:50
+msgid "Unpainted Picket Fence"
+msgstr ""
+
+#: init.lua:86
+msgid "Unpainted Picket Fence Corner"
+msgstr ""
+
+#: init.lua:114
+msgid "White Picket Fence"
+msgstr ""
+
+#: init.lua:150
+msgid "White Picket Fence Corner"
+msgstr ""
+
+#: init.lua:178
+msgid "Wooden Privacy Fence"
+msgstr ""
+
+#: init.lua:221
+msgid "Wooden Privacy Fence Corner"
+msgstr ""
+
+#: init.lua:267
+msgid "Barbed Wire Fence"
+msgstr ""
+
+#: init.lua:295
+msgid "Barbed Wire Fence Corner"
+msgstr ""
+
+#: init.lua:314
+msgid "Chainlink Fence"
+msgstr ""
+
+#: init.lua:350
+msgid "Chainlink Fence Corner"
+msgstr ""
+
+#: init.lua:376
+msgid "Wrought Iron fence (type 2)"
+msgstr ""
+
+#: init.lua:422
+msgid "Wrought Iron fence (type 2) Corner"
+msgstr ""

@@ -60,3 +60,10 @@ msgstr "Demi-porte (blanche)"
 msgid "Japanese-style door"
 msgstr "Porte japonaise"
 
+#: mod.conf
+msgid "Homedecor Doors And Gates"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: doors and gates"
+msgstr ""

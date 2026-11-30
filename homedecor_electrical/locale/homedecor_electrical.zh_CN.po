@@ -15,3 +15,10 @@ msgstr "灯光开关"
 msgid "Doorbell"
 msgstr "门铃"
 
+#: mod.conf
+msgid "Homedecor Electrical"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: electrical"
+msgstr ""

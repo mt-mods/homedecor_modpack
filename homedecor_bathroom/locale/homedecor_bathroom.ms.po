@@ -51,3 +51,10 @@ msgstr "Tab Mandi Berkaki Cakar, dengan Kepala Paip Krom"
 msgid "Bathroom sundries set"
 msgstr "Set Barangan Bilik Mandi"
 
+#: mod.conf
+msgid "Homedecor Bathroom"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: bathroom"
+msgstr ""

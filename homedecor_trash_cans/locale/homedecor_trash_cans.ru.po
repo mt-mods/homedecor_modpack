@@ -16,3 +16,10 @@ msgstr "Мусорный контейнер"
 msgid "Small Trash Can"
 msgstr "Малый мусорный контейнер"
 
+#: mod.conf
+msgid "Homedecor Trash Cans"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: trash cans"
+msgstr ""

@@ -39,3 +39,10 @@ msgstr "Lecteur DVD"
 msgid "Speaker driver"
 msgstr "Haut-parleur"
 
+#: mod.conf
+msgid "Homedecor Electronics"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: electronics"
+msgstr ""

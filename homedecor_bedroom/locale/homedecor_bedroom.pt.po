@@ -30,3 +30,10 @@ msgstr "Mesa de Cabeceira com Duas Gavetas (@1)"
 msgid "Two-drawer Nightstand"
 msgstr "Mesinha de Duas Gavetas"
 
+#: mod.conf
+msgid "Homedecor Bedroom"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: bedroom"
+msgstr ""

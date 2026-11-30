@@ -60,3 +60,10 @@ msgstr ""
 msgid "White Table"
 msgstr ""
 
+#: mod.conf
+msgid "Homedecor Tables"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: tables"
+msgstr ""

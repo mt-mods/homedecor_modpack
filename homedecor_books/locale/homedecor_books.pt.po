@@ -27,3 +27,10 @@ msgstr "marrom"
 msgid "Writable Book (@1)"
 msgstr "Livro que pode ser escrito (@1)"
 
+#: mod.conf
+msgid "Homedecor Books"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: books"
+msgstr ""

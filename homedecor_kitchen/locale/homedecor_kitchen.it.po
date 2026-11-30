@@ -69,3 +69,10 @@ msgstr "Armadietto della cucina"
 msgid "Paper towels"
 msgstr ""
 
+#: mod.conf
+msgid "Homedecor Kitchen"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: kitchen"
+msgstr ""

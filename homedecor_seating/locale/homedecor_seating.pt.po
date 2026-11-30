@@ -48,3 +48,10 @@ msgstr ""
 msgid "Sofa"
 msgstr "Sofá"
 
+#: mod.conf
+msgid "Homedecor Seating"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: seating"
+msgstr ""

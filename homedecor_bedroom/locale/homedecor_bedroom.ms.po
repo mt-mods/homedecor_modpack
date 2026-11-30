@@ -30,3 +30,10 @@ msgstr "Kabinet Katil dengan Dua Laci (@1)"
 msgid "Two-drawer Nightstand"
 msgstr "Kabinet Katil Dua Laci"
 
+#: mod.conf
+msgid "Homedecor Bedroom"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: bedroom"
+msgstr ""

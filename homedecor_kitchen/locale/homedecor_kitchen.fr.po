@@ -69,3 +69,10 @@ msgstr "Robinet de cuisine"
 msgid "Paper towels"
 msgstr "Essuie-tout"
 
+#: mod.conf
+msgid "Homedecor Kitchen"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: kitchen"
+msgstr ""

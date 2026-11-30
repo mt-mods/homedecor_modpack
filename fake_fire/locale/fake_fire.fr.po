@@ -21,3 +21,6 @@ msgstr "Haut de cheminée en pierre"
 msgid "Sandstone chimney top"
 msgstr "Haut de cheminée en grès"
 
+#: mod.conf
+msgid "Fake Fire"
+msgstr ""

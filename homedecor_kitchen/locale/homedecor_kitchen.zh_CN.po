@@ -69,3 +69,10 @@ msgstr "厨房水龙头"
 msgid "Paper towels"
 msgstr "纸巾"
 
+#: mod.conf
+msgid "Homedecor Kitchen"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: kitchen"
+msgstr ""

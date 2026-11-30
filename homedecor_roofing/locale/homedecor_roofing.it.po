@@ -45,3 +45,10 @@ msgstr "Mattonelle di asfalto"
 msgid "Chimney"
 msgstr ""
 
+#: mod.conf
+msgid "Homedecor Roofing"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: roofing"
+msgstr ""

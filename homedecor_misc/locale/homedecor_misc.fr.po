@@ -144,3 +144,10 @@ msgstr "Mur japonais"
 msgid "Japanese wall (bottom)"
 msgstr "Mur japonais (bas)"
 
+#: mod.conf
+msgid "Homedecor Misc"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: miscellaneous"
+msgstr ""

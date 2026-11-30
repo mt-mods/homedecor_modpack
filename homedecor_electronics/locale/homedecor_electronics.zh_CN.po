@@ -39,3 +39,10 @@ msgstr "光盘播放机"
 msgid "Speaker driver"
 msgstr "扬声器"
 
+#: mod.conf
+msgid "Homedecor Electronics"
+msgstr ""
+
+#: mod.conf
+msgid "Homedecor mod: electronics"
+msgstr ""
